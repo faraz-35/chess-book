@@ -48,3 +48,33 @@ historical games of its own.
 [Comment "Constructed study line: the classic smothered-mate sequence. The knight and queen force the king into a cage of his own pieces."]
 
 1.Nf7+ Kg8 2.Nh6+ Kh8 3.Qg8+ Rxg8 4.Nf7# *
+
+[Event "Hoogovens"]
+[Site "Wijk aan Zee NED"]
+[Date "2000.01.15"]
+[Round "1"]
+[White "Vladimir Kramnik"]
+[Black "Michael Adams"]
+[Result "1-0"]
+
+1. d4 Nf6 2. Nf3 e6 3. c4 b6 4. g3 Ba6 5. b3 Bb4+ 6. Bd2 Be7 7. Bg2 c6 8. O-O d5 9. Qc2 O-O 10. Rd1 Nbd7 11. Bf4 Rc8 12. Nc3 c5 13. cxd5 Nxd5 14. Nxd5 exd5 15. dxc5 Rxc5 16. Qd2 Nf6 17. Be5 Qd7 18. Bd4 Rc7 19. Rac1 Rxc1 20. Rxc1 Rc8 21. Ne5 Qe6 22. Rxc8+ Qxc8 23. Nd3 Ne4 24. Qb2 Bxd3 25. exd3 Nf6 26. h3 h6 27. b4 Qe6 28. Qc3 Ne8 29. a4 Bf6 30. Kh2 Qd7 31. a5 Kh7 32. Bxf6 Nxf6 33. Qe5 Qd8 34. a6 Kg8 35. d4 b5 36. Bf3 Kf8 37. Kg2 Kg8 38. h4 Qb6 39. Bxd5 Nxd5 40. Qxd5 Qxa6 41. Qd7 Qg6 42. Qe8+ Kh7 43. d5 a5 44. bxa5 b4 45. d6 b3 46. d7 Qc6+ 47. Kh2 Qf3 48. Qe1 Qd3 49. a6 1-0
+
+[Event "Linares"]
+[Site "Linares ESP"]
+[Date "2005.03.06"]
+[Round "11"]
+[White "Rustam Kasimdzhanov"]
+[Black "Viswanathan Anand"]
+[Result "0-1"]
+
+1. e4 c5 2. Nf3 d6 3. c3 Nf6 4. Be2 Bg4 5. d3 e6 6. Nbd2 Nc6 7. Nf1 d5 8. exd5 Nxd5 9. Qa4 Bh5 10. Ng3 Nb6 11. Qd1 Bg6 12. O-O Be7 13. a4 O-O 14. a5 Nd5 15. Qa4 Qc7 16. d4 cxd4 17. Nxd4 Nxd4 18. Qxd4 f5 19. Qa4 Rad8 20. Rd1 f4 21. Ne4 Qe5 22. Bf3 b5 23. Qc2 Nf6 24. Nxf6+ Qxf6 25. Qb3 Rxd1+ 26. Qxd1 Rd8 27. Qe2 Bd3 28. Qe1 e5 29. Be2 Bxe2 30. Qxe2 e4 31. g3 e3 32. fxe3 f3 33. Qxb5 f2+ 34. Kg2 Rf8 35. Qd5+ Kh8 36. Kf1 Qh6 37. Bd2 Qh3+ 38. Qg2 Qf5 0-1
+
+[Event "Novgorod"]
+[Site "Novgorod"]
+[Date "1997.06.16"]
+[Round "5"]
+[White "Nigel Short"]
+[Black "Veselin Topalov"]
+[Result "0-1"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be3 Ng4 7. Bg5 h6 8. Bh4 g5 9. Bg3 Bg7 10. Be2 h5 11. Bxg4 Bxg4 12. f3 Bd7 13. Bf2 Nc6 14. O-O e6 15. Nxc6 Bxc6 16. Bd4 Be5 17. Qd2 Qf6 18. Bxe5 dxe5 19. a4 O-O 20. b3 Rfd8 21. Qe3 Qf4 22. Qxf4 gxf4 23. Rfd1 h4 24. Rxd8+ Rxd8 25. Rd1 Rc8 26. Rd2 Kf8 27. Nd1 Ke7 28. Nf2 f5 29. Kf1 fxe4 30. fxe4 a5 31. Ke2 Be8 32. Kd1 Bh5+ 33. Kc1 Rg8 34. Nd3 h3 35. gxh3 Rg1+ 36. Kb2 Bf3 37. Nxe5 Bxe4 38. Rf2 Kf6 39. Nc4 Kg5 40. h4+ Kg4 41. h5 f3 42. h6 Kf4 43. Nd2 Rg6 44. h7 Rh6 45. h8=Q Rxh8 0-1

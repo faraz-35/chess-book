@@ -27,6 +27,32 @@
         "Is the break ready?",
         "One move further"
       ]
+    },
+    {
+      "id": "1.3",
+      "chapter": "Chapter 1 · What Matters Most",
+      "section": "1.3 — Improve Your Worst Piece",
+      "file": "content/1.3.json",
+      "steps": 8,
+      "topics": [
+        "The decisive diagonal",
+        "The useful retreat",
+        "A move with two jobs",
+        "Tie down two pieces"
+      ]
+    },
+    {
+      "id": "1.4",
+      "chapter": "Chapter 1 · What Matters Most",
+      "section": "1.4 — Steering Test",
+      "file": "content/1.4.json",
+      "steps": 7,
+      "topics": [
+        "Force the issue",
+        "Read the other plan",
+        "Which recapture?",
+        "Reassess after a trade"
+      ]
     }
   ]
 }

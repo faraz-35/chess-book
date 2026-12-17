@@ -11,9 +11,11 @@ import { compileTopics, compareLines } from "../reader/story.js";
 
 const pilot = JSON.parse(readFileSync(new URL("../content/1.2.json", import.meta.url), "utf8"));
 const masters = JSON.parse(readFileSync(new URL("../content/1.1.json", import.meta.url), "utf8"));
+const improve = JSON.parse(readFileSync(new URL("../content/1.3.json", import.meta.url), "utf8"));
+const steering = JSON.parse(readFileSync(new URL("../content/1.4.json", import.meta.url), "utf8"));
 
 test("the lesson presents each text slide once, using all paragraphs from the written step", () => {
-  for (const [doc, count] of [[masters, 6], [pilot, 2]]) {
+  for (const [doc, count] of [[masters, 6], [pilot, 2], [improve, 4], [steering, 3]]) {
     const topics = compileTopics(doc, Chess);
     const slides = topics.flatMap(t => t.frames).filter(frame => frame.reading);
     assert.equal(topics[0].frames[0], slides[0]);
@@ -29,7 +31,7 @@ test("the lesson presents each text slide once, using all paragraphs from the wr
 
 test("both choices run exactly once, starting with the student's move and resetting the board", () => {
   const topics = compileTopics(pilot, Chess);
-  for (const topic of [topics[0], topics[2]]) {
+  for (const topic of [topics[0], topics[2], compileTopics(steering, Chess)[2]]) {
     const question = topic.frames.at(-1);
     for (const choice of question.choices) {
       const sequence = compareLines(topic, choice);
@@ -50,7 +52,7 @@ test("both choices run exactly once, starting with the student's move and resett
 });
 
 test("each original quiz is playable in the lesson from its actual position", () => {
-  for (const doc of [masters, pilot]) {
+  for (const doc of [masters, pilot, improve, steering]) {
     const frames = compileTopics(doc, Chess).flatMap(t => t.frames);
     const game = new Chess(doc.baseFen);
     for (const step of doc.sections.flatMap(s => s.steps)) {
@@ -61,6 +63,43 @@ test("each original quiz is playable in the lesson from its actual position", ()
         .flatMap(f => f.choices?.map(choice => choice.move.san) ?? [f.ask]);
       assert.ok(answers.includes(step.quiz.solution), step.title);
       game.move(step.quiz.solution);
+    }
+  }
+});
+
+test("the closing lessons retain all five exercises and present each from the player's side", () => {
+  for (const [doc, count] of [[improve, 2], [steering, 3]]) {
+    const topics = compileTopics(doc, Chess);
+    assert.equal(topics.length, 4);
+    const questions = topics.flatMap(topic => topic.frames.filter(f => f.ask || f.choices).map(f => {
+      assert.equal(new Chess(f.fen).turn(), topic.orientation === "black" ? "b" : "w");
+      return f;
+    }));
+    assert.equal(questions.length, count);
+  }
+});
+
+test("historical examples follow the seed games up to the start of any analysis", () => {
+  const seeds = readFileSync(new URL("../data/source/games.pgn", import.meta.url), "utf8");
+  const strategy = compileTopics(improve, Chess);
+  const review = compileTopics(steering, Chess);
+  for (const [topic, event, ply] of [
+    [strategy[0], "Hoogovens", 88], [strategy[3], "Linares", 39],
+    [review[0], "Caro-Kann catastrophe", 16], [review[2], "Novgorod", 35], [review[3], "Novgorod", 49],
+  ]) {
+    const pgn = seeds.split(/(?=^\[Event )/m).find(s => s.startsWith(`[Event "${event}"]`));
+    const game = new Chess();
+    assert.ok(game.load_pgn(pgn.trim()), event);
+    const moves = game.history();
+    game.reset();
+    for (const move of moves.slice(0, ply)) game.move(move);
+    assert.equal(topic.fen, game.fen(), event);
+    const frames = topic.frames.at(-1).choices?.[0].frames ?? topic.frames;
+    for (const frame of frames) {
+      if (frame.kind === "Analysis") break;
+      if (!frame.move) continue;
+      assert.ok(game.move(moves[game.history().length]));
+      assert.equal(frame.fen, game.fen(), event);
     }
   }
 });
@@ -83,6 +122,7 @@ test("the pilot replays each variation from its quiz position and carries only t
 });
 
 const invalidChess = [
+  ["invalid board orientation", doc => { doc.visualTopics[0].orientation = "sideways"; }, "visualTopics"],
   ["omitted text slide", doc => doc.visualTopics[0].frames.shift(), "visualTopics"],
   ["outdated text slide recording", (doc, steps) => { steps[0].text += " Changed."; }, "visualTopics"],
   ["unrecorded paragraph", (doc, steps) => { steps[0].text += "\n\nA new idea."; }, "visualTopics"],

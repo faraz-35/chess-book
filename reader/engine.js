@@ -31,12 +31,10 @@ class Board {
         d.dataset.square = square;
         d.tabIndex = square === "a8" ? 0 : -1;
         d.className = "square " + ((f + r) % 2 ? "dark" : "light");
-        if (r === 1) d.dataset.coord = files[f];
-        if (f === 0) d.dataset.coord = (d.dataset.coord || "") + r;
-        this.squaresEl.appendChild(d);
         this.squares[square] = d;
       }
     }
+    this.orient(false);
     this.el.addEventListener("click", (e) => {
       const square = e.target.dataset.square;
       if (square) this.onSquare(square);
@@ -51,9 +49,31 @@ class Board {
       e.preventDefault();
       e.stopPropagation();
       const [file, rank] = e.target.dataset.square;
-      const nextFile = files[files.indexOf(file) + direction[0]];
-      this.squares[nextFile + (+rank + direction[1])]?.focus({ preventScroll: true });
+      const sign = this.flipped ? -1 : 1;
+      const nextFile = files[files.indexOf(file) + sign * direction[0]];
+      this.squares[nextFile + (+rank + sign * direction[1])]?.focus({ preventScroll: true });
     });
+  }
+
+  // Set the viewer's side before loading a position. Keep algebraic square IDs stable.
+  orient(flipped) {
+    if (this.flipped === flipped) return;
+    this.flipped = flipped;
+    const squares = Object.values(this.squares);
+    this.squaresEl.replaceChildren(...(flipped ? squares.reverse() : squares));
+    for (const [square, button] of Object.entries(this.squares)) {
+      const [x, y] = this.center(square);
+      const label = (y === 7.5 ? square[0] : "") + (x === 0.5 ? square[1] : "");
+      if (label) button.dataset.coord = label;
+      else delete button.dataset.coord;
+      button.toggleAttribute("data-rank-label", x === 0.5);
+    }
+  }
+
+  center(square) {
+    const x = "abcdefgh".indexOf(square[0]) + 0.5;
+    const y = 8.5 - Number(square[1]);
+    return this.flipped ? [8 - x, 8 - y] : [x, y];
   }
 
   setPosition(fen) {
@@ -86,9 +106,8 @@ class Board {
 
   place(d, square) {
     d.dataset.square = square;
-    const f = "abcdefgh".indexOf(square[0]);
-    const r = +square[1];
-    d.style.transform = `translate(${f * 100}%, ${(8 - r) * 100}%)`;
+    const [x, y] = this.center(square);
+    d.style.transform = `translate(${(x - .5) * 100}%, ${(y - .5) * 100}%)`;
   }
 
   animateMove(m) {
@@ -133,7 +152,7 @@ class Board {
   setShapes(arrows = [], circles = [], highlights = []) {
     this.clearShapes();
     const ns = "http://www.w3.org/2000/svg";
-    const center = (s) => ["abcdefgh".indexOf(s[0]) + 0.5, 8 - (+s[1]) + 0.5];
+    const center = (s) => this.center(s);
     for (const sq of highlights) {
       const [x, y] = center(sq);
       const r = document.createElementNS(ns, "rect");
@@ -184,7 +203,7 @@ class Board {
     this.hideDots();
     const ns = "http://www.w3.org/2000/svg";
     for (const sq of squares) {
-      const x = "abcdefgh".indexOf(sq[0]) + 0.5, y = 8 - (+sq[1]) + 0.5;
+      const [x, y] = this.center(sq);
       const c = document.createElementNS(ns, "circle");
       c.setAttribute("cx", x); c.setAttribute("cy", y);
       c.setAttribute("r", 0.13);

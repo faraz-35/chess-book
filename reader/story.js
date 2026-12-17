@@ -70,6 +70,9 @@ export function compileTopics(doc, Chess) {
   }
 
   const topics = (doc.visualTopics ?? []).map((topic) => {
+    if (topic.orientation !== undefined && !["white", "black"].includes(topic.orientation)) {
+      throw Error(`Invalid board orientation: ${topic.orientation}`);
+    }
     const start = starts.get(topic.start);
     if (!start) throw Error(`Unknown starting position: ${topic.start}`);
     const frames = sequence(topic.frames, start.fen, true);

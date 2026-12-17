@@ -22,7 +22,7 @@ it in chess.js before it ships.
   choice plays first, then the board resets to show the other line.
 - Tap a square name in a caption to locate it. The timeline and arrow keys
   let you revisit individual positions. Muting switches to timed captions.
-- Sections 1.1 and 1.2 always open the same player, including older bookmarks.
+- All four sections in chapter 1 open the same player, including older bookmarks.
   The original step data still supplies positions, quizzes and memory questions.
   Sections without visual topics retain the basic reader fallback.
 
@@ -36,6 +36,21 @@ pieces and is separate from the historical game. The introduction draws on
 The [Opera Game](https://www.chess.com/terms/opera-game-chess) positions come
 from the recorded game in `data/source/games.pgn`.
 
+## Strategy and review in sections 1.3 and 1.4
+
+The promotion race starts from [Kramnik–Adams, Wijk aan Zee 2000](https://historicchessgames.com/games/tata-steel-hoogovens-wijk-aan-zee-2000-kramnik-adams-2/).
+After White's push the lesson explores a hypothetical queen capture.
+Two studies cover rerouting and development. The section ends with
+[Kasimdzhanov–Anand, Linares 2005](https://historicchessgames.com/games/linares-2005-kasimdzhanov-anand-33/),
+where a pawn push limits several pieces.
+
+The chapter test uses Réti–Tartakower, a Sicilian study and
+[Short–Topalov, Novgorod 1997](https://historicchessgames.com/games/novgorod-1997-short-topalov-20/).
+In the last decision either recapture starts the comparison. Topalov played
+the pawn capture. The queen capture is analysis. The final lesson returns to
+the game after the queen trade. Tests check the historical positions and moves
+against the PGN, separately from the analysis lines.
+
 ## Generate
 
 Content is produced by a resumable pipeline (the same shape as Parhako's):
@@ -47,8 +62,9 @@ Content is produced by a resumable pipeline (the same shape as Parhako's):
 
 The model workflow drafts and validates a section, runs up to one repair,
 then rebuilds the manifest and commits the result. The authored sections
-1.1 and 1.2 use the same generate command to build directly from their
+in chapter 1 use the same generate command to build directly from their
 syllabus specs. Their `visualTopics` reference starting steps by title.
+Set `"orientation": "black"` on a topic to show Black at the bottom.
 `reader/story.js` replays the same frames in the browser and validator.
 For a full text slide, use a `reading` frame that names a written step by
 title. Separate the step's plain-text paragraphs with blank lines and supply
@@ -60,7 +76,7 @@ of the UTF-8 caption's SHA-256. Regenerate the clip when changing a caption.
 - `npm run queue -- list` — what's done, what's pending
 - `npm run validate -- --all` — replay the sections and seed games
 - `npm test` — check validator regressions
-- `npm run generate -- 1.3 --dry` — inspect the prompt without calling the model
+- `npm run generate -- 1.3 --dry` — preview the authored section without writing files
 
 ## Structure
 

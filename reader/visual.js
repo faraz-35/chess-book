@@ -30,16 +30,16 @@ function button(label, action, style = "quiet") {
   return el;
 }
 
-function miniBoard(fen) {
+function miniBoard(fen, orientation) {
   const board = document.createElement("span");
   board.className = "thumbnail";
   board.setAttribute("aria-hidden", "true");
-  for (const row of new Chess(fen).board()) {
-    for (const piece of row) {
-      const square = document.createElement("i");
-      if (piece) square.style.backgroundImage = `url(${PIECES[piece.color + piece.type.toUpperCase()]})`;
-      board.append(square);
-    }
+  const pieces = new Chess(fen).board().flat();
+  if (orientation === "black") pieces.reverse();
+  for (const piece of pieces) {
+    const square = document.createElement("i");
+    if (piece) square.style.backgroundImage = `url(${PIECES[piece.color + piece.type.toUpperCase()]})`;
+    board.append(square);
   }
   return board;
 }
@@ -195,7 +195,7 @@ class VisualPlayer {
     this.dragBoard();
     topics.forEach((topic, index) => {
       const tile = button(`<span>${topic.title}</span>`, () => this.select(index), "topic");
-      const preview = miniBoard(topic.fen);
+      const preview = miniBoard(topic.fen, topic.orientation);
       if (topic.flash) preview.classList.add("recall");
       tile.prepend(preview);
       $("#topics").append(tile);
@@ -244,6 +244,7 @@ class VisualPlayer {
     if (!this.topics[index]) index = 0;
     this.topicIndex = index;
     this.topic = this.topics[index];
+    this.board.orient(this.topic.orientation === "black");
     this.frames = this.topic.frames;
     this.branch = null;
     $("#opening").textContent = this.topic.position;
@@ -382,8 +383,7 @@ class VisualPlayer {
     const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
     for (const piece of Object.values(this.board.pieceEls)) {
       const [square] = squares.splice(Math.floor(Math.random() * squares.length), 1);
-      const x = (square.charCodeAt(0) - 97) * 100;
-      const y = (8 - Number(square[1])) * 100;
+      const [x, y] = this.board.center(square).map(n => (n - .5) * 100);
       piece.animate([{ transform: piece.style.transform }, { transform: `translate(${x}%, ${y}%)` }],
         { duration: still ? 0 : 900, delay: still ? 0 : 1300, easing: "ease-in-out", fill: "forwards" });
     }
@@ -427,9 +427,8 @@ class VisualPlayer {
   }
 
   drawArrow(from, to, tone) {
-    const center = (sq) => [sq.charCodeAt(0) - 96.5, 8.5 - Number(sq[1])];
-    const [x, y] = center(from);
-    const [endX, endY] = center(to);
+    const [x, y] = this.board.center(from);
+    const [endX, endY] = this.board.center(to);
     const length = Math.hypot(endX - x, endY - y);
     const angle = Math.atan2(endY - y, endX - x) * 180 / Math.PI;
     const start = this.board.pieceEls[from] ? 0.31 : 0.08;
