@@ -53,3 +53,4 @@
 2026-12-17T16:51:40.331Z  built authored section 3.2 — 7 steps, 4 quizzes
 2026-12-17T16:53:24.733Z  verified all 24 Chapter 3 decisions, the chapter handoff, branch reset and closing slide in the reader
 2026-12-17T16:53:24.736Z  checked all 339 Chapter 3 audio clips, four reproducible builds, 12 sections, seed games and 25 passing tests
+2026-12-17T16:58:09.200Z  configured Vercel to publish the static reader, lesson JSON and voice clips

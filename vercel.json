@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "mkdir -p dist && cp reader/*.html reader/*.css reader/*.js dist/ && cp -R reader/voice content dist/",
+  "outputDirectory": "dist"
+}
