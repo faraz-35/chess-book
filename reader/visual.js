@@ -97,7 +97,14 @@ export function startVisual(doc, id, Board) {
   const slide = player.slides[Number(url.searchParams.get("slide")) - 1];
   player.select(slide?.topic ?? Number(url.searchParams.get("topic")) - 1, false, slide?.index);
   fetch("../content/index.json").then((res) => res.json()).then((index) => {
+    let chapter;
     for (const entry of index.sections) {
+      if (entry.chapter !== chapter) {
+        chapter = entry.chapter;
+        const heading = document.createElement("h2");
+        heading.textContent = chapter;
+        $("#sections").append(heading);
+      }
       const link = document.createElement("a");
       link.href = `?s=${entry.id}`;
       link.textContent = entry.section;
@@ -106,6 +113,7 @@ export function startVisual(doc, id, Board) {
     }
     const current = index.sections.findIndex((section) => section.id === id);
     player.nextSection = index.sections[current + 1];
+    player.changesChapter = player.nextSection && player.nextSection.chapter !== doc.chapter;
     if (player.last && !player.question) player.nextAction();
   });
 }
@@ -479,7 +487,9 @@ class VisualPlayer {
   }
 
   nextAction() {
-    const label = this.topics[this.topicIndex + 1] ? "Next lesson" : this.nextSection ? "Next section" : "Contents";
+    let label = "Contents";
+    if (this.topics[this.topicIndex + 1]) label = "Next lesson";
+    else if (this.nextSection) label = this.changesChapter ? "Next chapter" : "Next section";
     $("#actions").replaceChildren(button(label + icon("arrow"), () => this.advance(), "primary"));
   }
 
@@ -524,6 +534,8 @@ class VisualPlayer {
         if (i === this.index) step.setAttribute("aria-current", "step");
         actions.append(step);
       });
+      // Keep the current move visible without adding rows beneath long demonstrations.
+      actions.scrollLeft = actions.scrollWidth;
     }
     if (frame.hint) {
       assist.append(button(`${icon("hint")} Hint`, () => this.hint()));

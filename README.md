@@ -22,7 +22,7 @@ it in chess.js before it ships.
   choice plays first, then the board resets to show the other line.
 - Tap a square name in a caption to locate it. The timeline and arrow keys
   let you revisit individual positions. Muting switches to timed captions.
-- All four sections in chapter 1 open the same player, including older bookmarks.
+- All eight sections in chapters 1 and 2 open the same player, including older bookmarks.
   The original step data still supplies positions, quizzes and memory questions.
   Sections without visual topics retain the basic reader fallback.
 
@@ -51,6 +51,24 @@ the pawn capture. The queen capture is analysis. The final lesson returns to
 the game after the queen trade. Tests check the historical positions and moves
 against the PGN, separately from the analysis lines.
 
+## Chapter 2 · Habits
+
+This chapter adapts the three habits and review exercises in
+[Soltis, chapter 2](https://studylib.net/doc/26976820/what-it-takes-to-become-a-chess-master)
+into original lessons. Use the chapter menu below the board to jump between sections.
+
+| Section | What to practise | Board examples |
+| --- | --- | --- |
+| 2.1 Finding Targets | Notice loose pawns and future entry squares. Switch targets to keep the initiative or defend actively. | Morphy, Grischuk, Volkov and a [Philidor rook ending](https://www.chess.com/terms/philidor-position-chess) |
+| 2.2 Give Every Piece a Job | Reroute a piece, free a square, coordinate an attack or trade an idle piece. | Morozevich, two stages of Ståhlberg–Keres and Karpov |
+| 2.3 How Far to Calculate | Compare winning routes, test a plan against a dangerous reply and visualize an ending before exchanging. | Shirov–Carlsen, Karjakin–Onischuk and two stages of Lautier–Cvitan |
+| 2.4 The Habits Test | Make nine decisions, including a defensive calculation and a choice before the time control. Practise reviewing your own decisions. | Smyslov, Leko, Kholmov and Shirov |
+
+The twelve additional game scores come from the [PGN Mentor player archives](https://www.pgnmentor.com/files.html).
+The Opera Game reuses the chapter 1 score. The Philidor position is a study.
+In the historical comparisons, Shirov played the queen move and Kholmov kept
+the queens on. The alternatives are analysis. Either order is playable.
+
 ## Generate
 
 Content is produced by a resumable pipeline (the same shape as Parhako's):
@@ -62,7 +80,7 @@ Content is produced by a resumable pipeline (the same shape as Parhako's):
 
 The model workflow drafts and validates a section, runs up to one repair,
 then rebuilds the manifest and commits the result. The authored sections
-in chapter 1 use the same generate command to build directly from their
+in chapters 1 and 2 use the same generate command to build directly from their
 syllabus specs. Their `visualTopics` reference starting steps by title.
 Set `"orientation": "black"` on a topic to show Black at the bottom.
 `reader/story.js` replays the same frames in the browser and validator.

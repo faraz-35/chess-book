@@ -34,3 +34,13 @@
 2026-12-17T15:32:37.523Z  Added three recorded games and completed chapter 1 with eight new visual lessons, seven narrated slides, five exercises and 88 new voice clips
 2026-12-17T15:32:37.525Z  Enlarged the lesson view across screen sizes and added Black orientation for positions, previews, arrows and keyboard navigation
 2026-12-17T15:32:37.525Z  Verified all five new exercises and both comparison orders in the reader, checked responsive layouts, matched authored JSON, decoded 185 clips and passed all 24 tests and full validation
+2026-12-17T16:26:39.618Z  built authored section 2.1 — 7 steps, 4 quizzes
+2026-12-17T16:26:39.976Z  built authored section 2.2 — 8 steps, 4 quizzes
+2026-12-17T16:26:40.302Z  built authored section 2.3 — 8 steps, 4 quizzes
+2026-12-17T16:27:08.713Z  built authored section 2.4 — 8 steps, 4 quizzes
+2026-12-17T16:28:20.859Z  built authored section 2.3 — 8 steps, 4 quizzes
+2026-12-17T16:28:21.169Z  built authored section 2.4 — 8 steps, 4 quizzes
+2026-12-17T16:30:59.332Z  Added twelve game scores from PGN Mentor for chapter 2 and matched all fifteen historical lesson segments to the seed games
+2026-12-17T16:30:59.334Z  Completed Habits with sixteen lessons, fifteen narrated text slides, sixteen move decisions and eleven target questions across sections 2.1 to 2.4
+2026-12-17T16:30:59.334Z  Grouped the section menu by chapter, added the chapter handoff and kept long move histories on a single scrollable row
+2026-12-17T16:30:59.334Z  Played all 27 decisions in the browser, verified the chapter handoff and exit, decoded all 260 new clips and checked reproducible section builds, full validation and 25 tests

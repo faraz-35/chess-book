@@ -53,6 +53,58 @@
         "Which recapture?",
         "Reassess after a trade"
       ]
+    },
+    {
+      "id": "2.1",
+      "chapter": "Chapter 2 · Habits",
+      "section": "2.1 — Finding Targets",
+      "file": "content/2.1.json",
+      "steps": 7,
+      "topics": [
+        "Two wings at once",
+        "An empty target",
+        "Pass the attack on",
+        "Defend with a threat"
+      ]
+    },
+    {
+      "id": "2.2",
+      "chapter": "Chapter 2 · Habits",
+      "section": "2.2 — Give Every Piece a Job",
+      "file": "content/2.2.json",
+      "steps": 8,
+      "topics": [
+        "A bishop takes the long way",
+        "Clear a seat",
+        "Count partnerships",
+        "Trade to improve"
+      ]
+    },
+    {
+      "id": "2.3",
+      "chapter": "Chapter 2 · Habits",
+      "section": "2.3 — How Far to Calculate",
+      "file": "content/2.3.json",
+      "steps": 8,
+      "topics": [
+        "Two winning moves",
+        "Picture the attack",
+        "Remove two rooks",
+        "The king arrives"
+      ]
+    },
+    {
+      "id": "2.4",
+      "chapter": "Chapter 2 · Habits",
+      "section": "2.4 — The Habits Test",
+      "file": "content/2.4.json",
+      "steps": 8,
+      "topics": [
+        "A rook with time to spare",
+        "One move for safety",
+        "The last minute",
+        "Three pawns in a line"
+      ]
     }
   ]
 }

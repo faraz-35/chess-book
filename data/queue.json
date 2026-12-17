@@ -35,6 +35,42 @@
       "note": "7 steps · 3 quizzes",
       "status": "done",
       "updated": "2026-12-17"
+    },
+    {
+      "id": "2.1",
+      "chapter": "Habits",
+      "title": "Finding Targets",
+      "attempts": 0,
+      "note": "7 steps · 4 quizzes",
+      "status": "done",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "2.2",
+      "chapter": "Habits",
+      "title": "Give Every Piece a Job",
+      "attempts": 0,
+      "note": "8 steps · 4 quizzes",
+      "status": "done",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "2.3",
+      "chapter": "Habits",
+      "title": "How Far to Calculate",
+      "attempts": 0,
+      "note": "8 steps · 4 quizzes",
+      "status": "done",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "2.4",
+      "chapter": "Habits",
+      "title": "The Habits Test",
+      "attempts": 0,
+      "note": "8 steps · 4 quizzes",
+      "status": "done",
+      "updated": "2026-12-17"
     }
   ]
 }

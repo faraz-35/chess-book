@@ -163,6 +163,14 @@
   font-weight: 600;
 }
 .cinema #actions:empty { display: none; }
+.cinema #actions:has(.played) {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  gap: 6px;
+}
+.cinema .played { flex: none; }
+.cinema .played:focus-visible { outline-offset: -2px; }
 .cinema .answer { background: var(--surface); color: var(--ink); padding: 10px 16px; }
 .cinema .answer img { background: #e5e6d8; border-radius: 4px; vertical-align: middle; width: 25px; margin-right: 6px; }
 .cinema .answer.miss { background: #6e3832; }
@@ -196,8 +204,13 @@
 .cinema summary { font-size: 16px; font-weight: 550; list-style: none; }
 .cinema summary::-webkit-details-marker { display: none; }
 .cinema summary svg { width: 16px; color: var(--muted); }
-.cinema #sections { position: absolute; z-index: 3; bottom: 32px; background: #252a27; padding: 6px; border-radius: 12px; box-shadow: 0 10px 40px #0005; }
-.cinema #sections a { display: block; white-space: nowrap; padding: 12px; border-radius: 8px; }
+.cinema #sections {
+  position: absolute; z-index: 3; bottom: 32px; background: #252a27; padding: 6px;
+  border-radius: 12px; box-shadow: 0 10px 40px #0005; width: min(325px, 90vw);
+  max-height: 66svh; overflow-y: auto;
+}
+.cinema #sections h2 { margin: 12px 12px 4px; font: 600 13px/1.4 var(--ui); color: var(--muted); }
+.cinema #sections a { display: block; padding: 10px 12px; border-radius: 8px; }
 .cinema #sections [aria-current] { color: var(--mint); }
 .cinema #topics { display: grid; grid-template-columns: repeat(4,1fr); gap: 10px; margin-top: 7px; }
 .cinema .topic {

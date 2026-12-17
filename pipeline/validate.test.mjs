@@ -13,9 +13,15 @@ const pilot = JSON.parse(readFileSync(new URL("../content/1.2.json", import.meta
 const masters = JSON.parse(readFileSync(new URL("../content/1.1.json", import.meta.url), "utf8"));
 const improve = JSON.parse(readFileSync(new URL("../content/1.3.json", import.meta.url), "utf8"));
 const steering = JSON.parse(readFileSync(new URL("../content/1.4.json", import.meta.url), "utf8"));
+const habits = [1, 2, 3, 4].map(n =>
+  JSON.parse(readFileSync(new URL(`../content/2.${n}.json`, import.meta.url), "utf8")));
+const [targets, pieces, calculation, practice] = habits;
 
 test("the lesson presents each text slide once, using all paragraphs from the written step", () => {
-  for (const [doc, count] of [[masters, 6], [pilot, 2], [improve, 4], [steering, 3]]) {
+  for (const [doc, count] of [
+    [masters, 6], [pilot, 2], [improve, 4], [steering, 3],
+    [targets, 3], [pieces, 4], [calculation, 4], [practice, 4],
+  ]) {
     const topics = compileTopics(doc, Chess);
     const slides = topics.flatMap(t => t.frames).filter(frame => frame.reading);
     assert.equal(topics[0].frames[0], slides[0]);
@@ -31,7 +37,10 @@ test("the lesson presents each text slide once, using all paragraphs from the wr
 
 test("both choices run exactly once, starting with the student's move and resetting the board", () => {
   const topics = compileTopics(pilot, Chess);
-  for (const topic of [topics[0], topics[2], compileTopics(steering, Chess)[2]]) {
+  const comparisons = [pilot, steering, ...habits].flatMap(doc =>
+    compileTopics(doc, Chess).filter(topic => topic.frames.at(-1).choices));
+  assert.equal(comparisons.length, 6);
+  for (const topic of comparisons) {
     const question = topic.frames.at(-1);
     for (const choice of question.choices) {
       const sequence = compareLines(topic, choice);
@@ -52,7 +61,7 @@ test("both choices run exactly once, starting with the student's move and resett
 });
 
 test("each original quiz is playable in the lesson from its actual position", () => {
-  for (const doc of [masters, pilot, improve, steering]) {
+  for (const doc of [masters, pilot, improve, steering, ...habits]) {
     const frames = compileTopics(doc, Chess).flatMap(t => t.frames);
     const game = new Chess(doc.baseFen);
     for (const step of doc.sections.flatMap(s => s.steps)) {
@@ -67,8 +76,8 @@ test("each original quiz is playable in the lesson from its actual position", ()
   }
 });
 
-test("the closing lessons retain all five exercises and present each from the player's side", () => {
-  for (const [doc, count] of [[improve, 2], [steering, 3]]) {
+test("the strategy and habits sections retain every move exercise from the player's side", () => {
+  for (const [doc, count] of [[improve, 2], [steering, 3], ...habits.map(doc => [doc, 4])]) {
     const topics = compileTopics(doc, Chess);
     assert.equal(topics.length, 4);
     const questions = topics.flatMap(topic => topic.frames.filter(f => f.ask || f.choices).map(f => {
@@ -79,15 +88,41 @@ test("the closing lessons retain all five exercises and present each from the pl
   }
 });
 
+test("Habits teaches target selection on the displayed board, including the nine-decision review", () => {
+  const expected = [["b7", "h3"], ["e6", "e4"], ["f7", "g6"], ["b7", "e4", "c3", "c2", "f4"]];
+  habits.forEach((doc, i) => {
+    const topics = compileTopics(doc, Chess);
+    const taps = topics.flatMap(topic => topic.frames.filter(f => f.target));
+    assert.deepEqual(taps.map(f => f.target), expected[i]);
+    for (const topic of topics) {
+      topic.frames.forEach((frame, index) => {
+        if (!frame.target) return;
+        assert.ok(frame.hint && frame.guide.includes(frame.target));
+        assert.equal(topic.frames[index + 1].before, frame.fen);
+      });
+    }
+  });
+});
+
 test("historical examples follow the seed games up to the start of any analysis", () => {
   const seeds = readFileSync(new URL("../data/source/games.pgn", import.meta.url), "utf8");
   const strategy = compileTopics(improve, Chess);
   const review = compileTopics(steering, Chess);
-  for (const [topic, event, ply] of [
+  const [find, work, think, quiz] = habits.map(doc => compileTopics(doc, Chess));
+  for (const [topic, event, ply, white] of [
     [strategy[0], "Hoogovens", 88], [strategy[3], "Linares", 39],
     [review[0], "Caro-Kann catastrophe", 16], [review[2], "Novgorod", 35], [review[3], "Novgorod", 49],
+    [find[0], "Opera Game", 12], [find[1], "39th Olympiad Men", 51, "Kamsky"],
+    [find[2], "Aeroflot Open", 40], [work[0], "RUS-Cup6", 60],
+    [work[1], "Muenchen ol", 35], [work[2], "Muenchen ol", 65], [work[3], "PlusGSM Rapid Match", 64],
+    [think[0], "Tal Mem", 64], [think[1], "39th Olympiad Men", 50, "Karjakin"],
+    [think[2], "2nd IECC", 68], [think[3], "2nd IECC", 114],
+    [quiz[0], "Alekhine mem", 62], [quiz[1], "Yopal", 54], [quiz[2], "URS-ch31", 78],
+    [quiz[3], "ch-ESP Final", 85],
   ]) {
-    const pgn = seeds.split(/(?=^\[Event )/m).find(s => s.startsWith(`[Event "${event}"]`));
+    const pgn = seeds.split(/(?=^\[Event )/m).find(s =>
+      s.startsWith(`[Event "${event}"]`) && (!white || s.includes(`[White "${white}`)));
+    assert.ok(pgn, event);
     const game = new Chess();
     assert.ok(game.load_pgn(pgn.trim()), event);
     const moves = game.history();

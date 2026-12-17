@@ -78,3 +78,189 @@ historical games of its own.
 [Result "0-1"]
 
 1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be3 Ng4 7. Bg5 h6 8. Bh4 g5 9. Bg3 Bg7 10. Be2 h5 11. Bxg4 Bxg4 12. f3 Bd7 13. Bf2 Nc6 14. O-O e6 15. Nxc6 Bxc6 16. Bd4 Be5 17. Qd2 Qf6 18. Bxe5 dxe5 19. a4 O-O 20. b3 Rfd8 21. Qe3 Qf4 22. Qxf4 gxf4 23. Rfd1 h4 24. Rxd8+ Rxd8 25. Rd1 Rc8 26. Rd2 Kf8 27. Nd1 Ke7 28. Nf2 f5 29. Kf1 fxe4 30. fxe4 a5 31. Ke2 Be8 32. Kd1 Bh5+ 33. Kc1 Rg8 34. Nd3 h3 35. gxh3 Rg1+ 36. Kb2 Bf3 37. Nxe5 Bxe4 38. Rf2 Kf6 39. Nc4 Kg5 40. h4+ Kg4 41. h5 f3 42. h6 Kf4 43. Nd2 Rg6 44. h7 Rh6 45. h8=Q Rxh8 0-1
+
+[Event "39th Olympiad Men"]
+[Site "Khanty-Mansiysk RUS"]
+[Date "2010.09.24"]
+[Round "4"]
+[White "Kamsky,G"]
+[Black "Grischuk,A"]
+[Result "0-1"]
+
+1. Nf3 c5 2. g3 g6 3. Bg2 Bg7 4. c4 Nc6 5. Nc3 d6 6. O-O e6 7. d3 Nge7 8. Bg5 h6 9.
+Bd2 b6 10. a3 Bb7 11. Rb1 Qd7 12. Qa4 Rd8 13. b4 Ba8 14. Rfd1 O-O 15. e3 g5 16. h4
+g4 17. Ne1 Ng6 18. Nb5 f5 19. Bc3 e5 20. Bd5+ Kh8 21. Ng2 Nge7 22. e4 f4 23. Kh2
+fxg3+ 24. fxg3 Rf3 25. bxc5 dxc5 26. Rf1 Bb7 27. Ba1 Rdf8 28. Rxf3 gxf3 29. Ne3 Bc8
+30. g4 h5 31. Nxa7 Nxa7 32. Qxd7 Bxd7 33. Rxb6 Bxg4 34. Rb2 Nac6 35. Kg3 Nd4 0-1
+
+[Event "Aeroflot Open"]
+[Site "Moscow RUS"]
+[Date "2005.02.18"]
+[Round "4"]
+[White "Volkov,S1"]
+[Black "Vaganian,R"]
+[Result "1-0"]
+
+1. e4 e6 2. d4 d5 3. e5 b6 4. Nf3 Qd7 5. c4 Ne7 6. Nc3 Bb7 7. Be3 h6 8. Rc1 Nbc6 9.
+a3 dxc4 10. Bxc4 Nf5 11. Qe2 Nxe3 12. fxe3 Na5 13. Bb5 c6 14. Ba4 b5 15. Bc2 Nc4 16.
+Bd3 Be7 17. O-O O-O 18. Ne4 a5 19. Rf2 Ba6 20. h3 a4 21. Nh2 f5 22. exf6 Bxf6 23.
+Nxf6+ Rxf6 24. Rxf6 gxf6 25. Ng4 1-0
+
+[Event "RUS-Cup6"]
+[Site "Krasnodar"]
+[Date "1997.??.??"]
+[Round "1"]
+[White "Morozevich, Alexander"]
+[Black "Petrushin, Alexander I"]
+[Result "1-0"]
+
+1. e4 c5 2. Nf3 d6 3. Bc4 Nf6 4. d3 Nc6 5. c3 e6 6. Bb3 Be7 7. O-O O-O 8. Re1 b6 9.
+Nbd2 Bb7 10. Nf1 Rc8 11. Ng3 Ne5 12. d4 Nxf3+ 13. Qxf3 cxd4 14. cxd4 d5 15. e5 Ne4
+16. Qg4 Nxg3 17. hxg3 Kh8 18. Qe2 f5 19. exf6 Bxf6 20. Qd3 Qd7 21. Bf4 Bc6 22. Bc2
+g6 23. Rad1 Bb5 24. Qd2 Ba6 25. Bb1 Rc6 26. Be5 Bxe5 27. Rxe5 Kg7 28. Rde1 Qf7 29.
+f4 Qf6 30. Qe3 Bc8 31. Bd3 Rc7 32. Be2 Rc6 33. b4 Qd8 34. b5 Rd6 35. Bg4 Rf6 36. Qa3
+Rf7 37. Bxe6 Bxe6 38. Rxe6 Rxe6 39. Rxe6 Qd7 40. Qe3 Qxb5 41. Qe5+ Kh6 42. g4 1-0
+
+[Event "Muenchen ol"]
+[Site "Muenchen"]
+[Date "1936.??.??"]
+[Round "16"]
+[White "Stahlberg, Gideon"]
+[Black "Keres, Paul"]
+[Result "0-1"]
+
+1. d4 e6 2. e3 f5 3. Bd3 Nf6 4. Nd2 c5 5. Ngf3 Nc6 6. O-O b6 7. c3 Be7 8. e4 cxd4 9.
+cxd4 Nb4 10. Bb1 Ba6 11. Re1 Nd3 12. Bxd3 Bxd3 13. exf5 Bxf5 14. Nc4 Rc8 15. Nce5
+O-O 16. Bg5 Nd5 17. Bxe7 Qxe7 18. Qb3 Nf6 19. Rac1 Be4 20. Ng5 Bd5 21. Qh3 Rxc1 22.
+Rxc1 h6 23. Ng6 Qe8 24. Nxf8 hxg5 25. Rc7 Qxf8 26. Rxa7 Qb8 27. Ra3 Qf4 28. Qe3 Qf5
+29. Rc3 Qb1+ 30. Rc1 Qxb2 31. Qxg5 Qxa2 32. h4 Bc6 33. h5 Qxf2+ 34. Kxf2 Ne4+ 35.
+Ke3 Nxg5 36. g4 Kf7 37. Kf4 Kf6 38. Rc2 Nf3 39. Rf2 d6 40. g5+ Nxg5 41. Rb2 e5+ 42.
+dxe5+ dxe5+ 43. Ke3 b5 44. Rc2 Be8 45. Rf2+ Ke6 46. Rh2 Nf7 47. Kd2 Nh6 0-1
+
+[Event "PlusGSM Rapid Match"]
+[Site "Warsaw POL"]
+[Date "2003.04.07"]
+[Round "1"]
+[White "Karpov,Ana"]
+[Black "Macieja,B"]
+[Result "1-0"]
+
+1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. Qc2 c5 5. dxc5 O-O 6. a3 Bxc5 7. Nf3 b6 8. Bg5 Bb7
+9. e3 Be7 10. Be2 a6 11. O-O h6 12. Bh4 d6 13. Rfd1 Qc7 14. Rac1 Nbd7 15. Bg3 Nh5
+16. Bh4 Nhf6 17. Nd2 Ne5 18. Bg3 Rac8 19. h3 Rfd8 20. Qb1 Qb8 21. b4 Qa8 22. Bf1
+Ned7 23. Bh4 Re8 24. Qb2 Qa7 25. Bg3 d5 26. cxd5 Nxd5 27. Nce4 b5 28. Nd6 Bxd6 29.
+Bxd6 N7b6 30. Rxc8 Nxc8 31. Bc5 Qb8 32. Nb3 Ncb6 33. Bxb6 Nxb6 34. Nc5 Qa8 35. Qe5
+Bc6 36. Rd4 Qb8 37. Qxb8 Rxb8 38. Nxa6 Ra8 39. Rd6 Rc8 40. Nc5 Nd5 41. e4 Nf4 42. g3
+Ng6 43. f4 Kf8 44. e5 Ne7 45. Bg2 Bxg2 46. Kxg2 Ra8 47. Na6 Nd5 1-0
+
+[Event "Tal Mem"]
+[Site "Moscow RUS"]
+[Date "2007.11.16"]
+[Round "6"]
+[White "Shirov,A"]
+[Black "Carlsen,M"]
+[Result "1-0"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Nxe4 6. d4 b5 7. Bb3 d5 8. dxe5 Be6
+9. Nbd2 Be7 10. c3 O-O 11. Re1 Nc5 12. Nd4 Nxd4 13. cxd4 Nd3 14. Re3 Nxc1 15. Rxc1
+c5 16. dxc5 Rc8 17. Rec3 b4 18. R3c2 Bf5 19. c6 Bxc2 20. Rxc2 Qa5 21. Nf3 Rfd8 22.
+Nd4 g6 23. e6 Bf6 24. exf7+ Kxf7 25. h4 Qb6 26. Rd2 Rd6 27. Nf5 Rdxc6 28. Bxd5+ Kf8
+29. Bxc6 Rxc6 30. Ne3 Bxh4 31. Qf3+ Rf6 32. Qa8+ Kg7 33. Qe4 b3 34. axb3 1-0
+
+[Event "39th Olympiad Men"]
+[Site "Khanty-Mansiysk RUS"]
+[Date "2010.09.24"]
+[Round "4"]
+[White "Karjakin,Sergey"]
+[Black "Onischuk,Al"]
+[Result "1-0"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. Re1 b5 7. Bb3 O-O 8. h3 Bb7
+9. d3 d5 10. exd5 Nxd5 11. Nxe5 Nd4 12. Bd2 c5 13. Nc3 Nxb3 14. axb3 Nb4 15. Ne4 f5
+16. Ng3 Qd5 17. Nf3 Qd7 18. Ne5 Qd5 19. Nf3 Qd7 20. Bxb4 cxb4 21. d4 Rac8 22. Qd3
+Bd6 23. Ne5 Qc7 24. Nxf5 Bxe5 25. Rxe5 Qxc2 26. Ne7+ Kh8 27. Qg3 Rcd8 28. Rae1 Qd2
+29. R1e3 Qxb2 30. Qh4 Rd6 31. Rf5 Ra8 32. Qf4 Rdd8 33. Rf7 1-0
+
+[Event "2nd IECC"]
+[Site "Ohrid MKD"]
+[Date "2001.06.01"]
+[Round "1"]
+[White "Lautier,J"]
+[Black "Cvitan,O"]
+[Result "1-0"]
+
+1. d4 Nf6 2. c4 e6 3. Nc3 Bb4 4. e3 c5 5. Ne2 cxd4 6. exd4 O-O 7. a3 Be7 8. Nf4 d6
+9. Be3 Nbd7 10. Be2 Re8 11. O-O Nf8 12. b4 Ng6 13. Nxg6 hxg6 14. Bf3 Rb8 15. d5 a6
+16. Rc1 Bd7 17. c5 exd5 18. Nxd5 Nxd5 19. Bxd5 dxc5 20. Qb3 Rf8 21. Bf4 Ra8 22. Bxb7
+Be6 23. Qf3 cxb4 24. axb4 Ra7 25. Be3 Qb8 26. Bxa7 Qxa7 27. Qc6 Bxb4 28. Bxa6 Qa8
+29. Rfd1 Be7 30. h3 Qxc6 31. Rxc6 g5 32. Bc4 Bxc4 33. Rxc4 g6 34. Rd7 Bf6 35. Rdc7
+Kg7 36. Rc8 Rxc8 37. Rxc8 Bd4 38. Rc4 Be5 39. Rc6 Kf8 40. Kf1 Ke7 41. Ke2 Kf8 42.
+Rc5 Bf6 43. Rc7 Be5 44. Rb7 Kg7 45. Kd3 Bd6 46. Kd4 Bf4 47. Kd5 Kf6 48. g3 Bd2 49.
+Kd6 Be1 50. Rb1 Bc3 51. Rb3 Be5+ 52. Kd7 Kg7 53. Rb7 Kf8 54. g4 Bd4 55. f3 Be5 56.
+Rb5 Bf4 57. Rc5 Bd2 58. Rc8+ Kg7 59. Ke8 f5 60. Rc7+ Kf6 61. Kf8 Ke5 62. Kf7 Kf4 63.
+Kxg6 fxg4 64. fxg4 Kg3 65. Rh7 1-0
+
+[Event "Alekhine mem"]
+[Site "Moscow"]
+[Date "1959.??.??"]
+[Round "2"]
+[White "Smyslov, Vassily"]
+[Black "Spassky, Boris V"]
+[Result "1-0"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be2 Nc6 7. O-O e6 8. Be3 Bd7
+9. Qe1 Nxd4 10. Bxd4 Bc6 11. Bd3 e5 12. Be3 Be7 13. Rd1 O-O 14. f3 b5 15. Ne2 Qc7
+16. Ng3 Bd7 17. h3 Rfe8 18. Qf2 Rac8 19. b3 Be6 20. a4 bxa4 21. Bxa6 Ra8 22. Bb5
+Rec8 23. bxa4 d5 24. Bb6 Qb7 25. Kh1 d4 26. a5 Bb4 27. Bd3 Bxa5 28. Bxa5 Rxa5 29. f4
+exf4 30. Qxf4 Nh5 31. Nxh5 Rxh5 32. Rb1 Qd7 33. Kg1 h6 34. Rb6 Rg5 35. Rd6 Qc7 36.
+Kh2 Qc3 37. e5 Qc7 38. Qxd4 Qa5 39. Re1 g6 40. Re2 Rc5 41. Qf4 Rd5 42. c4 Rxd3 43.
+Rxd3 Rf5 44. Qd4 Kg7 45. Rd1 g5 46. c5 Rf4 47. Qe3 Qa4 48. Rc1 Bd5 49. e6 Bxe6 50.
+c6 Rc4 51. Rxc4 Qxc4 52. Qe5+ 1-0
+
+[Event "Yopal"]
+[Site "Yopal"]
+[Date "1997.06.22"]
+[Round "3"]
+[White "Leko, Peter"]
+[Black "Rodriguez, Amador"]
+[Result "1-0"]
+
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 d6 6. Bg5 a6 7. Qd2 e6 8. O-O-O
+Bd7 9. f4 Qc7 10. Be2 Be7 11. Nb3 b5 12. Bxf6 gxf6 13. Bh5 b4 14. Ne2 a5 15. Nbd4
+Nxd4 16. Nxd4 Rc8 17. Kb1 Rg8 18. Rhe1 Kf8 19. g4 a4 20. Re3 a3 21. b3 e5 22. Nf5
+Bxf5 23. exf5 d5 24. fxe5 d4 25. Re2 fxe5 26. f6 Bd6 27. Qh6+ Ke8 28. c4 bxc3 29.
+Kc2 Kd8 30. Qxh7 Rf8 31. g5 Rb8 32. Bg4 Qc6 33. h4 Rb4 34. h5 d3+ 35. Qxd3 Rd4 36.
+Qf5 Rd2+ 37. Rexd2 cxd2+ 38. Kxd2 Kc7 39. Bf3 Bb4+ 40. Ke2 e4 41. Bxe4 1-0
+
+[Event "URS-ch31"]
+[Site "Leningrad"]
+[Date "1963.??.??"]
+[Round "?"]
+[White "Kholmov, Ratmir D"]
+[Black "Suetin, Alexey S"]
+[Result "1-0"]
+
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 e6 5. Nc3 Qc7 6. Be2 a6 7. a3 b5 8. Nxc6 dxc6
+9. O-O e5 10. Qd3 Ne7 11. a4 b4 12. Nb1 Ng6 13. Qb3 Bc5 14. Bc4 O-O 15. Be3 Qe7 16.
+Nd2 a5 17. Rad1 Nf4 18. Bxc5 Qxc5 19. Qe3 Qe7 20. Nb3 Be6 21. Bxe6 Nxe6 22. Rd2 c5
+23. Rd5 c4 24. Nc5 Rfc8 25. Nxe6 Qxe6 26. Rfd1 Qc6 27. Rb5 c3 28. b3 Rd8 29. Rbd5
+Rxd5 30. Rxd5 Qf6 31. g3 h6 32. Qd3 Kh7 33. h4 Qe6 34. Kg2 f6 35. Rd6 Qf7 36. Qf3 h5
+37. Qd3 Ra7 38. Rd8 Qg6 39. Qd5 Qf7 40. Qd3 Qe6 41. Qd1 Qf7 42. Qd6 Kg6 43. f4 exf4
+44. gxf4 Kh7 45. Kf2 Re7 46. Kf3 f5 47. e5 Re6 48. Qb8 Kg6 49. Qa8 Qe7 50. Qc8 Rb6
+51. Rf8 Re6 52. Kg2 Kh7 53. Kh3 Kg6 54. Rh8 Qf7 55. Qd8 Re7 56. Qd1 1-0
+
+[Event "ch-ESP Final"]
+[Site "Ayamonte ESP"]
+[Date "2002.10.12"]
+[Round "2"]
+[White "Vallejo Pons,F"]
+[Black "Shirov,A"]
+[Result "0-1"]
+
+1. e4 c5 2. Nf3 Nc6 3. d4 cxd4 4. Nxd4 e5 5. Nb5 d6 6. Bc4 Be6 7. Bxe6 fxe6 8. Qh5+
+g6 9. Qg4 Qd7 10. Bg5 a6 11. N5a3 b5 12. c3 h6 13. Be3 Kf7 14. O-O Nf6 15. Qf3 d5
+16. Rd1 Kg7 17. Nc2 Bd6 18. Nd2 Ne7 19. Qe2 dxe4 20. c4 bxc4 21. Nxc4 Ned5 22. Nb6
+Nxb6 23. Bxb6 Nd5 24. Ba5 Qb5 25. Qxb5 axb5 26. b4 Rhf8 27. a3 Bb8 28. Rd2 Ba7 29.
+Re1 Rac8 30. Ne3 Nxe3 31. Rd7+ Rf7 32. Rxf7+ Kxf7 33. fxe3 Rc1 34. Kf2 Rxe1 35. Kxe1
+Bxe3 36. Kd1 Ke7 37. Kc2 Kd6 38. Kb3 Bf4 39. Bb6 Bxh2 40. a4 bxa4+ 41. Kxa4 Bf4 42.
+Kb3 Kc6 43. Bc5 e3 44. Kc3 e4 45. Kc2 e2 46. Bf2 Kb5 47. Be1 Bd6 0-1
