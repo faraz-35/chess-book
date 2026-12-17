@@ -16,11 +16,15 @@ const steering = JSON.parse(readFileSync(new URL("../content/1.4.json", import.m
 const habits = [1, 2, 3, 4].map(n =>
   JSON.parse(readFileSync(new URL(`../content/2.${n}.json`, import.meta.url), "utf8")));
 const [targets, pieces, calculation, practice] = habits;
+const tactics = [1, 2, 3, 4].map(n =>
+  JSON.parse(readFileSync(new URL(`../content/3.${n}.json`, import.meta.url), "utf8")));
+const [threats, further, progress, tacticsTest] = tactics;
 
 test("the lesson presents each text slide once, using all paragraphs from the written step", () => {
   for (const [doc, count] of [
     [masters, 6], [pilot, 2], [improve, 4], [steering, 3],
     [targets, 3], [pieces, 4], [calculation, 4], [practice, 4],
+    [threats, 3], [further, 3], [progress, 3], [tacticsTest, 4],
   ]) {
     const topics = compileTopics(doc, Chess);
     const slides = topics.flatMap(t => t.frames).filter(frame => frame.reading);
@@ -37,9 +41,9 @@ test("the lesson presents each text slide once, using all paragraphs from the wr
 
 test("both choices run exactly once, starting with the student's move and resetting the board", () => {
   const topics = compileTopics(pilot, Chess);
-  const comparisons = [pilot, steering, ...habits].flatMap(doc =>
+  const comparisons = [pilot, steering, ...habits, ...tactics].flatMap(doc =>
     compileTopics(doc, Chess).filter(topic => topic.frames.at(-1).choices));
-  assert.equal(comparisons.length, 6);
+  assert.equal(comparisons.length, 9);
   for (const topic of comparisons) {
     const question = topic.frames.at(-1);
     for (const choice of question.choices) {
@@ -61,7 +65,7 @@ test("both choices run exactly once, starting with the student's move and resett
 });
 
 test("each original quiz is playable in the lesson from its actual position", () => {
-  for (const doc of [masters, pilot, improve, steering, ...habits]) {
+  for (const doc of [masters, pilot, improve, steering, ...habits, ...tactics]) {
     const frames = compileTopics(doc, Chess).flatMap(t => t.frames);
     const game = new Chess(doc.baseFen);
     for (const step of doc.sections.flatMap(s => s.steps)) {
@@ -76,8 +80,8 @@ test("each original quiz is playable in the lesson from its actual position", ()
   }
 });
 
-test("the strategy and habits sections retain every move exercise from the player's side", () => {
-  for (const [doc, count] of [[improve, 2], [steering, 3], ...habits.map(doc => [doc, 4])]) {
+test("move exercises in strategy, habits and little tactics face the player to move", () => {
+  for (const [doc, count] of [[improve, 2], [steering, 3], ...[...habits, ...tactics].map(doc => [doc, 4])]) {
     const topics = compileTopics(doc, Chess);
     assert.equal(topics.length, 4);
     const questions = topics.flatMap(topic => topic.frames.filter(f => f.ask || f.choices).map(f => {
@@ -88,12 +92,16 @@ test("the strategy and habits sections retain every move exercise from the playe
   }
 });
 
-test("Habits teaches target selection on the displayed board, including the nine-decision review", () => {
-  const expected = [["b7", "h3"], ["e6", "e4"], ["f7", "g6"], ["b7", "e4", "c3", "c2", "f4"]];
-  habits.forEach((doc, i) => {
+test("square selections have hints and leave the displayed position unchanged", () => {
+  for (const [doc, expected] of [
+    [targets, ["b7", "h3"]], [pieces, ["e6", "e4"]], [calculation, ["f7", "g6"]],
+    [practice, ["b7", "e4", "c3", "c2", "f4"]],
+    [threats, ["d5"]], [further, ["g8"]], [progress, ["f7", "a6"]],
+    [tacticsTest, ["b5", "e6", "c4", "h7"]],
+  ]) {
     const topics = compileTopics(doc, Chess);
     const taps = topics.flatMap(topic => topic.frames.filter(f => f.target));
-    assert.deepEqual(taps.map(f => f.target), expected[i]);
+    assert.deepEqual(taps.map(f => f.target), expected);
     for (const topic of topics) {
       topic.frames.forEach((frame, index) => {
         if (!frame.target) return;
@@ -101,7 +109,7 @@ test("Habits teaches target selection on the displayed board, including the nine
         assert.equal(topic.frames[index + 1].before, frame.fen);
       });
     }
-  });
+  }
 });
 
 test("historical examples follow the seed games up to the start of any analysis", () => {
@@ -109,6 +117,7 @@ test("historical examples follow the seed games up to the start of any analysis"
   const strategy = compileTopics(improve, Chess);
   const review = compileTopics(steering, Chess);
   const [find, work, think, quiz] = habits.map(doc => compileTopics(doc, Chess));
+  const [force, justify, convert, test] = tactics.map(doc => compileTopics(doc, Chess));
   for (const [topic, event, ply, white] of [
     [strategy[0], "Hoogovens", 88], [strategy[3], "Linares", 39],
     [review[0], "Caro-Kann catastrophe", 16], [review[2], "Novgorod", 35], [review[3], "Novgorod", 49],
@@ -119,6 +128,14 @@ test("historical examples follow the seed games up to the start of any analysis"
     [think[2], "2nd IECC", 68], [think[3], "2nd IECC", 114],
     [quiz[0], "Alekhine mem", 62], [quiz[1], "Yopal", 54], [quiz[2], "URS-ch31", 78],
     [quiz[3], "ch-ESP Final", 85],
+    [force[0], "2nd London Chess Classic", 34], [force[1], "2nd London Chess Classic", 40],
+    [force[2], "Bundesliga 9192", 28], [force[3], "20th Amber Rapid", 34],
+    [justify[0], "URS Spartakiad", 41], [justify[1], "Groningen PCA", 20],
+    [justify[2], "IBM", 34], [justify[3], "IBM", 50],
+    [convert[0], "Portoroz Interzonal", 34], [convert[1], "Portoroz Interzonal", 48],
+    [convert[3], "URS Spartakiad", 129],
+    [test[0], "Amber Blindfold", 26], [test[1], "NLD-ch", 22],
+    [test[2], "World Championship 24th", 26], [test[3], "Thessaloniki ol (Men)", 24],
   ]) {
     const pgn = seeds.split(/(?=^\[Event )/m).find(s =>
       s.startsWith(`[Event "${event}"]`) && (!white || s.includes(`[White "${white}`)));
@@ -129,7 +146,8 @@ test("historical examples follow the seed games up to the start of any analysis"
     game.reset();
     for (const move of moves.slice(0, ply)) game.move(move);
     assert.equal(topic.fen, game.fen(), event);
-    const frames = topic.frames.at(-1).choices?.[0].frames ?? topic.frames;
+    const played = topic.frames.at(-1).choices?.[0].frames ?? [];
+    const frames = [...topic.frames, ...played];
     for (const frame of frames) {
       if (frame.kind === "Analysis") break;
       if (!frame.move) continue;

@@ -105,6 +105,58 @@
         "The last minute",
         "Three pawns in a line"
       ]
+    },
+    {
+      "id": "3.1",
+      "chapter": "Chapter 3 · Little Tactics",
+      "section": "3.1 — A Threat with a Purpose",
+      "file": "content/3.1.json",
+      "steps": 7,
+      "topics": [
+        "Where is the knight going?",
+        "Step into the pin",
+        "Before you take back",
+        "A sacrifice for a square"
+      ]
+    },
+    {
+      "id": "3.2",
+      "chapter": "Chapter 3 · Little Tactics",
+      "section": "3.2 — One Move Further",
+      "file": "content/3.2.json",
+      "steps": 7,
+      "topics": [
+        "The queen goes closer",
+        "Who guards the pawn?",
+        "The bishop comes back",
+        "Put the queen in front"
+      ]
+    },
+    {
+      "id": "3.3",
+      "chapter": "Chapter 3 · Little Tactics",
+      "section": "3.3 — Turning Pressure into Progress",
+      "file": "content/3.3.json",
+      "steps": 7,
+      "topics": [
+        "A race for two squares",
+        "Draw the defenders across",
+        "Make the passer stick",
+        "What Tal did with the edge"
+      ]
+    },
+    {
+      "id": "3.4",
+      "chapter": "Chapter 3 · Little Tactics",
+      "section": "3.4 — The Little Tactics Test",
+      "file": "content/3.4.json",
+      "steps": 8,
+      "topics": [
+        "The blocked file",
+        "A color worth owning",
+        "Same fork, different diagonal",
+        "The threat that comes back"
+      ]
     }
   ]
 }

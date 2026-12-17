@@ -71,6 +71,42 @@
       "note": "8 steps · 4 quizzes",
       "status": "done",
       "updated": "2026-12-17"
+    },
+    {
+      "id": "3.1",
+      "chapter": "Little Tactics",
+      "title": "A Threat with a Purpose",
+      "attempts": 0,
+      "note": "7 steps · 4 quizzes",
+      "status": "done",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "3.2",
+      "chapter": "Little Tactics",
+      "title": "One Move Further",
+      "attempts": 0,
+      "note": "7 steps · 4 quizzes",
+      "status": "done",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "3.3",
+      "chapter": "Little Tactics",
+      "title": "Turning Pressure into Progress",
+      "attempts": 0,
+      "note": "7 steps · 4 quizzes",
+      "status": "done",
+      "updated": "2026-12-17"
+    },
+    {
+      "id": "3.4",
+      "chapter": "Little Tactics",
+      "title": "The Little Tactics Test",
+      "attempts": 0,
+      "note": "8 steps · 4 quizzes",
+      "status": "done",
+      "updated": "2026-12-17"
     }
   ]
 }

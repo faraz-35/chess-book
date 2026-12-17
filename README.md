@@ -22,7 +22,7 @@ it in chess.js before it ships.
   choice plays first, then the board resets to show the other line.
 - Tap a square name in a caption to locate it. The timeline and arrow keys
   let you revisit individual positions. Muting switches to timed captions.
-- All eight sections in chapters 1 and 2 open the same player, including older bookmarks.
+- All twelve sections in chapters 1–3 open the same player, including older bookmarks.
   The original step data still supplies positions, quizzes and memory questions.
   Sections without visual topics retain the basic reader fallback.
 
@@ -69,6 +69,25 @@ The Opera Game reuses the chapter 1 score. The Philidor position is a study.
 In the historical comparisons, Shirov played the queen move and Kholmov kept
 the queens on. The alternatives are analysis. Either order is playable.
 
+## Chapter 3 · Little Tactics
+
+The lessons adapt [Soltis, chapter 3](https://studylib.net/doc/26976820/what-it-takes-to-become-a-chess-master).
+After each exchange, look for an improvement that survives a good defense.
+
+| Section | What to practise | Board examples |
+| --- | --- | --- |
+| 3.1 A Threat with a Purpose | Use a temporary lead, fight a pin, interrupt a recapture and create lasting pawn targets. | McShane–Carlsen, Hertneck–Vaganian and Grischuk–Giri |
+| 3.2 One Move Further | Compare the capture and the refusal. Turn a small concession into an entry square. | Smyslov–Tal, Bareev–Yudasin and Botvinnik–Szilágyi |
+| 3.3 Turning Pressure into Progress | Stop a knight maneuver, switch wings, protect a passer and count the moves to promotion. | Averbakh–Neikirch, a study and the finish of Smyslov–Tal |
+| 3.4 The Little Tactics Test | Find the problem piece or target, play a move and judge the result. | Anand–Topalov, Piket–Timman, Botvinnik–Tal and Vaganian–Hübner |
+
+The eleven game scores come from the [PGN Mentor player archives](https://www.pgnmentor.com/files.html).
+In the comparisons, Hertneck inserted a knight move, Yudasin retreated the bishop
+and Szilágyi blocked with a pawn. The other branches are analysis.
+The protected passer in 3.3 is a composed position. In 3.4, the knight routes
+starting with 14.Ng5 and 18.Nf3 are analysis. Anand played 14.Qc1 and Piket
+played 18.Bh6. The lessons also explore possible play after Smyslov and Hübner resigned.
+
 ## Generate
 
 Content is produced by a resumable pipeline (the same shape as Parhako's):
@@ -80,7 +99,7 @@ Content is produced by a resumable pipeline (the same shape as Parhako's):
 
 The model workflow drafts and validates a section, runs up to one repair,
 then rebuilds the manifest and commits the result. The authored sections
-in chapters 1 and 2 use the same generate command to build directly from their
+in chapters 1–3 use the same generate command to build directly from their
 syllabus specs. Their `visualTopics` reference starting steps by title.
 Set `"orientation": "black"` on a topic to show Black at the bottom.
 `reader/story.js` replays the same frames in the browser and validator.
