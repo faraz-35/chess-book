@@ -1,8 +1,8 @@
 # chess-book
 
 An interactive chess book. Watch a position unfold, hear the explanation
-and play the next move. The full written lessons are also available with
-a board that follows the text.
+and play the next move. Theory and history appear alongside the relevant
+position, with the same words in the narration and captions.
 
 Built on Andrew Soltis's *What It Takes to Become a Chess Master*
 (Batsford 2012). All explanations are original — the book's ideas, not its
@@ -14,18 +14,24 @@ it in chess.js before it ships.
     npm install
     npm run read          # → http://localhost:8878/
 
-- **Watch** opens the four visual lessons in each of sections 1.1 and 1.2.
-  Press play or make a move to start narration. Click a square name in the
-  captions to locate it. Choose a timeline segment to replay a move.
-  The player waits at each exercise. With sound off it uses timed captions.
-- **Read** opens the written lesson. Section 1.2 also offers Guided mode.
-- In Scroll mode the board follows the article. In Guided mode, Back and Next
-  move between the same positions one at a time. Switch modes inside the lesson
-  to keep your place.
-- `←` / `→` jump between steps.
-- In a puzzle, click a piece, then its square. "show the move" appears if
-  you want it. Anywhere else, the board is free play — a "reset the board"
-  link appears the moment you move something.
+- Open a section and press **Start lesson**. Playback pauses for your moves.
+  Drag a piece or tap its starting and ending squares. In comparisons, your
+  choice plays first, then the board resets to show the other line.
+- Tap a square name in a caption to locate it. The timeline and arrow keys
+  let you revisit individual positions. Muting switches to timed captions.
+- Sections 1.1 and 1.2 always open the same player, including older bookmarks.
+  The original step data still supplies positions, quizzes and memory questions.
+  Sections without visual topics retain the basic reader fallback.
+
+## Background for section 1.1
+
+The memory exercise adapts the short recall task described by
+[Chase and Simon](https://gwern.net/doc/psychology/chess/1973-chase.pdf).
+The eight-second exercise is our own. The shuffled illustration uses the same
+pieces and is separate from the historical game. The introduction draws on
+[research on cognitive ability and chess skill](https://www.sciencedirect.com/science/article/pii/S0160289616301593).
+The [Opera Game](https://www.chess.com/terms/opera-game-chess) positions come
+from the recorded game in `data/source/games.pgn`.
 
 ## Generate
 

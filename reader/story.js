@@ -16,6 +16,10 @@ export function compileTopics(doc, Chess) {
     const line = new Chess(fen);
     return frames.map((frame, index) => {
       const before = line.fen();
+      if (frame.illustration && (frame.illustration !== "shuffle" || frame.move || frame.ask || frame.target ||
+          frame.choices || frame.memory || frame.focus || frame.arrows)) {
+        throw Error("Shuffled illustrations must be separate from playable positions");
+      }
       const move = frame.move ? line.move(frame.move) : null;
       if (frame.move && !move) throw Error(`Illegal move ${frame.move} at ${before}`);
       if (!frame.caption?.trim() || !/^[a-f0-9]{12}$/.test(frame.audio)) throw Error("Missing caption or voice");
@@ -36,7 +40,11 @@ export function compileTopics(doc, Chess) {
       const choices = frame.choices?.map((choice) => {
         const branch = sequence(choice.frames, line.fen());
         if (!branch[0].move) throw Error("Comparison needs a candidate move");
-        return { ...choice, frames: branch, move: branch[0].move };
+        if (!choice.compare || choice.compare.move || choice.compare.choices) {
+          throw Error("Introduce the comparison from the original position");
+        }
+        const [compare] = sequence([choice.compare], line.fen());
+        return { ...choice, compare, frames: branch, move: branch[0].move };
       });
       if (choices && choices[0].move.san === choices[1].move.san) throw Error("Duplicate candidate");
       return { ...frame, move, before, fen: line.fen(), choices };
@@ -60,6 +68,15 @@ export function compileTopics(doc, Chess) {
         }
       }
     }
-    return { ...topic, frames, ...start };
+    // The order of the lines is unknown until the move, but their combined length is fixed.
+    const choices = frames.at(-1).choices;
+    const frameCount = frames.length + (choices ? 1 + choices[0].frames.length + choices[1].frames.length : 0);
+    return { ...topic, frames, frameCount, ...start };
   });
+}
+
+// Both replies belong to the lesson. The student's choice determines which plays first.
+export function compareLines(topic, choice) {
+  const other = topic.frames.at(-1).choices.find(candidate => candidate !== choice);
+  return [...topic.frames, ...choice.frames, { ...other.compare, reset: true }, ...other.frames];
 }

@@ -6,8 +6,55 @@ import { join } from "node:path";
 import { test } from "node:test";
 import { fileURLToPath } from "node:url";
 import { validateSection } from "./validate.mjs";
+import { Chess } from "chess.js";
+import { compileTopics, compareLines } from "../reader/story.js";
 
 const pilot = JSON.parse(readFileSync(new URL("../content/1.2.json", import.meta.url), "utf8"));
+const masters = JSON.parse(readFileSync(new URL("../content/1.1.json", import.meta.url), "utf8"));
+
+test("both choices run exactly once, starting with the student's move and resetting the board", () => {
+  const topics = compileTopics(pilot, Chess);
+  for (const topic of [topics[0], topics[2]]) {
+    const question = topic.frames.at(-1);
+    for (const choice of question.choices) {
+      const sequence = compareLines(topic, choice);
+      assert.equal(sequence.length, topic.frameCount);
+      const frames = sequence.slice(topic.frames.length);
+      const reset = frames.findIndex(frame => frame.reset);
+      const other = question.choices.find(candidate => candidate !== choice);
+      assert.deepEqual(frames.slice(0, reset), choice.frames);
+      assert.equal(frames[reset].fen, question.fen);
+      assert.equal(frames[reset + 1].before, question.fen);
+      assert.deepEqual(frames.slice(reset + 1), other.frames);
+    }
+  }
+  const push = topics[2].frames.at(-1).choices[0];
+  assert.equal(push.frames.length, 1);
+  assert.equal(push.frames[0].fen, topics[3].fen);
+  assert.equal(topics[3].frames[1].ask, "cxd4");
+});
+
+test("each original quiz is playable in the lesson from its actual position", () => {
+  for (const doc of [masters, pilot]) {
+    const frames = compileTopics(doc, Chess).flatMap(t => t.frames);
+    const game = new Chess(doc.baseFen);
+    for (const step of doc.sections.flatMap(s => s.steps)) {
+      if (step.fen) game.load(step.fen);
+      for (const move of step.moves ?? []) game.move(move);
+      if (!step.quiz) continue;
+      const answers = frames.filter(f => f.fen === game.fen())
+        .flatMap(f => f.choices?.map(choice => choice.move.san) ?? [f.ask]);
+      assert.ok(answers.includes(step.quiz.solution), step.title);
+      game.move(step.quiz.solution);
+    }
+  }
+});
+
+test("the shuffled memory illustration never changes the game", () => {
+  const frames = compileTopics(masters, Chess)[1].frames;
+  const index = frames.findIndex(frame => frame.illustration === "shuffle");
+  assert.equal(frames[index - 1].fen, frames[index + 1].fen);
+});
 
 test("memory answers must match the hidden position", () => {
   const doc = JSON.parse(readFileSync(new URL("../content/1.1.json", import.meta.url), "utf8"));
@@ -22,7 +69,10 @@ test("the pilot replays each variation from its quiz position and carries only t
 
 const invalidChess = [
   ["illegal visual branch", (doc) => {
-    doc.visualTopics[0].frames[0].choices[0].frames[1].move = "Qh8#";
+    doc.visualTopics[0].frames.at(-1).choices[0].frames[1].move = "Qh8#";
+  }, "visualTopics"],
+  ["outdated comparison recording", (doc) => {
+    doc.visualTopics[0].frames.at(-1).choices[1].compare.caption = "Changed comparison";
   }, "visualTopics"],
   ["invalid board arrow", (doc) => {
     doc.visualTopics[0].frames[0].arrows = ["a1i9"];
@@ -31,7 +81,7 @@ const invalidChess = [
     doc.visualTopics[0].frames[0].caption = "Changed narration";
   }, "visualTopics"],
   ["outdated hint recording", (doc) => {
-    doc.visualTopics[0].frames[0].hint = "Changed hint";
+    doc.visualTopics[0].frames.at(-1).hint = "Changed hint";
   }, "visualTopics"],
   ["invalid FEN", (doc) => { doc.baseFen = "invalid"; }, "baseFen"],
   ["illegal lesson move", (doc, steps) => { steps[1].moves[0] = "Qh8#"; }, ".moves[0]"],

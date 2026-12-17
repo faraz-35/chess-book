@@ -241,7 +241,10 @@ export function validateSection(doc) {
       const checkVoice = (frame) => {
         clip(frame.caption, frame.audio);
         if (frame.hint) clip(frame.hint, frame.hintAudio);
-        frame.choices?.forEach((choice) => choice.frames.forEach(checkVoice));
+        frame.choices?.forEach((choice) => {
+          checkVoice(choice.compare);
+          choice.frames.forEach(checkVoice);
+        });
       };
       compileTopics(doc, Chess).forEach((topic) => {
         topic.frames.forEach(checkVoice);

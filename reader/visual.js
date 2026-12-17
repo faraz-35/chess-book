@@ -1,5 +1,5 @@
 /* global Chess, PIECES */
-import { compileTopics } from "./story.js";
+import { compileTopics, compareLines } from "./story.js";
 
 const $ = (selector) => document.querySelector(selector);
 const icons = {
@@ -15,7 +15,6 @@ const icons = {
   hint: "M9 17C9 14 5 14 5 9A7 7 0 0 1 19 9C19 14 15 14 15 17ZM10 21H14",
   check: "M4 12L10 18L20 6",
   down: "M6 9L12 15L18 9",
-  list: "M4 6H20M4 12H20M4 18H15",
 };
 function icon(name) {
   const filled = ["previous", "next", "play", "pause"].includes(name);
@@ -52,7 +51,7 @@ export function startVisual(doc, id, Board) {
   document.body.innerHTML = `
     <header class="mast">
       <a class="library" href="index.html" aria-label="Contents">${icon("book")}<span>${doc.book}</span></a>
-      <a class="read" href="?s=${id}&mode=scroll">${icon("list")}Read lesson</a>
+      <span class="section-name">${doc.section}</span>
     </header>
     <main>
       <div class="scene">
@@ -69,7 +68,7 @@ export function startVisual(doc, id, Board) {
             <div id="assist"></div>
           </div>
           <div class="player">
-            <div id="timeline" role="group" aria-label="Jump to a move"></div>
+            <div id="timeline" role="group" aria-label="Lesson timeline"></div>
             <div class="transport">
               <button id="prev" title="Previous frame" aria-label="Previous frame">${icon("previous")}</button>
               <button id="play"></button>
@@ -83,13 +82,13 @@ export function startVisual(doc, id, Board) {
       </div>
       <nav class="chapters" aria-label="Lessons">
         <div class="chapter-head">
-          <details><summary>${doc.section}${icon("down")}</summary><div id="sections"></div></details>
+          <details><summary>${doc.chapter}${icon("down")}</summary><div id="sections"></div></details>
           <span id="topic-number"></span>
         </div>
         <div id="topics"></div>
       </nav>
     </main>`;
-  const player = new VisualPlayer(topics, new Board($("#board")), id);
+  const player = new VisualPlayer(topics, new Board($("#board")));
   const url = new URL(location.href);
   player.select(Number(url.searchParams.get("topic")) - 1, false);
   fetch("../content/index.json").then((res) => res.json()).then((index) => {
@@ -166,7 +165,7 @@ class Narrator {
 }
 
 class VisualPlayer {
-  constructor(topics, board, id) {
+  constructor(topics, board) {
     this.board = board;
     this.topics = topics;
     this.voice = new Narrator();
@@ -220,10 +219,10 @@ class VisualPlayer {
     this.frames = this.topic.frames;
     this.branch = null;
     const url = new URL(location.href);
+    url.searchParams.delete("mode");
     url.searchParams.set("topic", index + 1);
     history.replaceState(null, "", url);
     $("#opening").textContent = this.topic.position;
-    $("h1").textContent = this.topic.title;
     $("#topic-number").textContent = `Lesson ${index + 1} of ${this.topics.length}`;
     [...$("#topics").children].forEach((tile, i) => {
       if (index === i) tile.setAttribute("aria-current", "step");
@@ -264,7 +263,7 @@ class VisualPlayer {
       this.updateControls();
       return;
     }
-    if (this.last && !this.question) this.show(this.branch ? this.topic.frames.length : 0, true);
+    if (this.finished) this.show(this.branch ? this.topic.frames.length : 0, true);
     else this.play();
   }
 
@@ -273,6 +272,7 @@ class VisualPlayer {
     this.updateControls();
     const script = this.hinted ? { caption: this.frame.hint, audio: this.frame.hintAudio } : this.frame;
     this.voice.speak(script, () => {
+      this.finished = this.last && !this.question;
       if (this.last || this.question) this.stop();
       else this.show(this.index + 1, true);
     });
@@ -293,6 +293,7 @@ class VisualPlayer {
     if (!this.frames[index]) return;
     const serial = ++this.serial;
     this.index = index;
+    this.finished = false;
     this.paused = false;
     this.playing = false;
     this.voice.stop();
@@ -306,6 +307,9 @@ class VisualPlayer {
     this.board.hidePieces(false);
     this.board.deselect();
     const frame = this.frame;
+    const shuffle = frame.illustration === "shuffle";
+    this.board.squaresEl.inert = shuffle;
+    this.board.el.setAttribute("aria-label", shuffle ? "Illustration of randomly scattered pieces" : "Chessboard");
     this.board.setPosition(frame.before);
     this.clearFocus();
     this.render();
@@ -318,8 +322,22 @@ class VisualPlayer {
       });
     } else {
       this.decorate();
+      if (shuffle) this.scatter();
     }
     if (play) this.play();
+  }
+
+  // Only the illustration moves. Keep the original game and its square labels intact.
+  scatter() {
+    const squares = Object.keys(this.board.squares);
+    const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    for (const piece of Object.values(this.board.pieceEls)) {
+      const [square] = squares.splice(Math.floor(Math.random() * squares.length), 1);
+      const x = (square.charCodeAt(0) - 97) * 100;
+      const y = (8 - Number(square[1])) * 100;
+      piece.animate([{ transform: piece.style.transform }, { transform: `translate(${x}%, ${y}%)` }],
+        { duration: still ? 0 : 900, delay: still ? 0 : 1300, easing: "ease-in-out", fill: "forwards" });
+    }
   }
 
   clearFocus() {
@@ -396,11 +414,14 @@ class VisualPlayer {
 
   render() {
     const frame = this.frame;
+    $("h1").textContent = frame.heading ?? this.topic.title;
+    $("#opening").textContent = frame.illustration === "shuffle" ? "Shuffled illustration" : this.topic.position;
     this.caption(frame.caption);
     const game = this.game();
     const side = game.turn() === "w" ? "White" : "Black";
-    $("#turn").textContent = frame.target ? "Find the target" : game.in_checkmate() ? "Checkmate" : this.question && !frame.memory
-      ? side + " to play" : frame.move ? this.notation(frame) : "Watch";
+    $("#turn").textContent = frame.kind ?? (frame.target ? "Find the target" : game.in_checkmate() ? "Checkmate" : this.question && !frame.memory
+      ? side + " to play" : frame.move ? this.notation(frame) : "Watch");
+    $("#turn").classList.toggle("context", !!frame.kind);
     const actions = $("#actions");
     const assist = $("#assist");
     actions.replaceChildren();
@@ -417,14 +438,17 @@ class VisualPlayer {
     } else if (this.last) {
       actions.append(button(`${this.topics[this.topicIndex + 1] ? "Next lesson" : this.nextSection ? "Next section" : "Contents"} ${icon("arrow")}`, () => this.advance(), "primary"));
       if (this.branch) {
-        const alternative = this.topic.frames.at(-1).choices.find((choice) => choice !== this.branch);
-        assist.append(button(`${icon("replay")} Compare ${alternative.move.san}`, () => this.choose(alternative)),
-          button("Try again", () => this.select(this.topicIndex, false)));
+        assist.append(button(`${icon("replay")} Try again`, () => {
+          this.frames = this.topic.frames;
+          this.branch = null;
+          this.show(this.frames.length - 1);
+        }));
       }
-    } else if (this.frames.slice(0, this.index + 1).some(f => f.move)) {
+    } else if (frame.move) {
       const moves = this.frames.slice(0, this.index + 1);
+      const reset = moves.findLastIndex(f => f.reset);
       moves.forEach((f, i) => {
-        if (!f.move) return;
+        if (!f.move || i < reset) return;
         const step = button(this.notation(f), () => this.show(i), "played");
         if (i === this.index) step.setAttribute("aria-current", "step");
         actions.append(step);
@@ -452,26 +476,37 @@ class VisualPlayer {
   }
 
   updateControls() {
-    const label = this.playing ? "Pause" : this.paused ? "Resume" : this.question ? "Listen" : this.last ? "Replay" : "Play";
+    const label = this.playing ? "Pause" : this.paused ? "Resume" : this.question ? "Listen" : this.finished ? "Replay" : "Play";
     const symbol = this.playing ? "pause" : label === "Replay" ? "replay" : "play";
-    $("#play").innerHTML = icon(symbol) + (this.frames.length === 1 ? label : "");
-    $("#play").ariaLabel = $("#play").title = label;
+    const start = !this.index && !this.question && !this.playing && !this.paused;
+    $("#play").classList.toggle("start", start);
+    const { frameCount } = this.topic;
+    $("#play").innerHTML = icon(symbol) + (start ? "Start lesson" : frameCount === 1 ? label : "");
+    $("#play").ariaLabel = $("#play").title = start ? "Start lesson" : label;
     $("#sound").innerHTML = icon(this.voice.enabled ? "listen" : "muted");
     $("#sound").ariaLabel = $("#sound").title = this.voice.enabled ? "Mute narration" : "Enable narration";
     $("#prev").disabled = !this.index;
     $("#next-frame").disabled = this.question;
     $("#play").disabled = this.question && !this.voice.enabled && !this.playing;
-    $("#count").textContent = this.frames.length === 1 ? "" : `${this.index + 1} / ${this.frames.length}`;
+    $("#count").textContent = frameCount === 1 ? "" : `${this.index + 1} / ${frameCount}`;
     const timeline = $("#timeline");
-    timeline.hidden = this.frames.length === 1;
-    $("#prev").hidden = $("#next-frame").hidden = this.frames.length === 1;
+    timeline.hidden = frameCount === 1;
+    $("#prev").hidden = $("#next-frame").hidden = frameCount === 1;
     timeline.replaceChildren();
     this.frames.forEach((frame, i) => {
       const segment = button("", () => this.show(i), i <= this.index ? "past" : "");
       segment.ariaLabel = `Frame ${i + 1}`;
+      segment.title = frame.heading ?? (frame.move ? this.notation(frame) : frame.caption);
+      if (frame.kind) segment.classList.add("context");
       if (i === this.index) segment.setAttribute("aria-current", "step");
       timeline.append(segment);
     });
+    for (let i = this.frames.length; i < frameCount; i++) {
+      const pending = document.createElement("button");
+      pending.disabled = true;
+      pending.ariaLabel = pending.title = "Choose a move to see the comparison";
+      timeline.append(pending);
+    }
   }
 
   hint() {
@@ -485,7 +520,7 @@ class VisualPlayer {
 
   choose(choice) {
     this.branch = choice;
-    this.frames = [...this.topic.frames, ...choice.frames];
+    this.frames = compareLines(this.topic, choice);
     this.show(this.topic.frames.length, true);
   }
 

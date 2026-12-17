@@ -6,12 +6,12 @@
 <title>What It Takes to Become a Chess Master — an interactive course</title>
 <style>
   :root {
-    --bg: #0e1114;
-    --panel: #15181d;
-    --line: #262c33;
-    --text: #d8d4cc;
-    --dim: #8b929c;
-    --accent: #e2a75e;
+    --bg: #111413;
+    --panel: #1c201e;
+    --line: #323735;
+    --text: #f6f4ee;
+    --dim: #a5afa9;
+    --accent: #9be3bf;
   }
   * { box-sizing: border-box; margin: 0; }
   body {
@@ -37,23 +37,16 @@
     text-transform: uppercase; color: var(--accent);
   }
   .row {
-    display: flex; align-items: baseline; gap: 14px;
+    display: flex; align-items: center; gap: 14px;
     padding: 13px 2px; border-bottom: 1px solid var(--line);
   }
   .row:first-of-type { border-top: 1px solid var(--line); }
   .row .id { font: 500 13px -apple-system, sans-serif; color: var(--dim); min-width: 30px; }
   .row .name { flex: 1; font-size: 17px; }
-  .row .name a { display: block; }
+
   .row small { color: var(--dim); display: block; font: 13px/1.5 -apple-system, sans-serif; }
-  .modes a:first-child { background: var(--text); color: var(--bg); }
-  .row .meta { font: 12px -apple-system, sans-serif; color: var(--dim); }
-  .row.missing { opacity: .4; }
-  .row.missing .name { color: var(--dim); }
-  .modes { display: flex; gap: 8px; }
-  .modes a {
-    border-radius: 18px; padding: 7px 11px;
-    background: var(--panel); font: 600 13px -apple-system, sans-serif;
-  }
+  .row .arrow { font: 24px -apple-system, sans-serif; color: var(--accent); }
+  .row:hover .arrow { transform: translateX(3px); }
 </style>
 </head>
 <body>
@@ -84,27 +77,13 @@
       h.innerHTML = `<span>${chapter}</span>`;
       toc.appendChild(h);
     }
-    const row = document.createElement(s.topics || s.guided ? "div" : "a");
+    const row = document.createElement("a");
     row.className = "row";
-    const href = `section.html?s=${s.id}`;
+    row.href = `section.html?s=${s.id}`;
     const title = s.section.replace(/^[\d.]+ — /, "");
-    if (s.topics) {
-      row.innerHTML = `<span class="id">${s.id}</span><span class="name"><a href="${href}">${title}</a>
-        <small>${s.topics.length} visual lessons</small></span>
-        <span class="modes">
-          <a href="${href}" aria-label="Watch ${title}">Watch</a>
-          <a href="${href}&amp;mode=scroll" aria-label="Read ${title}">Read</a>
-        </span>`;
-    } else if (s.guided) {
-      row.innerHTML = `<span class="id">${s.id}</span><span class="name">${title}</span>
-        <span class="modes">
-          <a href="${href}&amp;mode=scroll" aria-label="${title}, scroll reader">Scroll</a>
-          <a href="${href}&amp;mode=guided" aria-label="${title}, guided reader">Guided</a>
-        </span>`;
-    } else {
-      row.href = href;
-      row.innerHTML = `<span class="id">${s.id}</span><span class="name">${title}</span><span class="meta ui">${s.steps} steps</span>`;
-    }
+    const count = s.topics ? `${s.topics.length} lessons` : `${s.steps} steps`;
+    row.innerHTML = `<span class="id">${s.id}</span><span class="name">${title}
+      <small>${count}</small></span><span class="arrow" aria-hidden="true">→</span>`;
     toc.appendChild(row);
   }
 })();

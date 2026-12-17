@@ -724,17 +724,10 @@ window.addEventListener("DOMContentLoaded", async () => {
     $("#steps").innerHTML = '<p>Section unavailable. <a href="index.html">Back to the contents</a>.</p>';
     return;
   }
-  if (lesson.visualTopics && !["scroll", "guided"].includes(params.get("mode"))) {
+  if (lesson.visualTopics?.length) {
     const { startVisual } = await import("./visual.js");
     startVisual(lesson, id, Board);
     return;
-  }
-  if (lesson.visualTopics) {
-    const watch = document.createElement("a");
-    watch.href = `?s=${id}`;
-    watch.textContent = "Visual lesson";
-    watch.className = "control";
-    document.querySelector("header").append(watch);
   }
   new Reader(lesson, params.get("mode"));
   buildFooter(id);

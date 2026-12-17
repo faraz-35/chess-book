@@ -33,6 +33,22 @@
                 "start": "Pieces, or relationships?",
                 "frames": [
                   {
+                    "heading": "What do masters see?",
+                    "kind": "The idea",
+                    "caption": "You can know this opening by heart and still miss the danger. What catches your eye first?",
+                    "audio": "e4670538ff3c"
+                  },
+                  {
+                    "heading": "Three habits to train",
+                    "kind": "The idea",
+                    "caption": "Reasoning ability explains only part of chess skill. You can train yourself to spot connections, check forcing moves and recognize patterns.",
+                    "audio": "eca91c9598f9",
+                    "focus": [
+                      "c4",
+                      "g5"
+                    ]
+                  },
+                  {
                     "caption": "Which black pawn do the bishop and knight both attack?",
                     "audio": "e72d75c809cf",
                     "focus": [
@@ -45,16 +61,18 @@
                     "hintAudio": "7838346b8db2"
                   },
                   {
-                    "caption": "Both pieces attack f7. You can remember this whole pattern as one unit, called a chunk.",
-                    "audio": "48f9b00e5e02",
+                    "caption": "Two attackers, one defender. Only the king guards f7. Remembering these pieces as a single pattern is called chunking.",
+                    "audio": "a67c739307f1",
                     "focus": [
                       "c4",
                       "g5",
-                      "f7"
+                      "f7",
+                      "e8"
                     ],
                     "arrows": [
                       "c4f7",
-                      "g5f7"
+                      "g5f7",
+                      "e8f7!"
                     ]
                   },
                   {
@@ -161,8 +179,14 @@
                     "memory": true
                   },
                   {
-                    "caption": "The king is still in the middle. The knight on d7 blocks the rook on d1.",
-                    "audio": "9e44fe6985be",
+                    "heading": "A night at the opera",
+                    "kind": "History",
+                    "caption": "Paris, 1858. Paul Morphy played White at the opera. The Duke of Brunswick and Count Isouard chose Black’s moves together.",
+                    "audio": "5bb9e1c9b178"
+                  },
+                  {
+                    "caption": "The black king stayed in the center. The knight on d7 blocks the rook on d1.",
+                    "audio": "81e4cd6ad49d",
                     "focus": [
                       "e8",
                       "d7",
@@ -196,6 +220,41 @@
                       "b5d7",
                       "d7e8"
                     ]
+                  },
+                  {
+                    "heading": "What did you remember?",
+                    "kind": "Research",
+                    "caption": "The psychologist Adriaan de Groot asked players to rebuild positions after a brief look. Strong players remembered more of the board.",
+                    "audio": "be1feaa9a82a",
+                    "focus": [
+                      "b5",
+                      "d7",
+                      "e8",
+                      "c1",
+                      "d1"
+                    ]
+                  },
+                  {
+                    "heading": "What if you shuffle?",
+                    "kind": "Research",
+                    "caption": "Chase and Simon later gave players five seconds. With the pieces scattered at random, much of the master’s advantage disappeared.",
+                    "audio": "8485c95c73fb",
+                    "illustration": "shuffle"
+                  },
+                  {
+                    "heading": "Build your memory",
+                    "kind": "The idea",
+                    "caption": "Try this with each game you study. Find a pattern like this pin, look away, then put the pieces back from memory.",
+                    "audio": "cbc9cc5a9ce6",
+                    "focus": [
+                      "b5",
+                      "d7",
+                      "e8"
+                    ],
+                    "arrows": [
+                      "b5d7",
+                      "d7e8"
+                    ]
                   }
                 ]
               },
@@ -205,15 +264,30 @@
                 "start": "Morphy's position — your move",
                 "frames": [
                   {
-                    "caption": "Check both sides for checks, captures and threats. What keeps your rook out of d8?",
-                    "audio": "97bea294c47c",
+                    "heading": "Morphy’s 16th move",
+                    "kind": "History",
+                    "caption": "Back at the opera, another knight stands on d7. It blocks the rook’s path to the back rank.",
+                    "audio": "0c5ca43824aa",
                     "focus": [
-                      "d1",
                       "d7",
+                      "d1",
                       "d8"
                     ],
                     "arrows": [
                       "d1d7"
+                    ]
+                  },
+                  {
+                    "heading": "Narrow the replies",
+                    "kind": "The idea",
+                    "caption": "Even in a quiet position, scan both sides for checks, captures and threats. A check makes your opponent answer immediately.",
+                    "audio": "8a5c2949bbaf",
+                    "focus": [
+                      "e8",
+                      "g5",
+                      "b3",
+                      "d1",
+                      "d7"
                     ]
                   },
                   {
@@ -225,8 +299,8 @@
                     "hintAudio": "e11ea77f5d48"
                   },
                   {
-                    "caption": "The queen gives check. The knight has to take it.",
-                    "audio": "2b08a6417043",
+                    "caption": "Morphy gives up the queen. Black has just one legal reply, and it moves the knight off the file.",
+                    "audio": "8406f58bf38a",
                     "move": "Qb8+",
                     "focus": [
                       "b8",
@@ -271,9 +345,21 @@
               },
               {
                 "title": "Smothered mate",
-                "position": "Philidor’s pattern",
+                "position": "Philidor’s Legacy",
                 "start": "Move 1 — find the check",
                 "frames": [
+                  {
+                    "heading": "A shortcut to calculation",
+                    "kind": "The idea",
+                    "caption": "Once you know a mating pattern, you can picture the finish and work out how to get there. Look at the king’s escape squares.",
+                    "audio": "499ea0ea2a8b",
+                    "focus": [
+                      "g8",
+                      "h8",
+                      "g7",
+                      "h7"
+                    ]
+                  },
                   {
                     "caption": "The king has little room. Start with a knight check.",
                     "audio": "da0d9ad7196b",
@@ -299,7 +385,8 @@
                     ],
                     "arrows": [
                       "f7h8",
-                      "f8f7!"
+                      "f8f7!",
+                      "b3b8+"
                     ]
                   },
                   {
@@ -320,8 +407,8 @@
                     "hintAudio": "84f8608913a3"
                   },
                   {
-                    "caption": "Double check. The queen and knight both attack the king.",
-                    "audio": "330faed2578e",
+                    "caption": "Double check. The queen and knight both attack. Only a king move can answer both checks.",
+                    "audio": "f692e15e9c0f",
                     "move": "Nh6+",
                     "focus": [
                       "b3",
@@ -378,9 +465,25 @@
                     "hintAudio": "69d4d84dbe0d"
                   },
                   {
-                    "caption": "Smothered mate. Next time you see this wall around a king, look for the knight check.",
-                    "audio": "770cb1b4e534",
+                    "caption": "Smothered mate. The rook and pawns seal the exits, and your knight jumps over them.",
+                    "audio": "41c621a27fc5",
                     "move": "Nf7#",
+                    "focus": [
+                      "g8",
+                      "h8",
+                      "g7",
+                      "h7",
+                      "f7"
+                    ],
+                    "arrows": [
+                      "f7h8"
+                    ]
+                  },
+                  {
+                    "heading": "Recognize the cage",
+                    "kind": "The idea",
+                    "caption": "Next time you see a king crowded by its own pieces, look for a knight check. Then verify each reply.",
+                    "audio": "70d61ede0629",
                     "focus": [
                       "g8",
                       "h8",
@@ -399,7 +502,7 @@
               {
                 "subsection": "The Question",
                 "title": "The question this book answers",
-                "text": "A master is not smarter than you. Studies that gave chess players IQ tests found almost no link between IQ and rating, once you are past beginner level.\n\nSo what does the master have that you don't?\n\nNot more knowledge. Most club players know plenty of openings and rules.\n\nThe master's edge is in three skills, and all three are trainable. This section shows you the first one: <b>how masters see the board</b>."
+                "text": "General reasoning ability explains only part of the difference between players. Practice three skills here. See how pieces work together, scan for forcing moves and recognize familiar mating patterns."
               },
               {
                 "subsection": "What Masters See",
@@ -449,7 +552,7 @@
               {
                 "subsection": "The Five-Second Test",
                 "title": "What de Groot found",
-                "text": "In the 1940s, the Dutch psychologist Adriaan de Groot showed chess positions to players for a few seconds, then asked them to rebuild the position from memory.\n\nGrandmasters rebuilt it almost perfectly. Weaker players got about half the pieces right.\n\nThen he repeated the test with <b>random, nonsense positions</b> — pieces scattered with no meaning. Now the grandmasters did no better than beginners.\n\nThe master's memory is not better. His <b>chunks are better</b>: he stores a position as a handful of meaningful relationships, not 32 separate pieces.\n\nTime to test yours."
+                "text": "Adriaan de Groot asked chess players to reconstruct positions after a brief look. Strong players recalled more of the board. William Chase and Herbert Simon later compared real positions with randomly placed pieces. Much of the advantage disappeared when the familiar relationships vanished."
               },
               {
                 "title": "Memorize this",
@@ -501,11 +604,11 @@
                   ]
                 },
                 "fen": "r3kb1r/p2nqppp/5n2/1B2p1B1/4P3/1Q6/PPP2PPP/2KR3R b kq - 2 12",
-                "text": "You will see a real tournament position for 8 seconds. Then it disappears and you answer three questions.\n\nDon't memorize piece by piece. Look for <b>what is going on</b> — that is exactly what the master does."
+                "text": "You will see a position from a real game for 8 seconds. Then it disappears and you answer three questions.\n\nDon't memorize piece by piece. Look for <b>what is going on</b> — that is exactly what the master does."
               },
               {
                 "title": "How did you do?",
-                "text": "That was Morphy vs. the Duke of Brunswick and Count Isouard, Paris 1858 — the most famous game ever played, and it returns in the next section.\n\nIf you got most answers right, you were chunking: you saw White's army sweeping toward the black king, not a pile of pieces.\n\nIf you missed some, no problem. Chunks are built by <b>volume</b> — hundreds of games and annotated positions. Every section of this book adds more."
+                "text": "Paul Morphy played the Duke of Brunswick and Count Isouard at the opera in Paris in 1858. Look again at the pin. You can rebuild three pieces from a single relationship. Practice by finding a familiar pattern in each game you study."
               },
               {
                 "subsection": "Forcing Moves First",
@@ -531,7 +634,7 @@
                 "highlight": [
                   "d8"
                 ],
-                "text": "Black must <m Nxb8>capture the queen</m> — nothing else deals with the check.\n\n<b><m Rd8#>Rd8 is mate</m>.</b> The knight that ate the queen is stuck on b8, and the g5-bishop covers the king's only flight square.\n\nMorphy gave up his queen to mate with a rook, because the forcing moves — check, forced capture, mate — did all the work. He never calculated more than \"does Black have a choice here?\"\n\nThat is what matters most: <b>when forcing moves are available, they decide everything else.</b>"
+                "text": "Black must <m Nxb8>capture the queen</m>. Then <m Rd8#>the rook delivers mate</m>. The bishop covers e7. Forcing moves make calculation easier by narrowing the replies."
               },
               {
                 "subsection": "Play the Pattern",
@@ -607,7 +710,6 @@
           "id": "1.2",
           "title": "Name Your Goal",
           "hand-made": true,
-          "guided": true,
           "spec": {
             "goal": "Decide whether to play a central pawn break now or prepare it first.",
             "keyIdeas": [
@@ -742,8 +844,23 @@
                 "start": "Break now or prepare?",
                 "frames": [
                   {
-                    "caption": "White wants a pawn on d4. Play d4 now, or prepare it with h3?",
-                    "audio": "70c1f3c64a1a",
+                    "heading": "Name your goal",
+                    "kind": "The idea",
+                    "caption": "White wants two pawns side by side in the center. The move that challenges Black’s center is called a pawn break.",
+                    "audio": "36275e0b2a28",
+                    "focus": [
+                      "e4",
+                      "c3",
+                      "d4",
+                      "d2"
+                    ],
+                    "arrows": [
+                      "d2d4"
+                    ]
+                  },
+                  {
+                    "caption": "The pawn on c3 can take back on d4. Would you push now, or spend a move on h3 first?",
+                    "audio": "48fc93e92a24",
                     "focus": [
                       "d2",
                       "d4",
@@ -776,8 +893,8 @@
                             ]
                           },
                           {
-                            "caption": "Black can pin that knight to the queen.",
-                            "audio": "1dd2f56ed2da",
+                            "caption": "Black develops the bishop with a pin. The knight shields the queen, so moving it could be expensive.",
+                            "audio": "03cfbf7c3832",
                             "move": "Bg4",
                             "focus": [
                               "g4",
@@ -816,7 +933,21 @@
                               "g4d1!"
                             ]
                           }
-                        ]
+                        ],
+                        "compare": {
+                          "heading": "What if you push now?",
+                          "kind": "Compare",
+                          "caption": "Back to the starting position. Leave the h-pawn at home and watch Black’s bishop.",
+                          "audio": "054669fd2e40",
+                          "focus": [
+                            "d2",
+                            "d4",
+                            "c8"
+                          ],
+                          "arrows": [
+                            "d2d4"
+                          ]
+                        }
                       },
                       {
                         "label": "Prepare",
@@ -851,8 +982,8 @@
                             ]
                           },
                           {
-                            "caption": "The pawn takes the bishop. Spending one move on h3 took the pin away.",
-                            "audio": "908a02b3ab96",
+                            "caption": "The pawn takes the bishop. White spent one move, or tempo, to rule out that pin.",
+                            "audio": "e4eb0973bac4",
                             "move": "hxg4",
                             "focus": [
                               "h3",
@@ -863,7 +994,21 @@
                               "h3g4+"
                             ]
                           }
-                        ]
+                        ],
+                        "compare": {
+                          "heading": "What if you prepare?",
+                          "kind": "Compare",
+                          "caption": "Back to the starting position. This time, give the h-pawn a job before you push.",
+                          "audio": "692d0608f098",
+                          "focus": [
+                            "h2",
+                            "h3",
+                            "c8"
+                          ],
+                          "arrows": [
+                            "h2h3+"
+                          ]
+                        }
                       }
                     ],
                     "hintAudio": "4346a1fe8922"
@@ -944,8 +1089,8 @@
                     "hintAudio": "58886480a8e1"
                   },
                   {
-                    "caption": "This is what c3 prepared. White still has pawns on d4 and e4.",
-                    "audio": "b41868f64b66",
+                    "caption": "White still has pawns on d4 and e4. Before a pawn break, look one capture beyond the push.",
+                    "audio": "b4d4a8bee167",
                     "move": "cxd4",
                     "focus": [
                       "d4",
@@ -963,8 +1108,19 @@
                 "start": "Is the break ready here?",
                 "frames": [
                   {
-                    "caption": "Find a central pawn push that attacks a bishop. Do you need to prepare it first?",
-                    "audio": "c0f9e8563e08",
+                    "heading": "Same goal, new position",
+                    "kind": "The idea",
+                    "caption": "White wants space again. Before repeating the plan from the Ruy Lopez, check the paths of Black’s two bishops.",
+                    "audio": "01dfe28d4afa",
+                    "focus": [
+                      "c8",
+                      "d7",
+                      "c5"
+                    ]
+                  },
+                  {
+                    "caption": "Can you gain time by attacking a bishop? Play your move and picture how you’ll recapture.",
+                    "audio": "96b0aaf14eb4",
                     "focus": [
                       "c5",
                       "c8",
@@ -978,8 +1134,8 @@
                         "label": "Push now",
                         "frames": [
                           {
-                            "caption": "The push attacks the bishop on c5.",
-                            "audio": "4b0da31353e3",
+                            "caption": "The pawn attacks the bishop on c5. White gains space and makes Black deal with a threat.",
+                            "audio": "ef30a07e3885",
                             "move": "d4",
                             "focus": [
                               "d4",
@@ -988,43 +1144,22 @@
                             "arrows": [
                               "d4c5"
                             ]
-                          },
-                          {
-                            "caption": "Black takes the pawn. Look one capture further.",
-                            "audio": "7d5754da8e6e",
-                            "move": "exd4",
-                            "focus": [
-                              "d4",
-                              "c3",
-                              "c5"
-                            ],
-                            "arrows": [
-                              "c3d4"
-                            ]
-                          },
-                          {
-                            "caption": "The c-pawn takes back and attacks the bishop again.",
-                            "audio": "856fd084233c",
-                            "move": "cxd4",
-                            "focus": [
-                              "d4",
-                              "c5"
-                            ],
-                            "arrows": [
-                              "d4c5"
-                            ]
-                          },
-                          {
-                            "caption": "The bishop retreats. White gained space while Black had to respond.",
-                            "audio": "4b59d7d70562",
-                            "move": "Bb6",
-                            "focus": [
-                              "b6",
-                              "d4",
-                              "e4"
-                            ]
                           }
-                        ]
+                        ],
+                        "compare": {
+                          "heading": "Take the initiative",
+                          "kind": "Compare",
+                          "caption": "Return to the Italian position. Can White make Black respond first?",
+                          "audio": "c7979123a575",
+                          "focus": [
+                            "c5",
+                            "d3",
+                            "d4"
+                          ],
+                          "arrows": [
+                            "d3d4"
+                          ]
+                        }
                       },
                       {
                         "label": "Prepare",
@@ -1077,7 +1212,22 @@
                               "c4"
                             ]
                           }
-                        ]
+                        ],
+                        "compare": {
+                          "heading": "The cost of waiting",
+                          "kind": "Compare",
+                          "caption": "Return to the Italian position. What could Black do with the time you spend on h3?",
+                          "audio": "4de1b66c59f9",
+                          "focus": [
+                            "c8",
+                            "d7",
+                            "h2",
+                            "h3"
+                          ],
+                          "arrows": [
+                            "h2h3+"
+                          ]
+                        }
                       }
                     ],
                     "hintAudio": "36a398e30f11"
@@ -1090,8 +1240,8 @@
                 "start": "Before the next pawn break",
                 "frames": [
                   {
-                    "caption": "Before you push, picture your opponent’s reply.",
-                    "audio": "556011ff5a1b",
+                    "caption": "White has just pushed to d4. Black can save the bishop by capturing the attacking pawn. Look one move further.",
+                    "audio": "35b086482fd1",
                     "focus": [
                       "d4",
                       "e5",
@@ -1114,8 +1264,8 @@
                     "hintAudio": "9399ef661589"
                   },
                   {
-                    "caption": "Here your recapture comes with a threat.",
-                    "audio": "5b8e04d90dc3",
+                    "caption": "Your pawn takes back and attacks the bishop all over again.",
+                    "audio": "08c89709d599",
                     "move": "cxd4",
                     "focus": [
                       "d4",
@@ -1126,8 +1276,8 @@
                     ]
                   },
                   {
-                    "caption": "Name your goal. Only spend a move preparing it if that changes your opponent’s reply.",
-                    "audio": "69913601978a",
+                    "caption": "The bishop retreats. Before you spend a move preparing a break, ask which reply that move would change.",
+                    "audio": "b50b1721ee9c",
                     "move": "Bb6",
                     "focus": [
                       "b6",

@@ -18,3 +18,8 @@
 2026-12-17T10:39:17.343Z  Built the visual player for eight topics across 1.1 and 1.2, retaining the written readers
 2026-12-17T10:39:17.345Z  Generated and decoded 68 local narration clips for captions, hints and memory questions
 2026-12-17T10:39:17.345Z  Validated both published sections, visual branches, quiz positions and seed games. All 13 tests passed
+2026-12-17T11:11:06.989Z  built authored section 1.1 — 19 steps, 6 quizzes
+2026-12-17T11:11:07.203Z  built authored section 1.2 — 5 steps, 2 quizzes
+2026-12-17T11:11:30.673Z  built authored section 1.1 — 19 steps, 6 quizzes
+2026-12-17T12:45:26.188Z  Merged theory, game history and exercises in sections 1.1 and 1.2 into a single narrated player with 80 voice clips
+2026-12-17T12:45:26.191Z  Verified legacy links, both comparison orders, memory scoring and the shuffle illustration. All 17 tests and full validation passed
