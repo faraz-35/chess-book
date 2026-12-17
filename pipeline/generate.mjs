@@ -11,6 +11,7 @@ import { spawn, execFileSync } from "child_process";
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
+import chess from "chess.js";
 import { validateSection } from "./validate.mjs";
 import { start, done, fail, nextPending, findSpec, buildIndex, recordAttempt, populate } from "./queue.mjs";
 import { log } from "./log.mjs";
@@ -111,6 +112,30 @@ const counts = (doc) => {
   return { steps, quizzes };
 };
 
+function buildAuthored({ book, author, chapter, section }) {
+  const doc = {
+    book, author,
+    chapter: `Chapter ${chapter.id} · ${chapter.title}`,
+    section: `${section.id} — ${section.title}`,
+    guided: section.guided,
+    visualTopics: section.spec.visualTopics,
+    baseFen: new chess.Chess().fen(),
+    sections: [],
+  };
+  for (const { subsection, setup, ...step } of section.spec.fixedSteps) {
+    if (subsection) doc.sections.push({ title: subsection, steps: [] });
+    if (setup) {
+      const game = new chess.Chess();
+      for (const san of setup) {
+        if (!game.move(san)) throw new Error(`"${san}" is illegal in the setup for "${step.title}"`);
+      }
+      step.fen = game.fen();
+    }
+    doc.sections.at(-1).steps.push(step);
+  }
+  return doc;
+}
+
 // ---------- main ----------
 
 async function main() {
@@ -127,6 +152,22 @@ async function main() {
   }
   const { chapter, section } = found;
   const outfile = path.join(ROOT, `content/${id}.json`);
+  if (section["hand-made"] && section.spec.fixedSteps) {
+    const doc = buildAuthored(found);
+    const errors = validateSection(doc);
+    if (errors.length) throw new Error(errors.map(({ path, message }) => `${path}: ${message}`).join("\n"));
+    const json = JSON.stringify(doc, null, 2) + "\n";
+    if (dry) {
+      console.log(json);
+      return;
+    }
+    fs.writeFileSync(outfile, json);
+    buildIndex();
+    const { steps, quizzes } = counts(doc);
+    done(id, `${steps} steps · ${quizzes} quizzes`);
+    log(`built authored section ${id} — ${steps} steps, ${quizzes} quizzes`);
+    return;
+  }
   if (fs.existsSync(outfile)) {
     console.error(`content/${id}.json already exists — delete it first if you want it regenerated`);
     process.exit(1);

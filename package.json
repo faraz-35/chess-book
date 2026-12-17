@@ -7,6 +7,7 @@
     "queue": "node pipeline/queue.mjs",
     "generate": "node pipeline/generate.mjs",
     "validate": "node pipeline/validate.mjs",
+    "test": "node --test pipeline/validate.test.mjs",
     "read": "node reader/server.mjs"
   },
   "dependencies": {

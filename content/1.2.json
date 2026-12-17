@@ -3,105 +3,503 @@
   "author": "Andrew Soltis",
   "chapter": "Chapter 1 · What Matters Most",
   "section": "1.2 — Name Your Goal",
+  "guided": true,
+  "visualTopics": [
+    {
+      "title": "Push now or prepare?",
+      "position": "Ruy Lopez",
+      "start": "Break now or prepare?",
+      "frames": [
+        {
+          "caption": "White wants a pawn on d4. Play d4 now, or prepare it with h3?",
+          "audio": "70c1f3c64a1a",
+          "focus": [
+            "d2",
+            "d4",
+            "h2",
+            "h3",
+            "c3"
+          ],
+          "arrows": [
+            "d2d4",
+            "h2h3+"
+          ],
+          "hint": "Black’s bishop can reach g4. Which pawn could guard that square?",
+          "guide": "c8g4!",
+          "choices": [
+            {
+              "label": "Push now",
+              "frames": [
+                {
+                  "caption": "The pawn takes space. The knight on f3 helps defend it.",
+                  "audio": "1f42353e41b9",
+                  "move": "d4",
+                  "focus": [
+                    "d4",
+                    "f3",
+                    "c3"
+                  ],
+                  "arrows": [
+                    "f3d4",
+                    "c3d4"
+                  ]
+                },
+                {
+                  "caption": "Black can pin that knight to the queen.",
+                  "audio": "1dd2f56ed2da",
+                  "move": "Bg4",
+                  "focus": [
+                    "g4",
+                    "f3",
+                    "d1"
+                  ],
+                  "arrows": [
+                    "g4f3!",
+                    "f3d1!"
+                  ]
+                },
+                {
+                  "caption": "The push is playable. But look what happens if the knight wanders off.",
+                  "audio": "6dab30d603b0",
+                  "move": "Nh4",
+                  "focus": [
+                    "g4",
+                    "f3",
+                    "d1",
+                    "h4"
+                  ],
+                  "arrows": [
+                    "g4d1!"
+                  ]
+                },
+                {
+                  "caption": "The bishop takes the queen. That’s why the knight was tied to f3.",
+                  "audio": "f7c0769b69cf",
+                  "move": "Bxd1",
+                  "focus": [
+                    "d1",
+                    "f3",
+                    "h4"
+                  ],
+                  "arrows": [
+                    "g4d1!"
+                  ]
+                }
+              ]
+            },
+            {
+              "label": "Prepare",
+              "frames": [
+                {
+                  "caption": "Now the h-pawn guards g4.",
+                  "audio": "989a91d9510d",
+                  "move": "h3",
+                  "focus": [
+                    "h3",
+                    "g4",
+                    "c8"
+                  ],
+                  "arrows": [
+                    "h3g4+"
+                  ]
+                },
+                {
+                  "caption": "What if the bishop tries to pin the knight anyway?",
+                  "audio": "66856db1595d",
+                  "move": "Bg4",
+                  "focus": [
+                    "g4",
+                    "f3",
+                    "h3",
+                    "d1"
+                  ],
+                  "arrows": [
+                    "g4f3!",
+                    "f3d1!",
+                    "h3g4+"
+                  ]
+                },
+                {
+                  "caption": "The pawn takes the bishop. Spending one move on h3 took the pin away.",
+                  "audio": "908a02b3ab96",
+                  "move": "hxg4",
+                  "focus": [
+                    "h3",
+                    "g4",
+                    "f3"
+                  ],
+                  "arrows": [
+                    "h3g4+"
+                  ]
+                }
+              ]
+            }
+          ],
+          "hintAudio": "4346a1fe8922"
+        }
+      ]
+    },
+    {
+      "title": "Keep the plan alive",
+      "position": "Ruy Lopez",
+      "start": "Black changes the plan",
+      "frames": [
+        {
+          "caption": "After h3, Black can switch sides and attack your bishop.",
+          "audio": "893340e70bac",
+          "move": "Na5",
+          "focus": [
+            "a5",
+            "b3",
+            "h3"
+          ],
+          "arrows": [
+            "a5b3!"
+          ]
+        },
+        {
+          "caption": "The bishop steps back. White still wants to push in the center.",
+          "audio": "57a64f47c117",
+          "move": "Bc2",
+          "focus": [
+            "c2",
+            "d2",
+            "c3",
+            "d4"
+          ],
+          "arrows": [
+            "d2d4"
+          ]
+        },
+        {
+          "caption": "Both black pawns now attack d4.",
+          "audio": "90f68b899a69",
+          "move": "c5",
+          "focus": [
+            "c5",
+            "e5",
+            "d4",
+            "c3"
+          ],
+          "arrows": [
+            "c5d4!",
+            "e5d4!"
+          ]
+        },
+        {
+          "caption": "White pushes anyway. Watch the pawn on c3.",
+          "audio": "4246937501c2",
+          "move": "d4",
+          "focus": [
+            "d4",
+            "c3",
+            "c5"
+          ],
+          "arrows": [
+            "c3d4"
+          ]
+        },
+        {
+          "caption": "Black takes. Recapture with a pawn to keep two pawns in the center.",
+          "audio": "b55f8808d148",
+          "move": "cxd4",
+          "focus": [
+            "d4",
+            "e4"
+          ],
+          "ask": "cxd4",
+          "hint": "Your c-pawn can take its place.",
+          "guide": "c3d4",
+          "hintAudio": "58886480a8e1"
+        },
+        {
+          "caption": "This is what c3 prepared. White still has pawns on d4 and e4.",
+          "audio": "b41868f64b66",
+          "move": "cxd4",
+          "focus": [
+            "d4",
+            "e4"
+          ],
+          "arrows": [
+            "c3d4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Is the break ready?",
+      "position": "Italian Game",
+      "start": "Is the break ready here?",
+      "frames": [
+        {
+          "caption": "Find a central pawn push that attacks a bishop. Do you need to prepare it first?",
+          "audio": "c0f9e8563e08",
+          "focus": [
+            "c5",
+            "c8",
+            "d7"
+          ],
+          "hint": "The d7 pawn blocks one bishop. Attack the other one.",
+          "guide": "d3d4 d4c5",
+          "blind": true,
+          "choices": [
+            {
+              "label": "Push now",
+              "frames": [
+                {
+                  "caption": "The push attacks the bishop on c5.",
+                  "audio": "4b0da31353e3",
+                  "move": "d4",
+                  "focus": [
+                    "d4",
+                    "c5"
+                  ],
+                  "arrows": [
+                    "d4c5"
+                  ]
+                },
+                {
+                  "caption": "Black takes the pawn. Look one capture further.",
+                  "audio": "7d5754da8e6e",
+                  "move": "exd4",
+                  "focus": [
+                    "d4",
+                    "c3",
+                    "c5"
+                  ],
+                  "arrows": [
+                    "c3d4"
+                  ]
+                },
+                {
+                  "caption": "The c-pawn takes back and attacks the bishop again.",
+                  "audio": "856fd084233c",
+                  "move": "cxd4",
+                  "focus": [
+                    "d4",
+                    "c5"
+                  ],
+                  "arrows": [
+                    "d4c5"
+                  ]
+                },
+                {
+                  "caption": "The bishop retreats. White gained space while Black had to respond.",
+                  "audio": "4b59d7d70562",
+                  "move": "Bb6",
+                  "focus": [
+                    "b6",
+                    "d4",
+                    "e4"
+                  ]
+                }
+              ]
+            },
+            {
+              "label": "Prepare",
+              "frames": [
+                {
+                  "caption": "The pawn on d7 already blocks the bishop. White can spend this move elsewhere.",
+                  "audio": "eb6672003b07",
+                  "move": "h3",
+                  "focus": [
+                    "h3",
+                    "d7",
+                    "c8"
+                  ],
+                  "arrows": [
+                    "c8d7!"
+                  ]
+                },
+                {
+                  "caption": "Black gets the first break, attacking the bishop and the pawn.",
+                  "audio": "59afb01266cb",
+                  "move": "d5",
+                  "focus": [
+                    "d5",
+                    "c4",
+                    "e4"
+                  ],
+                  "arrows": [
+                    "d5c4!",
+                    "d5e4!"
+                  ]
+                },
+                {
+                  "caption": "White takes on d5.",
+                  "audio": "d1f72e705ca6",
+                  "move": "exd5",
+                  "focus": [
+                    "d5",
+                    "f6"
+                  ],
+                  "arrows": [
+                    "f6d5!"
+                  ]
+                },
+                {
+                  "caption": "Black’s knight takes the center. Check what a waiting move buys you before you play it.",
+                  "audio": "16a1968f0dc8",
+                  "move": "Nxd5",
+                  "focus": [
+                    "d5",
+                    "c4"
+                  ]
+                }
+              ]
+            }
+          ],
+          "hintAudio": "36a398e30f11"
+        }
+      ]
+    },
+    {
+      "title": "One move further",
+      "position": "Italian Game",
+      "start": "Before the next pawn break",
+      "frames": [
+        {
+          "caption": "Before you push, picture your opponent’s reply.",
+          "audio": "556011ff5a1b",
+          "focus": [
+            "d4",
+            "e5",
+            "c3"
+          ],
+          "arrows": [
+            "e5d4!"
+          ]
+        },
+        {
+          "caption": "If they take, which pawn will take back?",
+          "audio": "efac1868b431",
+          "move": "exd4",
+          "focus": [
+            "d4"
+          ],
+          "ask": "cxd4",
+          "hint": "Use the pawn that can attack the bishop after it recaptures.",
+          "guide": "c3d4",
+          "hintAudio": "9399ef661589"
+        },
+        {
+          "caption": "Here your recapture comes with a threat.",
+          "audio": "5b8e04d90dc3",
+          "move": "cxd4",
+          "focus": [
+            "d4",
+            "c5"
+          ],
+          "arrows": [
+            "d4c5"
+          ]
+        },
+        {
+          "caption": "Name your goal. Only spend a move preparing it if that changes your opponent’s reply.",
+          "audio": "69913601978a",
+          "move": "Bb6",
+          "focus": [
+            "b6",
+            "e4",
+            "d4"
+          ]
+        }
+      ]
+    }
+  ],
   "baseFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
   "sections": [
     {
-      "title": "Decide First",
+      "title": "The Ruy Lopez",
       "steps": [
         {
-          "title": "A real main line",
-          "moves": [
-            "e4",
-            "e5",
-            "Nf3",
-            "Nc6",
-            "Bb5",
-            "a6",
-            "Ba4",
-            "Nf6",
-            "O-O",
-            "Be7"
-          ],
-          "text": "This is the Ruy Lopez, one of the oldest and most trusted openings in chess. Both sides developed sensibly and White has castled. Nothing dramatic has happened yet — and that is the point. Before White touches another piece, he already knows what he wants out of the position."
-        },
-        {
-          "title": "The goal, named",
-          "arrows": [
-            [
-              "f1",
-              "e1"
-            ],
-            [
-              "c2",
-              "c3"
-            ],
-            [
-              "d2",
-              "d4"
-            ]
-          ],
-          "text": "Here is the difference between a master and a club player. The club player says \"I'll attack.\" The master says something you can actually work toward: <m Re1>rook to e1</m>, <m c3>pawn to c3</m>, <m d4>pawn to d4</m> — a break in the center.\n\nThose three moves are the whole plan. \"Attack the king\" is a wish. \"c3 and d4\" is a goal, and every move from now on either serves it or gets rejected. Click any of them to see it played."
-        }
-      ]
-    },
-    {
-      "title": "Quiet Moves Do the Work",
-      "steps": [
-        {
-          "title": "Homework, one move at a time",
-          "moves": [
-            "Re1",
-            "b5",
-            "Bb3",
-            "d6",
-            "c3",
-            "O-O"
-          ],
-          "text": "Now White does the quiet work. <m Re1>Re1</m> parks the rook behind the e-pawn — the pawn that will fight for the center once <m d4>d4</m> comes; <m c3>c3</m> builds the pawn base that d4 will need. Black sets up the same structure and castles too — but he is copying, not steering.\n\nNotice that none of these moves threaten anything. Each one has a job anyway: they are all rehearsals for the break."
-        },
-        {
-          "title": "Your move — a quiet one",
+          "title": "Break now or prepare?",
+          "text": "White wants to put a pawn on d4. The c3 pawn is ready to recapture there. Would you play <b>d4</b> now or play <b>h3</b> first? Pick a move on the board. Look at Black’s c8 bishop before you decide.",
           "quiz": {
             "solution": "h3",
-            "hint": "Black would love to pin your knight with his bishop. One small pawn move makes that impossible.",
-            "praise": "<b>h3</b> is a quiet move with a job. It takes the g4 square away from Black's bishop, so the pin ...Bg4 — the one move that could slow the whole build-up — is simply never available.\n\nThis is the pattern: before the big break, ask what your opponent wants to do next, and take it away for the price of a pawn move. No threats, no captures. Just one question answered in advance."
+            "hint": "Trace the c8 bishop’s diagonal to g4. What can Black pin from there?",
+            "praise": "After h3, White can take a bishop on g4 with the h-pawn.",
+            "variations": [
+              {
+                "moves": [
+                  "h3",
+                  "Bg4",
+                  "hxg4"
+                ],
+                "feedback": "<m h3>h3</m> gives the h-pawn control of g4. If Black tries <m Bg4>the pin anyway</m>, <m hxg4>the pawn takes the bishop</m>. White has spent one tempo to remove a reply to the central break."
+              },
+              {
+                "moves": [
+                  "d4",
+                  "Bg4"
+                ],
+                "feedback": "<m d4>d4</m> is playable. Black can develop with <m Bg4>…Bg4</m> and pin the f3 knight to the queen. The knight would otherwise defend d4. Compare h3 to see what changes."
+              }
+            ]
           },
-          "text": "Black just castled. His next idea is annoying: ...Bg4 would pin your knight to the queen and stall the plan.\n\n<b>Find the quiet move</b> that takes that idea off the board before it happens."
+          "fen": "r1bq1rk1/2p1bppp/p1np1n2/1p2p3/4P3/1BP2N2/PP1P1PPP/RNBQR1K1 w - - 1 9"
         },
         {
-          "title": "Black pushes back",
+          "title": "Black changes the plan",
           "moves": [
             "Na5",
             "Bc2",
-            "c5"
+            "c5",
+            "d4"
           ],
-          "text": "Black is not a spectator. <m Na5>Na5</m> hits your bishop and offers a trade; then <m c5>c5</m> strikes at d4 before the pawn even gets there.\n\nThis is normal — your opponent has goals too. White's answers keep the plan alive: the bishop steps back but stays aimed at the kingside, and <m d4>d4</m> remains on the agenda."
-        }
-      ]
-    },
-    {
-      "title": "Cashing In",
-      "steps": [
-        {
-          "title": "The move it was all for",
-          "quiz": {
-            "solution": "d4",
-            "hint": "You have been rehearsing one central pawn push since move eight. Play it.",
-            "praise": "<b>d4!</b> The goal, reached. This is why c3 existed, why the rook went to e1, why the bishop retreated to c2 instead of trading on a5.\n\nThe pattern: quiet moves slowly build a small advantage, and one forcing move collects it. Steering first, cashing in second — never the other way around."
-          },
-          "text": "Your bishop sits safely on c2, aimed at the king's side. Black's c-pawn has come at you — and it is your move.\n\n<b>Time to cash in.</b> Play the break the last ten moves were all about."
+          "text": "After h3, Black can play <m Na5>…Na5</m> to attack the bishop. White retreats with <m Bc2>Bc2</m>, and <m c5>…c5</m> adds pressure to d4. White plays <m d4>d4</m> anyway. Can you see how White will recapture if Black takes?"
         },
         {
-          "title": "The center opens",
+          "title": "What c3 does",
           "moves": [
             "cxd4",
             "cxd4"
           ],
-          "text": "Pawns come off and the position bursts open — on White's terms, at a moment White chose. The rook on e1, the bishop on c2, the knight on f3: every white piece wakes up with a role.\n\nBlack's queenside knight is still far from the action. That is what ten moves of steering bought."
+          "text": "<m cxd4>Black’s c-pawn takes on d4</m>. White’s c-pawn recaptures, leaving white pawns on d4 and e4. That’s what c3 prepared. When you plan a pawn break, look one capture past the push."
+        }
+      ]
+    },
+    {
+      "title": "Try it in the Italian",
+      "steps": [
+        {
+          "title": "Is the break ready here?",
+          "text": "White wants space in the center again. Find a move that makes Black answer you. Before you play it, name the piece it attacks and work out how you’ll recapture if Black takes.",
+          "quiz": {
+            "solution": "d4",
+            "hint": "Black’s bishop on c8 is behind its d7 pawn. Look at the other bishop, on c5, and the pawn on c3.",
+            "praise": "d4 attacks the c5 bishop. The c3 pawn is ready to recapture.",
+            "variations": [
+              {
+                "moves": [
+                  "d4",
+                  "exd4",
+                  "cxd4",
+                  "Bb6"
+                ],
+                "feedback": "<m d4>d4</m> attacks the c5 bishop. After <m exd4>Black captures on d4</m>, <m cxd4>the c-pawn recaptures</m> and hits the bishop again. The bishop retreats to <m Bb6>b6</m> in this line."
+              },
+              {
+                "moves": [
+                  "h3",
+                  "d5",
+                  "exd5",
+                  "Nxd5"
+                ],
+                "feedback": "<m h3>h3</m> spends a tempo while Black’s d7 pawn already blocks the c8 bishop. Black can play <m d5>…d5</m>, attacking your c4 bishop and e4 pawn. After the exchange, Black has a knight in the center."
+              }
+            ]
+          },
+          "fen": "r1bqr1k1/pppp1ppp/2n2n2/2b1p3/2B1P3/2PP1N2/PP3PPP/RNBQ1RK1 w - - 3 7"
         },
         {
-          "title": "What you learned",
-          "text": "<b>Takeaways from this section:</b>\n\n1. <b>Name your goal before you move.</b> \"Break with d4\" gives every move a test to pass. \"Attack\" gives you nothing to check a move against.\n2. <b>Quiet moves steer; forcing moves cash in.</b> h3 and c3 made no highlights, but they are what made d4 strong.\n3. <b>Homework first, break later.</b> Small advantages add up when every move serves the same goal.\n\nNext: finding and improving your worst piece — because a goal is only as good as your weakest piece's ability to serve it."
+          "title": "Before the next pawn break",
+          "moves": [
+            "exd4",
+            "cxd4",
+            "Bb6"
+          ],
+          "text": "Name the pawn break you want. Ask what your opponent can do immediately after it. If a preparation move changes that reply, you have a reason to spend a tempo."
         }
       ]
     }

@@ -1,6 +1,4 @@
-// engine.js — a section reads like an article: the text scrolls, the board
-// follows the step in view, and the board is always alive. Quizzes lock the
-// board until solved (or shown); anywhere else you can move pieces freely.
+// The scroll and guided readers share the board, lesson positions, and quizzes.
 // Loads the section named by ?s=<id> (see content/*.json for the format).
 /* global Chess, PIECES */
 
@@ -23,19 +21,38 @@ class Board {
     this.piecesEl = this.el.querySelector(".pieces");
     this.shapesEl = this.el.querySelector(".shapes");
     this.coverEl = this.el.querySelector(".cover");
+    this.squares = {};
     const files = "abcdefgh";
     for (let r = 8; r >= 1; r--) {
       for (let f = 0; f < 8; f++) {
-        const d = document.createElement("div");
-        d.className = "square " + ((f + r) % 2 ? "light" : "dark");
+        const square = files[f] + r;
+        const d = document.createElement("button");
+        d.type = "button";
+        d.dataset.square = square;
+        d.tabIndex = square === "a8" ? 0 : -1;
+        d.className = "square " + ((f + r) % 2 ? "dark" : "light");
         if (r === 1) d.dataset.coord = files[f];
         if (f === 0) d.dataset.coord = (d.dataset.coord || "") + r;
         this.squaresEl.appendChild(d);
+        this.squares[square] = d;
       }
     }
     this.el.addEventListener("click", (e) => {
-      const sq = this.squareFromEvent(e);
-      if (sq && this.onSquare) this.onSquare(sq);
+      const square = e.target.dataset.square;
+      if (square) this.onSquare(square);
+    });
+    this.squaresEl.addEventListener("focusin", (e) => {
+      this.squaresEl.querySelector('[tabindex="0"]').tabIndex = -1;
+      e.target.tabIndex = 0;
+    });
+    this.squaresEl.addEventListener("keydown", (e) => {
+      const direction = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowDown: [0, -1], ArrowUp: [0, 1] }[e.key];
+      if (!direction) return;
+      e.preventDefault();
+      e.stopPropagation();
+      const [file, rank] = e.target.dataset.square;
+      const nextFile = files[files.indexOf(file) + direction[0]];
+      this.squares[nextFile + (+rank + direction[1])]?.focus({ preventScroll: true });
     });
   }
 
@@ -53,11 +70,13 @@ class Board {
       }
     });
     this.clearShapes();
+    this.labelSquares();
   }
 
   addPiece(key, square) {
     const d = document.createElement("div");
     d.className = "piece";
+    d.dataset.piece = key;
     d.style.backgroundImage = `url(${PIECES[key]})`;
     this.piecesEl.appendChild(d);
     this.pieceEls[square] = d;
@@ -66,6 +85,7 @@ class Board {
   }
 
   place(d, square) {
+    d.dataset.square = square;
     const f = "abcdefgh".indexOf(square[0]);
     const r = +square[1];
     d.style.transform = `translate(${f * 100}%, ${(8 - r) * 100}%)`;
@@ -76,7 +96,7 @@ class Board {
       const captured = m.captured ? this.squareOfCapture(m.to, m.color) : null;
       if (captured) {
         captured.classList.add("dying");
-        setTimeout(() => captured.remove(), 260);
+        setTimeout(() => captured.remove(), 170);
       }
       const piece = this.pieceEls[m.from];
       delete this.pieceEls[m.from];
@@ -84,9 +104,9 @@ class Board {
       this.place(piece, m.to);
       if (m.promotion) {
         setTimeout(() => {
-          piece.style.backgroundImage =
-            `url(${PIECES[(m.color === "w" ? "w" : "b") + m.promotion.toUpperCase()]})`;
-        }, 280);
+          piece.dataset.piece = m.color + m.promotion.toUpperCase();
+          piece.style.backgroundImage = `url(${PIECES[piece.dataset.piece]})`;
+        }, 150);
       }
       if (m.san.startsWith("O-O")) {
         const rank = m.color === "w" ? 1 : 8;
@@ -100,7 +120,7 @@ class Board {
           this.place(rook, rookTo);
         }
       }
-      setTimeout(resolve, 340);
+      setTimeout(resolve, 220);
     });
   }
 
@@ -181,8 +201,7 @@ class Board {
   select(square) {
     this.selected = square;
     this.el.querySelectorAll(".selected").forEach((e) => e.classList.remove("selected"));
-    const idx = "abcdefgh".indexOf(square[0]) + (8 - (+square[1])) * 8;
-    this.squaresEl.children[idx]?.classList.add("selected");
+    this.squares[square].classList.add("selected");
   }
 
   deselect() {
@@ -191,457 +210,533 @@ class Board {
     this.hideDots();
   }
 
-  shake() {
-    this.el.classList.remove("shake");
-    void this.el.offsetWidth;
-    this.el.classList.add("shake");
-  }
-
   hidePieces(hidden) {
     this.el.classList.toggle("blindfold", hidden);
+    this.labelSquares();
   }
 
-  squareFromEvent(e) {
-    const r = this.el.getBoundingClientRect();
-    const f = Math.floor(((e.clientX - r.left) / r.width) * 8);
-    const row = Math.floor(((e.clientY - r.top) / r.height) * 8);
-    if (f < 0 || f > 7 || row < 0 || row > 7) return null;
-    return "abcdefgh"[f] + (8 - row);
+  labelSquares() {
+    const names = { K: "king", Q: "queen", R: "rook", B: "bishop", N: "knight", P: "pawn" };
+    const hidden = this.el.classList.contains("blindfold");
+    for (const [square, button] of Object.entries(this.squares)) {
+      const piece = !hidden && this.pieceEls[square]?.dataset.piece;
+      const label = piece ? `${piece[0] === "w" ? "White" : "Black"} ${names[piece[1]]} on ${square}` : square;
+      button.setAttribute("aria-label", label);
+    }
   }
 }
 
 // ---------- Reader ----------
 
 const $ = (sel) => document.querySelector(sel);
-const sameMove = (m, sanSolution) =>
-  m.san.replace(/[+#!?]/g, "") === sanSolution.replace(/[+#!?]/g, "");
+const normalizeSan = (san) => san.replace(/[+#!?]/g, "");
 
-// text + <m SAN>words</m> move references → clickable spans
-const renderText = (raw) =>
-  raw
-    .replace(/<m ([^>]+)>([\s\S]*?)<\/m>/g, '<span class="mref" data-san="$1">$2</span>')
-    .replace(/\n\n/g, "</p><p>")
-    .replace(/\n/g, "<br>");
+const renderText = (raw) => raw.split("\n\n").map((paragraph) =>
+  `<p>${paragraph
+    .replace(/<m ([^>]+)>([\s\S]*?)<\/m>/g, '<button type="button" class="mref" data-san="$1">$2</button>')
+    .replace(/\n/g, "<br>")}</p>`
+).join("");
+
+function timeline(game, moves) {
+  const fens = [game.fen()];
+  const plies = moves.map((san) => {
+    const move = game.move(san);
+    fens.push(game.fen());
+    return move;
+  });
+  return { fens, plies };
+}
 
 class Reader {
-  constructor(lesson) {
+  constructor(lesson, mode) {
     this.lesson = lesson;
-    this.steps = [];
-    for (const sec of lesson.sections) {
-      sec.steps.forEach((s, i) => {
-        s._section = sec.title;
-        s._firstOfSection = i === 0;
-        this.steps.push(s);
-      });
-    }
-    this.precompute();
     this.active = -1;
-    this.token = 0;      // invalidates in-flight animations when the active step changes
-    this.quiz = null;    // { step, game, misses } while the active quiz is unsolved
-    this.freeGame = null; // created the moment the reader moves a piece off-script
-    this.flash = null;   // { step } while a memory test runs
-    this.ply = 0;        // how many moves of the active step the board has played
-    this.displayFen = lesson.baseFen;
-    this.buildArticles();
-    this.wireBoard();
-    this.observe();
-    this.wireKeys();
-    $("#chapter-head").textContent = `${lesson.chapter} · ${lesson.section}`;
-    document.title = lesson.section;
-  }
-
-  // resolve every step's real start position once — same replay the validator does
-  precompute() {
-    let cur = new Chess(this.lesson.baseFen);
-    for (const s of this.steps) {
-      s._startFen = s.fen || cur.fen();
-      const g = new Chess(s._startFen);
-      s._verbose = [];
-      s._fens = [g.fen()];
-      for (const san of s.moves || []) {
-        const m = g.move(san);
-        if (m) {
-          s._verbose.push(m);
-          s._fens.push(g.fen());
-        }
+    this.token = 0;
+    const carried = new Chess(lesson.baseFen);
+    this.steps = lesson.sections.flatMap((section) => section.steps.map((step, i) => {
+      if (step.fen) carried.load(step.fen);
+      step.heading = i === 0 ? section.title : "";
+      step.timeline = timeline(carried, step.moves ?? []);
+      step.quizFen = carried.fen();
+      if (step.quiz) {
+        step.solution = carried.move(step.quiz.solution);
+        step.solvedFen = carried.fen();
+        step.variations = (step.quiz.variations ?? []).map((line) => ({
+          ...line,
+          timeline: timeline(new Chess(step.quizFen), line.moves),
+        }));
       }
-      s._quizMove = s.quiz ? g.move(s.quiz.solution) : null;
-      cur = g;
-    }
+      return step;
+    }));
+    this.buildArticles();
+    this.board = new Board($("#board"));
+    this.board.onSquare = (sq) => this.onSquare(sq);
+    $("#chapter-head").textContent = lesson.guided ? lesson.section : `${lesson.chapter} · ${lesson.section}`;
+    document.title = lesson.section;
+    this.setMode(lesson.guided && mode === "guided" ? "guided" : "scroll");
+    this.wireNavigation();
   }
 
   buildArticles() {
-    const wrap = $("#steps");
-    this.articles = this.steps.map((s, i) => {
-      const art = document.createElement("article");
-      art.className = "step";
-      const head = s._firstOfSection
-        ? `<div class="section-head"><span>${s._section}</span></div>` : "";
-      art.innerHTML = `${head}
-        <h2>${s.title || ""}</h2>
-        <div class="step-text">${renderText(s.text || "")}</div>
-        <div class="quiz-zone" data-zone="${i}"></div>`;
-      wrap.appendChild(art);
-      return art;
+    this.articles = this.steps.map((step, i) => {
+      const article = document.createElement("article");
+      article.className = "step";
+      article.dataset.step = i;
+      const head = step.heading ? `<div class="section-head"><span>${step.heading}</span></div>` : "";
+      article.innerHTML = `${head}
+        <h2 tabindex="-1">${step.title}</h2>
+        <div class="step-text">${renderText(step.text)}</div>
+        <div class="quiz-zone"></div>`;
+      $("#steps").appendChild(article);
+      step.zone = article.querySelector(".quiz-zone");
+      return article;
     });
-    $("#steps").addEventListener("click", (e) => {
-      const ref = e.target.closest(".mref");
-      if (ref) this.showRef(ref);
+    $("#steps").addEventListener("click", (event) => {
+      const ref = event.target.closest(".mref");
+      if (!ref) return;
+      const i = Number(ref.closest(".step").dataset.step);
+      if (i !== this.active) this.goTo(i);
+      this.showRef(ref, this.steps[i]);
     });
   }
 
-  // click a move reference in the prose → watch it on the board:
-  // a move this step plays: scrub to just before it, then play it;
-  // otherwise: play it live from the position on screen.
-  async showRef(el) {
-    if (this.quiz || this.flash || this._anim) return;
-    this._anim = true;
-    try {
-      const san = el.dataset.san;
-      const s = this.steps[this.active];
-      const own = s ? s._verbose.findIndex((m) => sameMove(m, san)) : -1;
-      if (own !== -1) {
-        const token = ++this.token;
-        this.ply = own;
-        this.board.deselect();
-        this.board.setPosition(s._fens[own]);
-        this.displayFen = s._fens[own];
-        this.markPly();
-        await this.board.animateMove(s._verbose[own]);
-        if (token !== this.token) return;
-        this.ply = own + 1;
-        this.displayFen = s._fens[own + 1];
-        this.markPly();
-        return;
-      }
-      if (!this.freeGame) this.freeGame = new Chess(this.displayFen);
-      const m = this.freeGame.move(san);
-      if (!m) return;
-      const token = ++this.token;
-      await this.board.animateMove(m);
-      if (token !== this.token) return;
-      this.displayFen = this.freeGame.fen();
-      this.setStatus(`<button class="link" id="reset-board">reset the board</button>`);
-      $("#reset-board").addEventListener("click", () => this.setActive(this.active));
-    } finally {
-      this._anim = false;
+  wireNavigation() {
+    $("#back").addEventListener("click", () => this.goTo(this.active - 1, true));
+    $("#next").addEventListener("click", () => this.goTo(this.active + 1, true));
+    for (const button of document.querySelectorAll("[data-mode]")) {
+      button.addEventListener("click", () => {
+        this.setMode(button.dataset.mode);
+        const url = new URL(location.href);
+        url.searchParams.set("mode", this.mode);
+        history.replaceState(null, "", url);
+      });
+    }
+
+    document.addEventListener("keydown", (event) => {
+      if (event.altKey || event.metaKey || event.ctrlKey || event.shiftKey) return;
+      const offset = event.key === "ArrowLeft" ? -1 : event.key === "ArrowRight" ? 1 : 0;
+      if (!offset) return;
+      event.preventDefault();
+      this.goTo(this.active + offset, this.mode === "guided");
+    });
+
+    const sync = () => {
+      if (this.mode !== "scroll" || this.scrollFrame) return;
+      this.scrollFrame = requestAnimationFrame(() => {
+        this.scrollFrame = null;
+        if (this.mode !== "scroll") return;
+        const line = this.readingLine();
+        let i = this.articles.findLastIndex((article) => article.getBoundingClientRect().top <= line);
+        if (i < 0) i = 0;
+        if (i !== this.active) this.setActive(i);
+      });
+    };
+    window.addEventListener("scroll", sync, { passive: true });
+    window.addEventListener("resize", sync);
+    sync();
+  }
+
+  readingLine() {
+    if (this.lesson.guided && matchMedia("(max-width: 880px)").matches) {
+      return $(".board-col").getBoundingClientRect().bottom + Math.min(104, innerHeight / 7);
+    }
+    return Math.min(220, innerHeight / 3);
+  }
+
+  setMode(mode) {
+    if (mode === this.mode) return;
+    const starting = this.active < 0;
+    this.mode = mode;
+    document.body.classList.toggle("pilot", !!this.lesson.guided);
+    document.body.classList.toggle("guided", mode === "guided");
+    $("#mode").hidden = !this.lesson.guided;
+    $("#step-nav").hidden = mode !== "guided";
+    for (const button of document.querySelectorAll("[data-mode]")) {
+      button.setAttribute("aria-pressed", String(button.dataset.mode === mode));
+    }
+    if (starting) this.setActive(0);
+    else {
+      this.markStep();
+      this.placeStep();
     }
   }
 
-  wireBoard() {
-    this.board = new Board($("#board"));
-    this.board.onSquare = (sq) => this.onSquare(sq);
-  }
-
-  observe() {
-    const io = new IntersectionObserver((entries) => {
-      for (const e of entries) {
-        if (!e.isIntersecting) continue;
-        const i = this.articles.indexOf(e.target);
-        if (i !== -1 && i !== this.active) this.setActive(i);
-      }
-    }, { rootMargin: "-42% 0px -42% 0px", threshold: 0 });
-    this.articles.forEach((a) => io.observe(a));
-  }
-
-  wireKeys() {
-    document.addEventListener("keydown", (e) => {
-      if (e.key === "ArrowRight") this.scrollToStep(this.active + 1);
-      if (e.key === "ArrowLeft") this.scrollToStep(this.active - 1);
-    });
-  }
-
-  scrollToStep(i) {
+  goTo(i, focus = false) {
     if (i < 0 || i >= this.steps.length) return;
-    this.articles[i].scrollIntoView({ behavior: "smooth", block: "center" });
+    if (i !== this.active) this.setActive(i);
+    this.placeStep();
+    if (focus) this.articles[i].querySelector("h2").focus({ preventScroll: true });
   }
 
-  // ---------- the board follows the reading ----------
+  placeStep() {
+    if (this.mode === "guided" || this.active === 0) {
+      window.scrollTo(0, 0);
+      return;
+    }
+    const articleTop = this.articles[this.active].getBoundingClientRect().top + scrollY;
+    const mobile = this.lesson.guided && matchMedia("(max-width: 880px)").matches;
+    const readingLine = mobile ? $(".board-col").offsetHeight + 24 : this.readingLine();
+    window.scrollTo(0, articleTop - readingLine + 4);
+  }
 
-  // The board never plays on its own: scrolling sets the position, and the
-  // reader drives the moves — strip tokens, ▶ play, or prose references.
   setActive(i) {
-    this.active = i;
-    this.progress();
+    this.token++;
+    this.busy = false;
     this.cancelFlash();
+    this.active = i;
+    this.markStep();
     this.board.deselect();
     this.quiz = null;
     this.freeGame = null;
+
+    const step = this.steps[i];
+    this.line = step.review?.timeline ?? step.timeline;
+    const reviewing = !!step.review;
+    const showEnd = reviewing || step.quiz || this.lesson.guided;
+    this.ply = showEnd ? this.line.plies.length : 0;
+    let fen = this.line.fens[this.ply];
+    if (step.solved && !reviewing) fen = step.solvedFen;
+    this.showPosition(fen, !reviewing);
+    this.renderStrip();
     this.setStatus("");
-    this.token++; // cancel any in-flight playback from the previous step
-
-    const s = this.steps[i];
-    this.renderStrip(s);
-    if (s.flash) { this.runFlash(s, this.token); return; }
-
-    // a puzzle shows its position; a diagram shows its position; a moves
-    // step waits at its start so you can play the moves yourself
-    const fen = s.quiz && !s._solved ? s._fens[s._verbose.length]
-      : s._verbose.length === 0 ? this.stepEndFen(s)
-      : s._startFen;
-    this.ply = s.quiz && !s._solved ? s._verbose.length : 0;
-    this.board.setPosition(fen);
-    this.displayFen = fen;
-    this.board.setShapes(s.arrows, s.circles, s.highlight);
-    this.markPly();
-
-    if (s.quiz && !s._solved) this.armQuiz(s);
+    if (step.flash && !step.flashComplete) this.runFlash(step);
+    if (step.quiz && !reviewing && !step.solved) this.armQuiz(step);
+    if (reviewing || step.solved) this.renderQuiz(step);
   }
 
-  // ---------- move strip: scrub + replay the active step ----------
-
-  renderStrip(s) {
-    const strip = $("#movestrip");
-    if (s.flash || s._verbose.length === 0) {
-      strip.style.display = "none";
-      strip.innerHTML = "";
-      return;
+  markStep() {
+    for (const [i, article] of this.articles.entries()) {
+      article.hidden = this.mode === "guided" && i !== this.active;
+      if (i === this.active) article.setAttribute("aria-current", "step");
+      else article.removeAttribute("aria-current");
     }
-    strip.style.display = "flex";
-    const parts = [`<button class="link" id="play">▶ play</button>`];
-    s._verbose.forEach((m, k) => {
-      const num = k % 2 === 0 ? `<i>${k / 2 + 1}.</i>` : "";
-      parts.push(`<span class="ply" data-ply="${k + 1}">${num}${m.san}</span>`);
-    });
-    strip.innerHTML = parts.join("");
-    strip.querySelector("#play").addEventListener("click", () => this.playStep());
-    strip.querySelectorAll(".ply").forEach((el) => {
-      el.addEventListener("click", () => this.jumpPly(+el.dataset.ply));
+    $("#bar").style.width = `${100 * (this.active + 1) / this.steps.length}%`;
+    $("#pos").textContent = `${this.active + 1} / ${this.steps.length}`;
+    $("#back").disabled = this.active === 0;
+    $("#next").disabled = this.active === this.steps.length - 1;
+  }
+
+  showPosition(fen, withShapes = true) {
+    this.displayFen = fen;
+    this.board.setPosition(fen);
+    if (withShapes) {
+      const { arrows, circles, highlight } = this.steps[this.active];
+      this.board.setShapes(arrows ?? [], circles ?? [], highlight ?? []);
+    }
+  }
+
+  renderStrip() {
+    const strip = $("#movestrip");
+    strip.hidden = this.line.plies.length === 0;
+    strip.replaceChildren();
+    if (strip.hidden) return;
+
+    strip.append(this.button("Replay", () => this.replay(), "link"));
+    strip.append(this.button("Start", () => this.jumpPly(0), "ply"));
+    this.line.plies.forEach((move, i) => {
+      const number = this.line.fens[i].split(" ")[5];
+      const prefix = move.color === "w" ? `${number}.` : i === 0 ? `${number}…` : "";
+      strip.append(this.button(`${prefix}${move.san}`, () => this.jumpPly(i + 1), "ply"));
     });
     this.markPly();
   }
 
   markPly() {
     const strip = $("#movestrip");
-    strip.querySelectorAll(".ply").forEach((el) => {
-      el.classList.toggle("cur", +el.dataset.ply === this.ply);
+    strip.querySelectorAll(".ply").forEach((button, i) => {
+      if (i === this.ply && !this.freeGame) button.setAttribute("aria-current", "true");
+      else button.removeAttribute("aria-current");
     });
+    const current = strip.querySelector("[aria-current]");
+    if (this.lesson.guided && current && strip.scrollWidth > strip.clientWidth) {
+      const bounds = current.getBoundingClientRect();
+      const right = strip.getBoundingClientRect().right;
+      const left = strip.querySelector(".link").getBoundingClientRect().right;
+      if (bounds.right > right) strip.scrollLeft += bounds.right - right + 4;
+      if (bounds.left < left) strip.scrollLeft -= left - bounds.left + 4;
+    }
   }
 
-  jumpPly(k) {
-    const s = this.steps[this.active];
-    if (!s || k < 0 || k > s._verbose.length) return;
-    if (this.quiz) return; // the quiz position is fixed until solved
-    this.token++; // cancel any in-flight animation of this step
-    this.ply = k;
+  jumpPly(i) {
+    if (this.flash || this.quiz) return;
+    this.token++;
+    this.busy = false;
+    this.freeGame = null;
+    this.ply = i;
     this.board.deselect();
-    this.board.setPosition(s._fens[k]);
-    this.board.setShapes(s.arrows, s.circles, s.highlight);
-    this.displayFen = s._fens[k];
-    this.markPly();
-  }
-
-  async playStep() {
-    const s = this.steps[this.active];
-    if (!s || this.quiz) return;
-    const token = ++this.token;
-    this.board.deselect();
-    this.ply = 0;
-    this.board.setPosition(s._startFen);
-    this.board.setShapes(s.arrows, s.circles, s.highlight);
-    this.displayFen = s._startFen;
-    this.markPly();
-    for (let k = 0; k < s._verbose.length; k++) {
-      await this.board.animateMove(s._verbose[k]);
-      if (token !== this.token) return;
-      this.ply = k + 1;
-      this.displayFen = s._fens[k + 1];
-      this.markPly();
-    }
-  }
-
-  // the position a step leaves the board in: its moves, plus the quiz
-  // solution if the reader has seen it
-  stepEndFen(s) {
-    const g = new Chess(s._startFen);
-    for (const m of s._verbose) g.move(m.san);
-    if (s.quiz && s._solved && s._quizMove) g.move(s.quiz.solution);
-    return g.fen();
-  }
-
-  progress() {
-    const pct = ((this.active + 1) / this.steps.length) * 100;
-    $("#bar").style.width = pct + "%";
-    $("#pos").textContent = `${this.active + 1} / ${this.steps.length}`;
-  }
-
-  setStatus(html) {
-    $("#status").innerHTML = html;
-  }
-
-  // ---------- clicks: quiz first, free play everywhere else ----------
-
-  onSquare(sq) {
-    if (this.flash) return; // the position is supposed to live in your head
-    const s = this.steps[this.active];
-    if (!s) return;
-
-    if (this.quiz) {
-      this.playOn(this.quiz.game, sq, (attempted) => {
-        if (attempted && sameMove(attempted, s.quiz.solution)) {
-          const q = this.quiz;
-          this.quiz = null;
-          this.board.animateMove(attempted).then(() => this.finishQuiz(q.step, "Solved"));
-        } else {
-          this.quiz.game.undo(); // the board never played it; the game must not either
-          this.quiz.misses++;
-          this.zoneNote(s, "Not it. Look at checks, captures and threats first.");
-          this.zoneShowSolution(s);
-        }
-      });
-      return;
-    }
-
-    if (!this.freeGame) this.freeGame = new Chess(this.displayFen);
-    this.playOn(this.freeGame, sq, (attempted) => {
-      if (!attempted) return;
-      this.board.animateMove(attempted);
-      this.setStatus(`<button class="link" id="reset-board">reset the board</button>`);
-      $("#reset-board").addEventListener("click", () => this.setActive(this.active));
-    });
-  }
-
-  // shared selection + move attempt. onAttempted gets a legal attempted move
-  // (already applied to `game`) or null (clicked a non-square / illegal spot).
-  playOn(game, sq, onAttempted) {
-    const g = game;
-    if (this.board.selected) {
-      const from = this.board.selected;
-      if (sq === from) { this.board.deselect(); return; }
-      const legal = g.moves({ square: from, verbose: true }).some((m) => m.to === sq);
-      if (!legal) {
-        const p = g.get(sq);
-        if (p && p.color === g.turn()) { this.trySelect(sq, g); return; }
-        this.board.deselect();
-        return;
-      }
-      const attempted = g.move({ from, to: sq, promotion: "q" });
-      this.board.deselect();
-      onAttempted(attempted);
-      return;
-    }
-    this.trySelect(sq, g);
-  }
-
-  trySelect(sq, g) {
-    const p = g.get(sq);
-    if (p && p.color === g.turn()) {
-      const targets = g.moves({ square: sq, verbose: true }).map((m) => m.to);
-      this.board.select(sq);
-      this.board.showDots(targets);
-    }
-  }
-
-  // ---------- quizzes ----------
-
-  armQuiz(s) {
-    const g = new Chess(s._startFen);
-    for (const m of s._verbose) g.move(m.san);
-    this.quiz = { step: s, game: g, misses: 0 };
-    this.setStatus(`<span class="quiz">Your move — ${g.turn() === "w" ? "White" : "Black"} to play.</span>`);
-  }
-
-  zone(s) {
-    return this.articles[this.steps.indexOf(s)].querySelector(".quiz-zone");
-  }
-
-  zoneNote(s, message) {
-    this.zone(s).innerHTML = `<p class="note">${message}</p>`;
-  }
-
-  zoneShowSolution(s) {
-    if (this.zone(s).querySelector(".link")) return;
-    const b = document.createElement("button");
-    b.className = "link";
-    b.textContent = "show the move";
-    b.addEventListener("click", () => {
-      if (!this.quiz || this.quiz.step !== s) return;
-      this.quiz = null;
-      this.board.animateMove(s._quizMove).then(() => this.finishQuiz(s, "The move"));
-    });
-    this.zone(s).appendChild(b);
-  }
-
-  finishQuiz(s, label) {
-    s._solved = true;
-    this.displayFen = this.stepEndFen(s);
+    this.showPosition(this.line.fens[i], !this.steps[this.active].review);
     this.setStatus("");
-    this.zone(s).innerHTML = `<p class="praise"><span class="verdict">${label} ✓</span>${renderText(s.quiz.praise)}</p>`;
+    this.markPly();
   }
 
-  // ---------- memory test ----------
+  async replay() {
+    if (this.busy || this.flash || this.quiz) return;
+    this.jumpPly(0);
+    const token = this.token;
+    this.busy = true;
+    for (const [i, move] of this.line.plies.entries()) {
+      await this.board.animateMove(move);
+      if (token !== this.token) return;
+      this.displayFen = this.line.fens[i + 1];
+      this.ply = i + 1;
+      this.markPly();
+      this.board.labelSquares();
+    }
+    this.busy = false;
+  }
 
-  runFlash(s, token) {
-    this.flash = { step: s };
-    this.board.setShapes([], [], []);
-    let left = s.flash.seconds;
-    this.board.coverEl.innerHTML = `<div class="count">${left}</div>`;
+  showRef(ref, step) {
+    if (this.flash || this.quiz) return;
+    const san = normalizeSan(ref.dataset.san);
+    const feedback = ref.closest(".quiz-zone");
+    const line = feedback && step.review ? step.review.timeline : step.timeline;
+    const own = line.plies.findIndex((move) => normalizeSan(move.san) === san);
+    if (own >= 0 && line === this.line) {
+      this.jumpPly(own + 1);
+      return;
+    }
+    const end = feedback && step.solved && !step.review ? step.solvedFen : line.fens.at(-1);
+    const game = new Chess(own >= 0 ? line.fens[own + 1] : end);
+    if (own < 0 && !game.move(ref.dataset.san)) return;
+    this.token++;
+    this.busy = false;
+    this.board.deselect();
+    this.showPosition(game.fen(), false);
+    this.freeGame = game;
+    this.showReset();
+  }
+
+  onSquare(square) {
+    if (this.flash || this.busy) return;
+    const step = this.steps[this.active];
+    const game = this.quiz ?? this.freeGame ?? new Chess(this.displayFen);
+    const selected = this.board.selected;
+    if (selected === square) {
+      this.board.deselect();
+      return;
+    }
+    const attempted = selected && game.moves({ square: selected, verbose: true }).find(
+      (move) => move.to === square && (!move.promotion || move.promotion === "q")
+    );
+    if (!attempted) {
+      this.board.deselect();
+      if (game.get(square)?.color === game.turn()) {
+        this.board.select(square);
+        this.board.showDots(game.moves({ square, verbose: true }).map((move) => move.to));
+      }
+      return;
+    }
+    this.board.deselect();
+    if (this.quiz) {
+      this.attemptQuiz(step, attempted);
+      return;
+    }
+    game.move(attempted.san);
+    this.freeGame = game;
+    this.showPosition(game.fen(), false);
+    this.showReset();
+  }
+
+  button(text, action, className = "control") {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = className;
+    button.textContent = text;
+    button.addEventListener("click", action);
+    return button;
+  }
+
+  setStatus(text) {
+    $("#status").textContent = text;
+  }
+
+  showReset() {
+    this.markPly();
+    $("#status").replaceChildren(this.button("Return to lesson", () => this.setActive(this.active), "link"));
+  }
+
+  armQuiz(step) {
+    this.quiz = new Chess(step.quizFen);
+    this.setStatus(`${this.quiz.turn() === "w" ? "White" : "Black"} to move`);
+    this.renderQuiz(step);
+  }
+
+  attemptQuiz(step, attempted) {
+    if (this.busy) return;
+    const san = normalizeSan(attempted.san);
+    if (step.variations.length) {
+      const line = step.variations.find(({ moves }) => normalizeSan(moves[0]) === san);
+      if (line) this.review(step, line);
+      else this.renderQuiz(step, "Try a move that addresses the question.");
+      return;
+    }
+    if (san === normalizeSan(step.solution.san)) this.solve(step, true);
+    else this.renderQuiz(step, "Try again.");
+  }
+
+  review(step, line) {
+    if (this.busy || step !== this.steps[this.active]) return;
+    this.quiz = null;
+    step.solved = true;
+    step.review = line;
+    this.line = line.timeline;
+    this.setStatus("");
+    this.ply = 0;
+    this.renderStrip();
+    this.renderQuiz(step);
+    this.replay();
+  }
+
+  solve(step, solved) {
+    this.quiz = null;
+    step.solved = true;
+    step.verdict = solved ? "Solved" : "Solution";
+    this.showPosition(step.solvedFen);
+    this.setStatus("");
+    this.renderQuiz(step);
+  }
+
+  renderQuiz(step, note) {
+    const zone = step.zone;
+    const focused = zone.contains(document.activeElement) ? document.activeElement : null;
+    zone.replaceChildren();
+    const controls = document.createElement("div");
+    controls.className = "quiz-controls ui";
+
+    if (step.review || step.solved) {
+      const feedback = document.createElement("div");
+      feedback.className = "praise";
+      feedback.setAttribute("role", "status");
+      if (!step.review) feedback.innerHTML = `<span class="verdict">${step.verdict}</span>`;
+      feedback.insertAdjacentHTML("beforeend", renderText(step.review?.feedback ?? step.quiz.praise));
+      zone.append(feedback);
+
+      if (step.review) {
+        for (const line of step.variations) {
+          const button = this.button(`Compare ${line.moves[0]}`, () => this.review(step, line));
+          button.setAttribute("aria-pressed", String(line === step.review));
+          controls.append(button);
+        }
+        controls.append(this.button("Try again", () => {
+          if (this.busy) return;
+          step.review = null;
+          step.solved = false;
+          this.setActive(this.active);
+        }, "link"));
+      }
+    } else {
+      const hint = document.createElement("p");
+      hint.className = "quiz-hint";
+      hint.textContent = step.quiz.hint;
+      hint.hidden = !note;
+      if (note) {
+        const message = document.createElement("p");
+        message.className = "note";
+        message.setAttribute("role", "status");
+        message.textContent = note;
+        zone.append(message);
+      }
+      zone.append(hint);
+      const hintButton = this.button(hint.hidden ? "Hint" : "Hide hint", () => {
+        hint.hidden = !hint.hidden;
+        hintButton.textContent = hint.hidden ? "Hint" : "Hide hint";
+        hintButton.setAttribute("aria-expanded", String(!hint.hidden));
+      });
+      hintButton.setAttribute("aria-expanded", String(!hint.hidden));
+      controls.append(hintButton, this.button("Show solution", () => {
+        if (this.busy || step !== this.steps[this.active]) return;
+        const solution = step.variations.find(({ moves }) => normalizeSan(moves[0]) === normalizeSan(step.solution.san));
+        if (solution) this.review(step, solution);
+        else this.solve(step, false);
+      }, "link"));
+    }
+    if (controls.childElementCount) zone.append(controls);
+    if (focused) {
+      const buttons = [...controls.querySelectorAll("button")];
+      const next = buttons.find((button) => button.textContent === focused.textContent) ?? buttons[0];
+      next?.focus({ preventScroll: true });
+    }
+  }
+
+  runFlash(step) {
+    const flash = { step, left: step.flash.seconds };
+    this.flash = flash;
+    const countdown = () => {
+      this.board.coverEl.innerHTML = `<div class="count">${flash.left}</div>`;
+    };
+    countdown();
     this.board.coverEl.classList.add("on");
-    const tick = setInterval(() => {
-      left--;
-      if (token !== this.token) { clearInterval(tick); return; }
-      if (left > 0) {
-        this.board.coverEl.innerHTML = `<div class="count">${left}</div>`;
+    flash.timer = setInterval(() => {
+      flash.left--;
+      if (flash.left > 0) {
+        countdown();
         return;
       }
-      clearInterval(tick);
-      if (token !== this.token) return;
+      clearInterval(flash.timer);
       this.board.hidePieces(true);
       this.board.coverEl.classList.remove("on");
-      this.askFlash(s, s.flash.questions, 0, 0);
+      this.askFlash(step, 0, 0);
     }, 1000);
   }
 
-  askFlash(s, questions, idx, score) {
-    const box = this.zone(s);
-    if (idx >= questions.length) {
+  askFlash(step, i, score) {
+    const questions = step.flash.questions;
+    if (i === questions.length) {
+      step.flashComplete = true;
       this.flash = null;
       this.board.hidePieces(false);
-      box.innerHTML = `<p class="praise"><span class="verdict">${score} / ${questions.length} correct</span>${
-        score === questions.length
-          ? "Perfect recall — you were chunking, not counting pieces."
-          : "The board is back — look at what you missed, then keep reading."}</p>`;
+      step.zone.innerHTML = `<p class="praise">${score} / ${questions.length} correct</p>`;
       return;
     }
-    const q = questions[idx];
-    box.innerHTML = `<p class="flash-q">${idx + 1}. ${q.q}</p>` +
-      q.options.map((o, i) => `<button class="flash-opt" data-i="${i}">${o}</button>`).join(" ");
-    box.querySelectorAll(".flash-opt").forEach((b) => {
-      b.addEventListener("click", () => {
-        if (this.zone(s).querySelector(".flash-opt:disabled")) return;
-        const got = +b.dataset.i === q.answer;
-        b.classList.add(got ? "good" : "bad");
-        box.querySelectorAll(".flash-opt").forEach((x) => {
-          if (+x.dataset.i === q.answer) x.classList.add("good");
-          x.disabled = true;
-        });
-        setTimeout(() => this.askFlash(s, questions, idx + 1, score + (got ? 1 : 0)), 700);
-      });
-    });
+    const question = questions[i];
+    step.zone.innerHTML = `<p class="flash-q">${question.q}</p>`;
+    const buttons = question.options.map((option, j) => this.button(option, () => {
+      const got = j === question.answer;
+      buttons[j].classList.add(got ? "good" : "bad");
+      buttons[question.answer].classList.add("good");
+      buttons.forEach((button) => { button.disabled = true; });
+      this.flash.advance = setTimeout(() => this.askFlash(step, i + 1, score + Number(got)), 650);
+    }, "flash-opt"));
+    step.zone.append(...buttons);
   }
 
   cancelFlash() {
     if (!this.flash) return;
-    const s = this.flash.step;
+    clearInterval(this.flash.timer);
+    clearTimeout(this.flash.advance);
+    this.flash.step.zone.replaceChildren();
     this.flash = null;
     this.board.coverEl.classList.remove("on");
     this.board.hidePieces(false);
-    this.zone(s).innerHTML = "";
   }
 }
 
 window.addEventListener("DOMContentLoaded", async () => {
-  const id = new URLSearchParams(location.search).get("s") ?? "1.1";
+  const params = new URLSearchParams(location.search);
+  const id = params.get("s") ?? "1.1";
   let lesson;
   try {
+    if (!/^\d+\.\d+$/.test(id)) throw new Error("invalid section ID");
     const res = await fetch(`../content/${id}.json`);
     if (!res.ok) throw new Error(res.status);
     lesson = await res.json();
   } catch {
-    $("#steps").innerHTML = `<p>No section “${id}” yet. <a href="index.html">Back to the contents.</a></p>`;
+    $("#steps").innerHTML = '<p>Section unavailable. <a href="index.html">Back to the contents</a>.</p>';
     return;
   }
-  window.reader = new Reader(lesson);
+  if (lesson.visualTopics && !["scroll", "guided"].includes(params.get("mode"))) {
+    const { startVisual } = await import("./visual.js");
+    startVisual(lesson, id, Board);
+    return;
+  }
+  if (lesson.visualTopics) {
+    const watch = document.createElement("a");
+    watch.href = `?s=${id}`;
+    watch.textContent = "Visual lesson";
+    watch.className = "control";
+    document.querySelector("header").append(watch);
+  }
+  new Reader(lesson, params.get("mode"));
   buildFooter(id);
 });
 

@@ -104,7 +104,10 @@ export function buildIndex() {
     try {
       const doc = JSON.parse(fs.readFileSync(path.join(CONTENT_DIR, file), "utf-8"));
       const steps = (doc.sections ?? []).reduce((n, s) => n + (s.steps?.length ?? 0), 0);
-      sections.push({ id: doc.id ?? file.replace(".json", ""), chapter: doc.chapter, section: doc.section, file: `content/${file}`, steps });
+      const entry = { id: doc.id ?? file.replace(".json", ""), chapter: doc.chapter, section: doc.section, file: `content/${file}`, steps };
+      if (doc.guided) entry.guided = true;
+      if (doc.visualTopics) entry.topics = doc.visualTopics.map(({ title }) => title);
+      sections.push(entry);
     } catch {
       // a section mid-generation is not manifest material yet
     }
@@ -123,7 +126,7 @@ export function findSpec(id) {
   const syllabus = JSON.parse(fs.readFileSync(SYLLABUS_PATH, "utf-8"));
   for (const chapter of syllabus.chapters) {
     for (const section of chapter.sections ?? []) {
-      if (section.id === id) return { chapter, section };
+      if (section.id === id) return { book: syllabus.book, author: syllabus.author, chapter, section };
     }
   }
   return null;

@@ -7,14 +7,27 @@
       "chapter": "Chapter 1 · What Matters Most",
       "section": "1.1 — What Masters See",
       "file": "content/1.1.json",
-      "steps": 19
+      "steps": 19,
+      "topics": [
+        "See the connection",
+        "Remember the position",
+        "Find the forcing move",
+        "Smothered mate"
+      ]
     },
     {
       "id": "1.2",
       "chapter": "Chapter 1 · What Matters Most",
       "section": "1.2 — Name Your Goal",
       "file": "content/1.2.json",
-      "steps": 8
+      "steps": 5,
+      "guided": true,
+      "topics": [
+        "Push now or prepare?",
+        "Keep the plan alive",
+        "Is the break ready?",
+        "One move further"
+      ]
     }
   ]
 }

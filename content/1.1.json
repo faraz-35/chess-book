@@ -3,6 +3,375 @@
   "author": "Andrew Soltis",
   "chapter": "Chapter 1 · What Matters Most",
   "section": "1.1 — What Masters See",
+  "visualTopics": [
+    {
+      "title": "See the connection",
+      "position": "Two Knights Defense",
+      "start": "Pieces, or relationships?",
+      "frames": [
+        {
+          "caption": "Which black pawn do the bishop and knight both attack?",
+          "audio": "e72d75c809cf",
+          "focus": [
+            "c4",
+            "g5"
+          ],
+          "target": "f7",
+          "hint": "Trace the bishop’s diagonal. Where can the knight join it?",
+          "guide": "c4f7 g5f7",
+          "hintAudio": "7838346b8db2"
+        },
+        {
+          "caption": "Both pieces attack f7. You can remember this whole pattern as one unit, called a chunk.",
+          "audio": "48f9b00e5e02",
+          "focus": [
+            "c4",
+            "g5",
+            "f7"
+          ],
+          "arrows": [
+            "c4f7",
+            "g5f7"
+          ]
+        },
+        {
+          "caption": "Black pushes a pawn between the bishop and its target.",
+          "audio": "003c5b81adf2",
+          "move": "d5",
+          "focus": [
+            "c4",
+            "d5",
+            "f7"
+          ],
+          "arrows": [
+            "c4d5!"
+          ]
+        },
+        {
+          "caption": "White takes. The white pawn now blocks the same diagonal.",
+          "audio": "0135bb8012ae",
+          "move": "exd5",
+          "focus": [
+            "c4",
+            "d5",
+            "f7"
+          ],
+          "arrows": [
+            "c4d5!"
+          ]
+        },
+        {
+          "caption": "Black takes on d5. The knight now blocks the bishop’s diagonal.",
+          "audio": "caa00fb50591",
+          "move": "Nxd5",
+          "focus": [
+            "c4",
+            "d5",
+            "g5",
+            "f7"
+          ],
+          "arrows": [
+            "c4d5!"
+          ]
+        },
+        {
+          "caption": "Can you fork the queen and rook with the knight?",
+          "audio": "0a112654ca58",
+          "focus": [
+            "d8",
+            "h8"
+          ],
+          "ask": "Nxf7",
+          "hint": "Look for a square a knight’s move from both targets.",
+          "guide": "g5f7",
+          "hintAudio": "fcf4d1c511f7"
+        },
+        {
+          "caption": "The knight attacks both pieces. But the king can take it.",
+          "audio": "3386ab456e4e",
+          "move": "Nxf7",
+          "focus": [
+            "f7",
+            "d8",
+            "h8",
+            "e8"
+          ],
+          "arrows": [
+            "f7d8",
+            "f7h8",
+            "e8f7!"
+          ]
+        },
+        {
+          "caption": "Taking the knight draws the king out into the open.",
+          "audio": "33b26a721818",
+          "move": "Kxf7",
+          "focus": [
+            "f7",
+            "d5"
+          ]
+        },
+        {
+          "caption": "Now the queen checks and attacks d5. That’s the idea behind the Fried Liver Attack.",
+          "audio": "1b3b2e3cb7a3",
+          "move": "Qf3+",
+          "focus": [
+            "f3",
+            "d5",
+            "f7"
+          ],
+          "arrows": [
+            "f3f7",
+            "f3d5"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Remember the position",
+      "position": "Morphy · Paris, 1858",
+      "start": "Memorize this",
+      "frames": [
+        {
+          "caption": "Look for groups of pieces. You’ll have eight seconds to study the board.",
+          "audio": "ddfa9b6c5524",
+          "memory": true
+        },
+        {
+          "caption": "The king is still in the middle. The knight on d7 blocks the rook on d1.",
+          "audio": "9e44fe6985be",
+          "focus": [
+            "e8",
+            "d7",
+            "d1"
+          ],
+          "arrows": [
+            "d1d7"
+          ]
+        },
+        {
+          "caption": "White castled long. The king landed on c1 and the rook came straight to the open file.",
+          "audio": "9e554bc1fd5d",
+          "focus": [
+            "c1",
+            "d1",
+            "d7"
+          ],
+          "arrows": [
+            "d1d7"
+          ]
+        },
+        {
+          "caption": "The bishop pins the knight to the king. One pattern brings back all three pieces.",
+          "audio": "f8d21ec8d284",
+          "focus": [
+            "b5",
+            "d7",
+            "e8"
+          ],
+          "arrows": [
+            "b5d7",
+            "d7e8"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Find the forcing move",
+      "position": "Morphy · Paris, 1858",
+      "start": "Morphy's position — your move",
+      "frames": [
+        {
+          "caption": "Check both sides for checks, captures and threats. What keeps your rook out of d8?",
+          "audio": "97bea294c47c",
+          "focus": [
+            "d1",
+            "d7",
+            "d8"
+          ],
+          "arrows": [
+            "d1d7"
+          ]
+        },
+        {
+          "caption": "Play a check that pulls the knight away.",
+          "audio": "d09d35b78835",
+          "ask": "Qb8+",
+          "hint": "Look up the b-file. Where can the queen give check?",
+          "guide": "b3b8",
+          "hintAudio": "e11ea77f5d48"
+        },
+        {
+          "caption": "The queen gives check. The knight has to take it.",
+          "audio": "2b08a6417043",
+          "move": "Qb8+",
+          "focus": [
+            "b8",
+            "d7",
+            "e8"
+          ],
+          "arrows": [
+            "b8e8",
+            "d7b8!"
+          ]
+        },
+        {
+          "caption": "The d-file is clear. Finish the game.",
+          "audio": "1e7ac1bf9e25",
+          "move": "Nxb8",
+          "focus": [
+            "b8",
+            "d1",
+            "e8"
+          ],
+          "ask": "Rd8#",
+          "hint": "Send the rook to the back rank.",
+          "guide": "d1d8",
+          "hintAudio": "33619d8413c9"
+        },
+        {
+          "caption": "Mate. The rook covers the back rank. The bishop covers e7.",
+          "audio": "d163dafe6282",
+          "move": "Rd8#",
+          "focus": [
+            "d8",
+            "e8",
+            "g5",
+            "e7"
+          ],
+          "arrows": [
+            "d8e8",
+            "g5e7"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Smothered mate",
+      "position": "Philidor’s pattern",
+      "start": "Move 1 — find the check",
+      "frames": [
+        {
+          "caption": "The king has little room. Start with a knight check.",
+          "audio": "da0d9ad7196b",
+          "focus": [
+            "h8",
+            "h7",
+            "g7"
+          ],
+          "ask": "Nf7+",
+          "hint": "Check from a square that lets the knight jump to h6.",
+          "guide": "g5f7",
+          "hintAudio": "c279b083f7cf"
+        },
+        {
+          "caption": "If the rook takes, the queen can check on b8. Watch what happens if the king moves.",
+          "audio": "d9b9c1ba8148",
+          "move": "Nf7+",
+          "focus": [
+            "f7",
+            "h8",
+            "f8",
+            "b3"
+          ],
+          "arrows": [
+            "f7h8",
+            "f8f7!"
+          ]
+        },
+        {
+          "caption": "Find a knight move that gives two checks at once.",
+          "audio": "40d6df89942e",
+          "move": "Kg8",
+          "focus": [
+            "b3",
+            "f7",
+            "g8"
+          ],
+          "arrows": [
+            "b3f7"
+          ],
+          "ask": "Nh6+",
+          "hint": "Clear the diagonal and check with the knight too.",
+          "guide": "f7h6",
+          "hintAudio": "84f8608913a3"
+        },
+        {
+          "caption": "Double check. The queen and knight both attack the king.",
+          "audio": "330faed2578e",
+          "move": "Nh6+",
+          "focus": [
+            "b3",
+            "h6",
+            "g8"
+          ],
+          "arrows": [
+            "b3g8",
+            "h6g8"
+          ]
+        },
+        {
+          "caption": "The king goes back. How can you force the rook to block its escape?",
+          "audio": "ebe2b78d1492",
+          "move": "Kh8",
+          "focus": [
+            "h8",
+            "f8",
+            "g8"
+          ],
+          "ask": "Qg8+",
+          "hint": "Your knight guards g8. Put the queen there.",
+          "guide": "b3g8",
+          "hintAudio": "fa32b4a97aa3"
+        },
+        {
+          "caption": "The knight guards the queen. Only the rook can take her.",
+          "audio": "57c88236ed46",
+          "move": "Qg8+",
+          "focus": [
+            "g8",
+            "h6",
+            "f8",
+            "h8"
+          ],
+          "arrows": [
+            "h6g8",
+            "f8g8!"
+          ]
+        },
+        {
+          "caption": "The king is boxed in by its own pieces. Deliver mate.",
+          "audio": "910b3ded713c",
+          "move": "Rxg8",
+          "focus": [
+            "g8",
+            "h8",
+            "g7",
+            "h7"
+          ],
+          "ask": "Nf7#",
+          "hint": "Return to the square where you gave the first check.",
+          "guide": "h6f7",
+          "hintAudio": "69d4d84dbe0d"
+        },
+        {
+          "caption": "Smothered mate. Next time you see this wall around a king, look for the knight check.",
+          "audio": "770cb1b4e534",
+          "move": "Nf7#",
+          "focus": [
+            "g8",
+            "h8",
+            "g7",
+            "h7",
+            "f7"
+          ],
+          "arrows": [
+            "f7h8"
+          ]
+        }
+      ]
+    }
+  ],
   "baseFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
   "sections": [
     {
@@ -19,7 +388,6 @@
       "steps": [
         {
           "title": "Pieces, or relationships?",
-          "fen": "r1bqkb1r/ppp2ppp/2n2n2/3Pp1N1/2B5/8/PPPP1PPP/RNBQK2R b KQkq - 0 5",
           "arrows": [
             [
               "c4",
@@ -33,23 +401,26 @@
           "circles": [
             "f7"
           ],
-          "text": "An amateur looks here and sees bishops, knights, pawns. A list of pieces.\n\nA master sees something else immediately: <b>two white pieces are both pointing at f7</b> — the one square Black can never defend well this early.\n\nThe master didn't calculate this. He saw it, the way you see a friend's face in a crowd. Chess researchers call these sight-units <b>chunks</b>: familiar piece relationships, stored whole after years of games."
+          "text": "Look at the bishop on c4 and the knight on g5. Both attack <b>f7</b>. The king is the only defender.\n\nA familiar relationship like this is called a <b>chunk</b>. With practice you can spot it in one glance.",
+          "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p1N1/2B1P3/8/PPPP1PPP/RNBQK2R b KQkq - 5 4"
         },
         {
           "title": "Black defends",
           "moves": [
+            "d5",
+            "exd5",
             "Nxd5"
           ],
-          "text": "Black plays <m Nxd5>5...Nxd5</m>, grabbing the pawn and blocking the knight's path to f7. Natural.\n\nBut notice what just left the board: the knight on f6 was also a guard. Black has traded a defender for a pawn — and given White an open invitation."
+          "text": "Black plays <m d5>4...d5</m> to block the diagonal. After <m exd5>5.exd5</m>, White’s own pawn blocks it. Black takes back with <m Nxd5>5...Nxd5</m>. The knight now stands between the bishop and f7."
         },
         {
           "title": "Your move — punish it",
           "quiz": {
             "solution": "Nxf7",
-            "hint": "One square is now attacked twice and defended zero times. Play the move that lands there.",
-            "praise": "<b>Nxf7!</b> The knight forks the queen on d8 and the rook on h8 at the same time. Black can save the queen, but loses the rook and the right to castle.\n\nThis trap is called the <b>Fried Liver Attack</b>. It has been catching players for 150 years — because f7 is the weakest square in the opening, and the two pieces pointing at it form a chunk every master owns."
+            "hint": "Look for a square the knight can reach that attacks both d8 and h8.",
+            "praise": "<b>Nxf7</b> forks the queen and rook. Black can <m Kxf7>take the knight</m>. That draws the king out, and White can check with the queen on f3 while attacking the knight on d5. This is the Fried Liver Attack."
           },
-          "text": "White to play. One of Black's key defenders just abandoned its post.\n\n<b>Find the move.</b> Click your knight, then the square it should go to."
+          "text": "White to play. Can you fork the queen and rook? Work out what happens if the king takes your knight."
         }
       ]
     },
@@ -73,7 +444,9 @@
                   "h8",
                   "d8"
                 ],
-                "answer": 1
+                "answer": 1,
+                "audio": "ec217ec1558e",
+                "piece": "bK"
               },
               {
                 "q": "White just castled. On which square did the king land?",
@@ -83,7 +456,9 @@
                   "c1",
                   "b1"
                 ],
-                "answer": 2
+                "answer": 2,
+                "audio": "68ab306406d8",
+                "piece": "wK"
               },
               {
                 "q": "Which black piece stands on d7?",
@@ -93,7 +468,15 @@
                   "A bishop",
                   "Nothing"
                 ],
-                "answer": 1
+                "answer": 1,
+                "audio": "03cc702d3296",
+                "square": "d7",
+                "pieces": [
+                  "bR",
+                  "bN",
+                  "bB",
+                  null
+                ]
               }
             ]
           },
@@ -148,17 +531,17 @@
           "fen": "5r1k/6pp/8/6N1/8/1Q6/7P/6K1 w - - 0 1",
           "quiz": {
             "solution": "Nf7+",
-            "hint": "You have exactly one check. Checks first — always play the check and see.",
-            "praise": "<b>Nf7+,</b> the king has one square. But look ahead: the knight and the queen on b3 are now working together. Keep going."
+            "hint": "Which knight check sets up a double check on the next move?",
+            "praise": "After <b>Nf7+</b>, Black can <m Rxf7>take the knight</m>, allowing a queen check on b8, or move the king. Follow the king move to see the smothered mate."
           },
-          "text": "White to move. Black's king is boxed in by his own pawns and his rook.\n\n<b>Start the attack.</b> You get one check — play it."
+          "text": "White to move. Start with a knight check."
         },
         {
           "title": "The king steps forward",
           "moves": [
             "Kg8"
           ],
-          "text": "The king <m Kg8>retreats to g8</m> — the only square. Your turn again. What checks now?"
+          "text": "In this line the king <m Kg8>goes to g8</m>. What checks now?"
         },
         {
           "title": "Move 2 — the loudest move in chess",
@@ -183,7 +566,7 @@
             "hint": "Yes, the queen. Before you decline: which white piece guards g8?",
             "praise": "<b>Qg8+!!</b> The rook must take — the king can't, because your knight on h6 guards the queen. The king is being bricked in with his own pieces."
           },
-          "text": "Now the hard one. Your queen can land on g8, right in front of the king — apparently undefended.\n\nThe Duke and the Count would have declined this move. <b>Don't.</b>"
+          "text": "White can force the rook to block the king’s escape. Find the sacrifice."
         },
         {
           "title": "The sacrifice",

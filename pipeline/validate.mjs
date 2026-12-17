@@ -1,6 +1,6 @@
 // Ground truth for everything the pipeline produces or seeds.
 //   node pipeline/validate.mjs content/1.2.json      validate one section
-//   node pipeline/validate.mjs --all                 validate every content/*.json
+//   node pipeline/validate.mjs --all                 validate sections and seed games
 //   node pipeline/validate.mjs data/source/games.pgn replay seed games
 //   node pipeline/validate.mjs --all --json          errors as JSON (for the repair loop)
 //
@@ -10,6 +10,8 @@ import { createRequire } from "module";
 import fs from "fs";
 import path from "path";
 import { fileURLToPath, pathToFileURL } from "url";
+import { compileTopics } from "../reader/story.js";
+import { createHash } from "node:crypto";
 
 const require = createRequire(import.meta.url);
 const { Chess } = require("chess.js");
@@ -34,13 +36,25 @@ function checkFen(fen, path, errors) {
     err(errors, path, "missing fen");
     return false;
   }
-  try {
-    new Chess(fen);
-    return true;
-  } catch (e) {
-    err(errors, path, `invalid fen "${fen}": ${e.message}`);
+  const result = new Chess().validate_fen(fen);
+  if (!result.valid) {
+    err(errors, path, `invalid fen "${fen}": ${result.error}`);
     return false;
   }
+  const pieces = fen.split(" ")[0];
+  if (pieces.split("K").length !== 2 || pieces.split("k").length !== 2) {
+    err(errors, path, "position must contain one king per side");
+    return false;
+  }
+  return true;
+}
+
+function playSan(game, san, path, errors) {
+  const move = typeof san === "string" && game.move(san);
+  if (move) return move;
+  const legal = game.moves().slice(0, 10).join(", ");
+  err(errors, path, `"${san}" is illegal here. Legal moves include: ${legal}`);
+  return null;
 }
 
 // A step's board position = its own fen (jump) or the carried position after
@@ -67,19 +81,16 @@ function replayStep(step, i, carried, errors) {
   }
 
   const moves = step.moves ?? [];
-  if (!Array.isArray(moves)) err(errors, `${p}.moves`, "must be an array");
-  for (const [j, san] of Array.isArray(moves) ? moves.entries() : []) {
-    try {
-      game.move(san);
-    } catch {
-      const legal = game.moves().slice(0, 10).join(", ");
-      err(errors, `${p}.moves[${j}]`, `"${san}" is illegal here. Legal moves include: ${legal}`);
-      return game;
-    }
+  if (!Array.isArray(moves)) {
+    err(errors, `${p}.moves`, "must be an array");
+    return game;
+  }
+  for (const [j, san] of moves.entries()) {
+    if (!playSan(game, san, `${p}.moves[${j}]`, errors)) return game;
   }
 
   checkShapes(step, p, errors);
-  checkMoveRefs(step, p, game, errors);
+  scanRefs(step.text, `${p}.text`, game.fen(), moves, errors);
   checkQuiz(step, p, game, errors);
   checkFlash(step, p, errors);
   return game;
@@ -88,8 +99,10 @@ function replayStep(step, i, carried, errors) {
 function checkShapes(step, p, errors) {
   const arrows = step.arrows ?? [];
   if (!Array.isArray(arrows)) return err(errors, `${p}.arrows`, "must be an array");
-  arrows.forEach(([from, to], j) => {
-    if (!isSquare(from) || !isSquare(to)) err(errors, `${p}.arrows[${j}]`, `"${from}->${to}" is not a pair of squares`);
+  arrows.forEach((pair, j) => {
+    if (!Array.isArray(pair) || pair.length !== 2 || !pair.every(isSquare) || pair[0] === pair[1]) {
+      err(errors, `${p}.arrows[${j}]`, "expected two distinct squares");
+    }
   });
   for (const key of ["circles", "highlight"]) {
     const list = step[key] ?? [];
@@ -107,12 +120,37 @@ function checkQuiz(step, p, game, errors) {
   if (typeof q.solution !== "string" || !q.solution.trim()) return err(errors, `${qp}.solution`, "missing or empty");
   if (typeof q.hint !== "string" || !q.hint.trim()) err(errors, `${qp}.hint`, "missing or empty — every puzzle teaches through its hint");
   if (typeof q.praise !== "string" || !q.praise.trim()) err(errors, `${qp}.praise`, "missing or empty — every puzzle explains itself after solving");
-  if (!game) return;
-  try {
-    game.move(q.solution);
-  } catch {
-    const legal = game.moves().slice(0, 10).join(", ");
-    err(errors, `${qp}.solution`, `"${q.solution}" is not legal in the quiz position. Legal moves include: ${legal}`);
+  const startFen = game.fen();
+  const solution = playSan(game, q.solution, `${qp}.solution`, errors);
+  if (solution) scanRefs(q.praise, `${qp}.praise`, game.fen(), step.moves ?? [], errors);
+  if (q.variations === undefined) return;
+  if (!Array.isArray(q.variations) || q.variations.length < 2) {
+    err(errors, `${qp}.variations`, "expected at least two candidate lines");
+    return;
+  }
+  const candidates = new Set();
+  q.variations.forEach((line, i) => {
+    const lp = `${qp}.variations[${i}]`;
+    if (!Array.isArray(line?.moves) || line.moves.length === 0) {
+      err(errors, `${lp}.moves`, "expected a candidate move and its continuation");
+      return;
+    }
+    if (typeof line.feedback !== "string" || !line.feedback.trim()) {
+      err(errors, `${lp}.feedback`, "missing explanation");
+    }
+    const branch = new Chess(startFen);
+    for (const [j, san] of line.moves.entries()) {
+      const move = playSan(branch, san, `${lp}.moves[${j}]`, errors);
+      if (!move) return;
+      if (j === 0) {
+        if (candidates.has(move.san)) err(errors, `${lp}.moves[0]`, "duplicate candidate");
+        candidates.add(move.san);
+      }
+    }
+    scanRefs(line.feedback, `${lp}.feedback`, branch.fen(), line.moves, errors);
+  });
+  if (solution && !candidates.has(solution.san)) {
+    err(errors, `${qp}.variations`, "the solution must have a candidate line");
   }
 }
 
@@ -121,28 +159,15 @@ function checkQuiz(step, p, game, errors) {
 // step's own moves (the board scrubs back and shows it). Text is read at
 // the step's display position (after its moves); praise after the quiz
 // solution has been played.
-function checkMoveRefs(step, p, game, errors) {
-  if (!game) return;
-  const norm = (x) => String(x).replace(/[+#!?]/g, "");
-  const scan = (text, where, baseFen) => {
-    if (typeof text !== "string") return;
-    for (const match of text.matchAll(/<m ([^>]+)>([\s\S]*?)<\/m>/g)) {
-      const san = match[1];
-      try {
-        new Chess(baseFen).move(san);
-        continue;
-      } catch { /* fall through to own-move check */ }
-      if ((step.moves ?? []).some((m) => norm(m) === norm(san))) continue;
-      const legal = new Chess(baseFen).moves().slice(0, 10).join(", ");
-      err(errors, `${p}.${where}`, `move reference <m ${san}> is not legal there and is not one of this step's moves. Legal moves include: ${legal}`);
-    }
-  };
-  scan(step.text, "text", game.fen());
-  if (step.quiz) {
-    let praiseFen = game.fen();
-    const g = new Chess(game.fen());
-    try { g.move(step.quiz.solution); praiseFen = g.fen(); } catch { /* reported by checkQuiz */ }
-    scan(step.quiz.praise, "quiz.praise", praiseFen);
+function scanRefs(text, path, baseFen, moves, errors) {
+  if (typeof text !== "string") return;
+  const norm = (san) => san.replace(/[+#!?]/g, "");
+  for (const match of text.matchAll(/<m ([^>]+)>([\s\S]*?)<\/m>/g)) {
+    const san = match[1];
+    const game = new Chess(baseFen);
+    if (moves.some((move) => norm(move) === norm(san)) || game.move(san)) continue;
+    const legal = game.moves().slice(0, 10).join(", ");
+    err(errors, path, `move reference <m ${san}> is not legal there and is not one of this step's moves. Legal moves include: ${legal}`);
   }
 }
 
@@ -154,8 +179,8 @@ function checkFlash(step, p, errors) {
   if (!Array.isArray(f.questions) || f.questions.length < 2) return err(errors, `${fp}.questions`, "need at least 2 questions");
   f.questions.forEach((q, j) => {
     const qp = `${fp}.questions[${j}]`;
-    if (typeof q.q !== "string" || !q.q.trim()) err(errors, `${qp}.q`, "missing or empty");
-    if (!Array.isArray(q.options) || q.options.length < 3) { err(errors, `${qp}.options`, "need at least 3 options"); return; }
+    if (typeof q?.q !== "string" || !q.q.trim()) err(errors, `${qp}.q`, "missing or empty");
+    if (!Array.isArray(q?.options) || q.options.length < 3) { err(errors, `${qp}.options`, "need at least 3 options"); return; }
     if (!Number.isInteger(q.answer) || q.answer < 0 || q.answer >= q.options.length) {
       err(errors, `${qp}.answer`, `${JSON.stringify(q.answer)} is out of range for ${q.options.length} options`);
     }
@@ -173,7 +198,11 @@ export function validateSection(doc) {
   }
   if (!doc.baseFen || !checkFen(doc.baseFen, "baseFen", errors)) return errors.list;
 
-  if (!Array.isArray(doc.sections) || doc.sections.length < 2) {
+  if (!Array.isArray(doc.sections)) {
+    err(errors, "sections", "expected an array of subsections");
+    return errors.list;
+  }
+  if (doc.sections.length < 2) {
     err(errors, "sections", "need at least 2 subsections (an opening and a closing)");
   }
 
@@ -185,7 +214,7 @@ export function validateSection(doc) {
   (doc.sections ?? []).forEach((sec, si) => {
     const sp = `sections[${si}]`;
     if (typeof sec?.title !== "string" || !sec.title.trim()) err(errors, `${sp}.title`, "missing or empty");
-    if (!Array.isArray(sec.steps) || sec.steps.length === 0) {
+    if (!Array.isArray(sec?.steps) || sec.steps.length === 0) {
       err(errors, `${sp}.steps`, "missing or empty");
       return;
     }
@@ -201,24 +230,42 @@ export function validateSection(doc) {
   if (quizzes < 2) err(errors, "quiz", `only ${quizzes} quiz steps — a section needs at least 2 board puzzles`);
   if (quizzes > 6) err(errors, "quiz", `${quizzes} quiz steps is too many — cap at 6`);
 
+  if (doc.visualTopics && errors.ok) {
+    try {
+      const clip = (caption, audio) => {
+        const key = createHash("sha256").update(caption).digest("hex").slice(0, 12);
+        if (audio !== key || !fs.existsSync(path.join(ROOT, "reader/voice", key + ".mp3"))) {
+          err(errors, "visualTopics", `Missing or stale narration for "${caption}"`);
+        }
+      };
+      const checkVoice = (frame) => {
+        clip(frame.caption, frame.audio);
+        if (frame.hint) clip(frame.hint, frame.hintAudio);
+        frame.choices?.forEach((choice) => choice.frames.forEach(checkVoice));
+      };
+      compileTopics(doc, Chess).forEach((topic) => {
+        topic.frames.forEach(checkVoice);
+        topic.flash?.questions.forEach((question) => clip(question.q, question.audio));
+      });
+    } catch (error) {
+      err(errors, "visualTopics", error.message);
+    }
+  }
+
   return errors.list;
 }
 
 // ---------- PGN seeds ----------
 
 function replayPgn(text, file, errors) {
-  const games = text.split(/\n\s*\n/).filter((b) => b.includes("[Event"));
+  const games = text.split(/(?=^\[Event\s)/m).filter((block) => block.startsWith("[Event "));
+  if (games.length === 0) err(errors, file, "no PGN games with an Event tag");
   for (const [gi, block] of games.entries()) {
     const p = `${file}#games[${gi}]`;
     const fenLine = block.match(/\[FEN "([^"]+)"\]/);
     const header = (block.match(/\[Event "([^"]+)"\]/) || [])[1] || `game ${gi}`;
-    let game;
-    try {
-      game = new Chess(fenLine ? fenLine[1] : undefined);
-    } catch (e) {
-      err(errors, p, `bad start fen: ${e.message}`);
-      continue;
-    }
+    if (fenLine && !checkFen(fenLine[1], p, errors)) continue;
+    const game = new Chess(fenLine?.[1]);
     const movetext = block
       .replace(/\{[^}]*\}/g, " ")   // comments
       .replace(/^\s*;.*$/gm, " ")
@@ -226,10 +273,9 @@ function replayPgn(text, file, errors) {
       .replace(/\d+\.{1,3}/g, " ")  // move numbers, incl. "5..."
       .replace(/(1-0|0-1|1\/2-1\/2|\*)/g, " ");
     const sans = movetext.split(/\s+/).filter(Boolean);
+    if (sans.length === 0) err(errors, p, `no moves in "${header}"`);
     for (const [mi, san] of sans.entries()) {
-      try {
-        game.move(san);
-      } catch {
+      if (!game.move(san)) {
         const prefix = sans.slice(Math.max(0, mi - 3), mi).join(" ");
         err(errors, p, `"${san}" illegal after "${prefix}" in "${header}"`);
         break;
@@ -245,9 +291,12 @@ export function main() {
   const asJson = args.includes("--json");
   const targets = args.filter((a) => a !== "--all" && a !== "--json");
 
-  const files = args.includes("--all")
-    ? fs.readdirSync(CONTENT_DIR).filter((f) => f.endsWith(".json") && f !== "index.json").sort().map((f) => path.join(CONTENT_DIR, f))
-    : targets.map((t) => (t.endsWith(".pgn") ? path.join(ROOT, t) : path.resolve(ROOT, t)));
+  const files = targets.map((target) => path.resolve(ROOT, target));
+  if (args.includes("--all")) {
+    const sections = fs.readdirSync(CONTENT_DIR)
+      .filter((file) => file.endsWith(".json") && file !== "index.json").sort();
+    files.push(...sections.map((file) => path.join(CONTENT_DIR, file)), path.join(ROOT, "data/source/games.pgn"));
+  }
 
   if (files.length === 0) {
     console.error("nothing to validate — pass a file, a .pgn, or --all");
@@ -301,4 +350,4 @@ function report(file, errors, asJson) {
   for (const e of errors) console.log(` FAIL  ${file} · ${e.path}: ${e.message}`);
 }
 
-if (import.meta.url === pathToFileURL(process.argv[1]).href) main();
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) main();
