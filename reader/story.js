@@ -2,20 +2,38 @@
 export function compileTopics(doc, Chess) {
   const game = new Chess(doc.baseFen);
   const starts = new Map();
+  const readings = new Map();
   for (const section of doc.sections) {
     for (const step of section.steps) {
       if (step.fen) game.load(step.fen);
       starts.set(step.title, { fen: game.fen(), flash: step.flash });
+      if (step.slideAudio) {
+        const paragraphs = step.text.split(/\n\n+/);
+        if (readings.has(step.title) || paragraphs.length !== step.slideAudio.length ||
+            paragraphs.some(text => !text.trim() || /<[^>]+>/.test(text))) {
+          throw Error(`Invalid text slide: ${step.title}`);
+        }
+        readings.set(step.title, paragraphs.map((caption, i) => ({ caption, audio: step.slideAudio[i] })));
+      }
       for (const san of step.moves ?? []) game.move(san);
       if (step.quiz) game.move(step.quiz.solution);
     }
   }
 
-  function sequence(frames, fen) {
+  function sequence(frames, fen, main = false) {
     if (!Array.isArray(frames) || !frames.length) throw Error("Missing frames");
     const line = new Chess(fen);
     return frames.map((frame, index) => {
       const before = line.fen();
+      if (frame.reading) {
+        const paragraphs = readings.get(frame.reading);
+        if (!main || !paragraphs || !frame.heading || !frame.kind ||
+            Object.keys(frame).some(key => !["reading", "heading", "kind"].includes(key))) {
+          throw Error(`Invalid or repeated text slide: ${frame.reading}`);
+        }
+        readings.delete(frame.reading);
+        return { ...frame, paragraphs, before, fen: before };
+      }
       if (frame.illustration && (frame.illustration !== "shuffle" || frame.move || frame.ask || frame.target ||
           frame.choices || frame.memory || frame.focus || frame.arrows)) {
         throw Error("Shuffled illustrations must be separate from playable positions");
@@ -51,10 +69,10 @@ export function compileTopics(doc, Chess) {
     });
   }
 
-  return (doc.visualTopics ?? []).map((topic) => {
+  const topics = (doc.visualTopics ?? []).map((topic) => {
     const start = starts.get(topic.start);
     if (!start) throw Error(`Unknown starting position: ${topic.start}`);
-    const frames = sequence(topic.frames, start.fen);
+    const frames = sequence(topic.frames, start.fen, true);
     if (frames.some((frame) => frame.memory) && !start.flash) throw Error("Missing memory questions");
     if (start.flash) {
       const position = new Chess(start.fen);
@@ -73,6 +91,8 @@ export function compileTopics(doc, Chess) {
     const frameCount = frames.length + (choices ? 1 + choices[0].frames.length + choices[1].frames.length : 0);
     return { ...topic, frames, frameCount, ...start };
   });
+  if (readings.size) throw Error(`Missing text slide: ${[...readings.keys()].join(", ")}`);
+  return topics;
 }
 
 // Both replies belong to the lesson. The student's choice determines which plays first.

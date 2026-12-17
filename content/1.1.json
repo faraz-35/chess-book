@@ -10,20 +10,9 @@
       "start": "Pieces, or relationships?",
       "frames": [
         {
+          "reading": "The question this book answers",
           "heading": "What do masters see?",
-          "kind": "The idea",
-          "caption": "You can know this opening by heart and still miss the danger. What catches your eye first?",
-          "audio": "e4670538ff3c"
-        },
-        {
-          "heading": "Three habits to train",
-          "kind": "The idea",
-          "caption": "Reasoning ability explains only part of chess skill. You can train yourself to spot connections, check forcing moves and recognize patterns.",
-          "audio": "eca91c9598f9",
-          "focus": [
-            "c4",
-            "g5"
-          ]
+          "kind": "Theory"
         },
         {
           "caption": "Which black pawn do the bishop and knight both attack?",
@@ -151,15 +140,19 @@
       "start": "Memorize this",
       "frames": [
         {
-          "caption": "Look for groups of pieces. You’ll have eight seconds to study the board.",
-          "audio": "ddfa9b6c5524",
+          "reading": "What de Groot found",
+          "heading": "What de Groot found",
+          "kind": "Research"
+        },
+        {
+          "caption": "You have eight seconds. Then the pieces disappear and you’ll answer three questions.",
+          "audio": "b9df062d101c",
           "memory": true
         },
         {
+          "reading": "How did you do?",
           "heading": "A night at the opera",
-          "kind": "History",
-          "caption": "Paris, 1858. Paul Morphy played White at the opera. The Duke of Brunswick and Count Isouard chose Black’s moves together.",
-          "audio": "5bb9e1c9b178"
+          "kind": "History"
         },
         {
           "caption": "The black king stayed in the center. The knight on d7 blocks the rook on d1.",
@@ -199,19 +192,6 @@
           ]
         },
         {
-          "heading": "What did you remember?",
-          "kind": "Research",
-          "caption": "The psychologist Adriaan de Groot asked players to rebuild positions after a brief look. Strong players remembered more of the board.",
-          "audio": "be1feaa9a82a",
-          "focus": [
-            "b5",
-            "d7",
-            "e8",
-            "c1",
-            "d1"
-          ]
-        },
-        {
           "heading": "What if you shuffle?",
           "kind": "Research",
           "caption": "Chase and Simon later gave players five seconds. With the pieces scattered at random, much of the master’s advantage disappeared.",
@@ -221,8 +201,8 @@
         {
           "heading": "Build your memory",
           "kind": "The idea",
-          "caption": "Try this with each game you study. Find a pattern like this pin, look away, then put the pieces back from memory.",
-          "audio": "cbc9cc5a9ce6",
+          "caption": "Build up a library of patterns, one game at a time. Find a pin like this one, look away, and rebuild it from memory.",
+          "audio": "4cad152b0833",
           "focus": [
             "b5",
             "d7",
@@ -241,6 +221,11 @@
       "start": "Morphy's position — your move",
       "frames": [
         {
+          "reading": "The master's scanning habit",
+          "heading": "The master’s scanning habit",
+          "kind": "Theory"
+        },
+        {
           "heading": "Morphy’s 16th move",
           "kind": "History",
           "caption": "Back at the opera, another knight stands on d7. It blocks the rook’s path to the back rank.",
@@ -252,19 +237,6 @@
           ],
           "arrows": [
             "d1d7"
-          ]
-        },
-        {
-          "heading": "Narrow the replies",
-          "kind": "The idea",
-          "caption": "Even in a quiet position, scan both sides for checks, captures and threats. A check makes your opponent answer immediately.",
-          "audio": "8a5c2949bbaf",
-          "focus": [
-            "e8",
-            "g5",
-            "b3",
-            "d1",
-            "d7"
           ]
         },
         {
@@ -326,16 +298,9 @@
       "start": "Move 1 — find the check",
       "frames": [
         {
-          "heading": "A shortcut to calculation",
-          "kind": "The idea",
-          "caption": "Once you know a mating pattern, you can picture the finish and work out how to get there. Look at the king’s escape squares.",
-          "audio": "499ea0ea2a8b",
-          "focus": [
-            "g8",
-            "h8",
-            "g7",
-            "h7"
-          ]
+          "reading": "Patterns are stored calculation",
+          "heading": "Patterns are stored calculation",
+          "kind": "Theory"
         },
         {
           "caption": "The king has little room. Start with a knight check.",
@@ -457,20 +422,9 @@
           ]
         },
         {
-          "heading": "Recognize the cage",
-          "kind": "The idea",
-          "caption": "Next time you see a king crowded by its own pieces, look for a knight check. Then verify each reply.",
-          "audio": "70d61ede0629",
-          "focus": [
-            "g8",
-            "h8",
-            "g7",
-            "h7",
-            "f7"
-          ],
-          "arrows": [
-            "f7h8"
-          ]
+          "reading": "What you just did",
+          "heading": "What you just did",
+          "kind": "Takeaways"
         }
       ]
     }
@@ -482,7 +436,12 @@
       "steps": [
         {
           "title": "The question this book answers",
-          "text": "General reasoning ability explains only part of the difference between players. Practice three skills here. See how pieces work together, scan for forcing moves and recognize familiar mating patterns."
+          "text": "Two players know the same opening. One sees a bishop and a knight. The other spots a threat in an instant.\n\nWhat accounts for the difference? General reasoning ability explains only part of chess skill. Experience changes what catches your eye.\n\nYou can train three habits. See how pieces work together, look for forcing moves, and recognize familiar patterns.",
+          "slideAudio": [
+            "d1397e270a53",
+            "3a09efccaabd",
+            "71ba9cdc0119"
+          ]
         }
       ]
     },
@@ -532,7 +491,12 @@
       "steps": [
         {
           "title": "What de Groot found",
-          "text": "Adriaan de Groot asked chess players to reconstruct positions after a brief look. Strong players recalled more of the board. William Chase and Herbert Simon later compared real positions with randomly placed pieces. Much of the advantage disappeared when the familiar relationships vanished."
+          "text": "The Dutch psychologist Adriaan de Groot showed chess players a position for a few seconds. Then he took it away and asked them to rebuild it.\n\nStrong players could put more pieces back in the right places. A familiar arrangement can act as a single unit of memory, called a chunk.\n\nThink of a pin. If you remember who pins whom and what stands behind them, one idea gives you three pieces.",
+          "slideAudio": [
+            "3eeaafa664a9",
+            "2d7675218ab1",
+            "110fb19776d5"
+          ]
         },
         {
           "title": "Memorize this",
@@ -588,7 +552,12 @@
         },
         {
           "title": "How did you do?",
-          "text": "Paul Morphy played the Duke of Brunswick and Count Isouard at the opera in Paris in 1858. Look again at the pin. You can rebuild three pieces from a single relationship. Practice by finding a familiar pattern in each game you study."
+          "text": "Paris, 1858. In a box at the opera, Paul Morphy played White against two opponents. The Duke of Brunswick and Count Isouard consulted each other before moving.\n\nYou just saw the position after Morphy castled. How much of it could you reconstruct from a single connection?\n\nWhether you got one answer or all three, look closely at the pieces that helped you remember.",
+          "slideAudio": [
+            "eb8b820e1df9",
+            "cfc78f605d7b",
+            "61439b9d7ada"
+          ]
         }
       ]
     },
@@ -597,7 +566,12 @@
       "steps": [
         {
           "title": "The master's scanning habit",
-          "text": "Here is the second skill. It is a <b>habit</b>, not a talent.\n\nIn every position, before anything else, masters look at the <b>forcing moves</b>: checks, captures, threats. For both sides. Every time.\n\nAmateurs skip this when the position looks quiet — which is exactly when they get hit.\n\nForcing moves matter most because they take control away from your opponent. He had a plan; a check makes him deal with yours, <b>now</b>.\n\nWatch the habit win the most famous game in history."
+          "text": "Even a quiet position deserves a quick scan. Look for checks, captures and threats for both sides before you settle on a plan.\n\nStart with checks. Your opponent must answer a check immediately. A capture or a threat can also narrow the replies, but your opponent may have a stronger move.\n\nTry it in the Opera Game. Which check would force Black to give up something important?",
+          "slideAudio": [
+            "aa61df128402",
+            "42001ea2f3b2",
+            "f16031d0a088"
+          ]
         },
         {
           "title": "Morphy's position — your move",
@@ -627,7 +601,12 @@
       "steps": [
         {
           "title": "Patterns are stored calculation",
-          "text": "Notice something about that mate: you probably <b>saw it coming</b> before White played it. A pattern fired.\n\nEvery pattern you own makes calculation cheaper. Instead of working out four moves from scratch, you recognize the shape and just verify it.\n\nHere is a pattern worth owning. It is called the <b>smothered mate</b> (Philidor's legacy). This time you play every move of White's attack yourself."
+          "text": "Did you see the rook mate coming before you played it? Once you know the shape of a finish, you can work backwards from it.\n\nRecognition gives you a move to investigate. Calculation tells you whether it works against every reply.\n\nTry a pattern known as Philidor’s Legacy. You’ll play all four of White’s moves in a smothered mate.",
+          "slideAudio": [
+            "e3114552d60e",
+            "c6f9f65e8f3a",
+            "f39a3328c598"
+          ]
         },
         {
           "title": "Move 1 — find the check",
@@ -689,7 +668,12 @@
         },
         {
           "title": "What you just did",
-          "text": "You played a four-move forced sequence, and every move was forced or nearly so. If this pattern is new to you, it now belongs to you — the next time a knight and queen stand near a boxed-in king, <b>you will see it before you calculate it</b>.\n\n<b>Takeaways from this section:</b>\n\n1. Masters see <b>relationships</b> (chunks), not 32 pieces. Volume builds chunks.\n2. Scan <b>checks, captures, threats</b> first — every position, both sides.\n3. Own attacking <b>patterns</b>, so recognition does your calculating.\n\nNext: steering the game — how masters decide what they want from a position before they move."
+          "text": "See the connection. A king boxed in by its own pieces gives a knight a chance to deliver mate.\n\nScan both sides. Your checks limited the replies. The key was seeing which defender had to move.\n\nKeep the pattern. When you recognize the same shape in another game, test the idea against the new position.",
+          "slideAudio": [
+            "310210e1c781",
+            "f8466a41c45d",
+            "0a906c8a8f88"
+          ]
         }
       ]
     }

@@ -14,7 +14,10 @@ it in chess.js before it ships.
     npm install
     npm run read          # → http://localhost:8878/
 
-- Open a section and press **Start lesson**. Playback pauses for your moves.
+- Open a section and press **Start lesson**. Theory, history and takeaways
+  appear as narrated text slides. The active paragraph is highlighted.
+  **Text slides** jumps to a page by title. **To board** skips to the exercise.
+  Playback pauses for your moves.
   Drag a piece or tap its starting and ending squares. In comparisons, your
   choice plays first, then the board resets to show the other line.
 - Tap a square name in a caption to locate it. The timeline and arrow keys
@@ -47,6 +50,9 @@ then rebuilds the manifest and commits the result. The authored sections
 1.1 and 1.2 use the same generate command to build directly from their
 syllabus specs. Their `visualTopics` reference starting steps by title.
 `reader/story.js` replays the same frames in the browser and validator.
+For a full text slide, use a `reading` frame that names a written step by
+title. Separate the step's plain-text paragraphs with blank lines and supply
+an ordered `slideAudio` array of clip IDs. Each slide must appear exactly once.
 Each caption has a local Kokoro voice clip (voice `af_heart`) in
 `reader/voice/<audio>.mp3`. The audio ID is the first 12 hex characters
 of the UTF-8 caption's SHA-256. Regenerate the clip when changing a caption.

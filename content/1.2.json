@@ -10,6 +10,11 @@
       "start": "Break now or prepare?",
       "frames": [
         {
+          "reading": "Break now or prepare?",
+          "heading": "A plan in one sentence",
+          "kind": "Theory"
+        },
+        {
           "heading": "Name your goal",
           "kind": "The idea",
           "caption": "White wants two pawns side by side in the center. The move that challenges Black’s center is called a pawn break.",
@@ -442,14 +447,19 @@
           ]
         },
         {
-          "caption": "The bishop retreats. Before you spend a move preparing a break, ask which reply that move would change.",
-          "audio": "b50b1721ee9c",
+          "caption": "The bishop retreats. White gained space and made Black spend a move.",
+          "audio": "5cb9110fcd92",
           "move": "Bb6",
           "focus": [
             "b6",
             "e4",
             "d4"
           ]
+        },
+        {
+          "reading": "Before the next pawn break",
+          "heading": "Before the next pawn break",
+          "kind": "Takeaways"
         }
       ]
     }
@@ -461,7 +471,7 @@
       "steps": [
         {
           "title": "Break now or prepare?",
-          "text": "White wants to put a pawn on d4. The c3 pawn is ready to recapture there. Would you play <b>d4</b> now or play <b>h3</b> first? Pick a move on the board. Look at Black’s c8 bishop before you decide.",
+          "text": "Before you choose a move, describe what you want the position to look like. Be specific enough that you can tell when you get there.\n\nNow imagine the reply that would make your plan harder. Could one quiet move take that reply away?\n\nIn the Ruy Lopez, you’ll try both approaches and see what each one costs.",
           "quiz": {
             "solution": "h3",
             "hint": "Trace the c8 bishop’s diagonal to g4. What can Black pin from there?",
@@ -484,6 +494,11 @@
               }
             ]
           },
+          "slideAudio": [
+            "6ae3ab0abe0f",
+            "c62361c92552",
+            "c21e006389bd"
+          ],
           "fen": "r1bq1rk1/2p1bppp/p1np1n2/1p2p3/4P3/1BP2N2/PP1P1PPP/RNBQR1K1 w - - 1 9"
         },
         {
@@ -546,7 +561,12 @@
             "cxd4",
             "Bb6"
           ],
-          "text": "Name the pawn break you want. Ask what your opponent can do immediately after it. If a preparation move changes that reply, you have a reason to spend a tempo."
+          "text": "Name the break you want. Picture which pieces it will attack and which squares you want to control.\n\nLook one capture further. If your opponent takes, which pawn can take back? What will it threaten?\n\nTest the waiting move. If it changes a dangerous reply, it may be worth a tempo. If it changes nothing, your opponent gets time to act.",
+          "slideAudio": [
+            "e7a552606ceb",
+            "6560a0e48384",
+            "2d1f5b165bb0"
+          ]
         }
       ]
     }

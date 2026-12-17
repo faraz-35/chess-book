@@ -239,6 +239,10 @@ export function validateSection(doc) {
         }
       };
       const checkVoice = (frame) => {
+        if (frame.reading) {
+          frame.paragraphs.forEach(({ caption, audio }) => clip(caption, audio));
+          return;
+        }
         clip(frame.caption, frame.audio);
         if (frame.hint) clip(frame.hint, frame.hintAudio);
         frame.choices?.forEach((choice) => {

@@ -12,6 +12,21 @@ import { compileTopics, compareLines } from "../reader/story.js";
 const pilot = JSON.parse(readFileSync(new URL("../content/1.2.json", import.meta.url), "utf8"));
 const masters = JSON.parse(readFileSync(new URL("../content/1.1.json", import.meta.url), "utf8"));
 
+test("the lesson presents each text slide once, using all paragraphs from the written step", () => {
+  for (const [doc, count] of [[masters, 6], [pilot, 2]]) {
+    const topics = compileTopics(doc, Chess);
+    const slides = topics.flatMap(t => t.frames).filter(frame => frame.reading);
+    assert.equal(topics[0].frames[0], slides[0]);
+    assert.equal(slides.length, count);
+    const steps = doc.sections.flatMap(s => s.steps).filter(step => step.slideAudio);
+    assert.deepEqual(slides.map(f => f.reading), steps.map(s => s.title));
+    slides.forEach((slide, i) => {
+      assert.equal(slide.paragraphs.map(p => p.caption).join("\n\n"), steps[i].text);
+      assert.equal(slide.fen, slide.before);
+    });
+  }
+});
+
 test("both choices run exactly once, starting with the student's move and resetting the board", () => {
   const topics = compileTopics(pilot, Chess);
   for (const topic of [topics[0], topics[2]]) {
@@ -68,6 +83,9 @@ test("the pilot replays each variation from its quiz position and carries only t
 });
 
 const invalidChess = [
+  ["omitted text slide", doc => doc.visualTopics[0].frames.shift(), "visualTopics"],
+  ["outdated text slide recording", (doc, steps) => { steps[0].text += " Changed."; }, "visualTopics"],
+  ["unrecorded paragraph", (doc, steps) => { steps[0].text += "\n\nA new idea."; }, "visualTopics"],
   ["illegal visual branch", (doc) => {
     doc.visualTopics[0].frames.at(-1).choices[0].frames[1].move = "Qh8#";
   }, "visualTopics"],
@@ -75,10 +93,10 @@ const invalidChess = [
     doc.visualTopics[0].frames.at(-1).choices[1].compare.caption = "Changed comparison";
   }, "visualTopics"],
   ["invalid board arrow", (doc) => {
-    doc.visualTopics[0].frames[0].arrows = ["a1i9"];
+    doc.visualTopics[0].frames[1].arrows = ["a1i9"];
   }, "visualTopics"],
   ["outdated voice clip", (doc) => {
-    doc.visualTopics[0].frames[0].caption = "Changed narration";
+    doc.visualTopics[0].frames[1].caption = "Changed narration";
   }, "visualTopics"],
   ["outdated hint recording", (doc) => {
     doc.visualTopics[0].frames.at(-1).hint = "Changed hint";

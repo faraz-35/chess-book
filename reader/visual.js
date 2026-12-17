@@ -52,6 +52,10 @@ export function startVisual(doc, id, Board) {
     <header class="mast">
       <a class="library" href="index.html" aria-label="Contents">${icon("book")}<span>${doc.book}</span></a>
       <span class="section-name">${doc.section}</span>
+      <details id="slide-menu">
+        <summary>Text slides <span id="slide-count"></span>${icon("down")}</summary>
+        <nav id="slides" aria-label="Text slides"></nav>
+      </details>
     </header>
     <main>
       <div class="scene">
@@ -62,7 +66,7 @@ export function startVisual(doc, id, Board) {
             <span id="turn"></span>
           </div>
           <div class="instruction">
-            <h1></h1>
+            <h1 tabindex="-1"></h1>
             <div id="caption" aria-live="polite"></div>
             <div id="actions"></div>
             <div id="assist"></div>
@@ -90,7 +94,8 @@ export function startVisual(doc, id, Board) {
     </main>`;
   const player = new VisualPlayer(topics, new Board($("#board")));
   const url = new URL(location.href);
-  player.select(Number(url.searchParams.get("topic")) - 1, false);
+  const slide = player.slides[Number(url.searchParams.get("slide")) - 1];
+  player.select(slide?.topic ?? Number(url.searchParams.get("topic")) - 1, false, slide?.index);
   fetch("../content/index.json").then((res) => res.json()).then((index) => {
     for (const entry of index.sections) {
       const link = document.createElement("a");
@@ -101,6 +106,7 @@ export function startVisual(doc, id, Board) {
     }
     const current = index.sections.findIndex((section) => section.id === id);
     player.nextSection = index.sections[current + 1];
+    if (player.last && !player.question) player.nextAction();
   });
 }
 
@@ -170,6 +176,21 @@ class VisualPlayer {
     this.topics = topics;
     this.voice = new Narrator();
     this.serial = 0;
+    this.slides = topics.flatMap((topic, i) => topic.frames.flatMap((frame, index) =>
+      frame.reading ? [{ topic: i, index, frame }] : []));
+    $("#slide-menu").hidden = !this.slides.length;
+    $("#slide-count").textContent = this.slides.length;
+    this.slides.forEach(({ topic, index, frame }, number) => {
+      const entry = button(`<span>${number + 1}</span>${frame.heading}`, () => {
+        $("#slide-menu").open = false;
+        this.select(topic, false, index);
+        $("h1").focus({ preventScroll: true });
+      }, "slide-entry");
+      $("#slides").append(entry);
+    });
+    $("#slide-menu").ontoggle = () => {
+      if ($("#slide-menu").open && this.playing) this.toggle();
+    };
     board.onSquare = (square) => this.square(square);
     this.dragBoard();
     topics.forEach((topic, index) => {
@@ -208,27 +229,30 @@ class VisualPlayer {
       if (document.hidden && this.playing) this.stop();
     });
     document.addEventListener("click", (event) => {
-      if (!event.target.closest("details")) $("details").open = false;
+      for (const menu of document.querySelectorAll("details[open]")) {
+        if (!menu.contains(event.target)) menu.open = false;
+      }
+    });
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape") {
+        for (const menu of document.querySelectorAll("details[open]")) menu.open = false;
+      }
     });
   }
 
-  select(index, play = true) {
+  select(index, play = true, start = 0) {
     if (!this.topics[index]) index = 0;
     this.topicIndex = index;
     this.topic = this.topics[index];
     this.frames = this.topic.frames;
     this.branch = null;
-    const url = new URL(location.href);
-    url.searchParams.delete("mode");
-    url.searchParams.set("topic", index + 1);
-    history.replaceState(null, "", url);
     $("#opening").textContent = this.topic.position;
     $("#topic-number").textContent = `Lesson ${index + 1} of ${this.topics.length}`;
     [...$("#topics").children].forEach((tile, i) => {
       if (index === i) tile.setAttribute("aria-current", "step");
       else tile.removeAttribute("aria-current");
     });
-    this.show(0, play);
+    this.show(start, play);
     window.scrollTo(0, 0);
   }
 
@@ -270,8 +294,14 @@ class VisualPlayer {
   play() {
     this.playing = true;
     this.updateControls();
-    const script = this.hinted ? { caption: this.frame.hint, audio: this.frame.hintAudio } : this.frame;
+    const paragraphs = this.frame.paragraphs;
+    const script = this.hinted ? { caption: this.frame.hint, audio: this.frame.hintAudio }
+      : paragraphs ? paragraphs[this.paragraph] : this.frame;
     this.voice.speak(script, () => {
+      if (paragraphs && this.paragraph + 1 < paragraphs.length) {
+        this.paragraph++;
+        return this.play();
+      }
       this.finished = this.last && !this.question;
       if (this.last || this.question) this.stop();
       else this.show(this.index + 1, true);
@@ -293,6 +323,7 @@ class VisualPlayer {
     if (!this.frames[index]) return;
     const serial = ++this.serial;
     this.index = index;
+    this.paragraph = 0;
     this.finished = false;
     this.paused = false;
     this.playing = false;
@@ -307,6 +338,24 @@ class VisualPlayer {
     this.board.hidePieces(false);
     this.board.deselect();
     const frame = this.frame;
+    const slide = this.slides.findIndex(item => item.frame === frame);
+    const url = new URL(location.href);
+    url.searchParams.delete("mode");
+    url.searchParams.set("topic", this.topicIndex + 1);
+    if (slide === -1) url.searchParams.delete("slide");
+    else url.searchParams.set("slide", slide + 1);
+    history.replaceState(null, "", url);
+    [...$("#slides").children].forEach((entry, i) => {
+      if (slide === i) entry.setAttribute("aria-current", "step");
+      else entry.removeAttribute("aria-current");
+    });
+    this.board.el.hidden = !!frame.reading;
+    $(".scene").classList.toggle("reading", !!frame.reading);
+    if (frame.reading) {
+      this.renderSlide(slide);
+      if (play) this.play();
+      return;
+    }
     const shuffle = frame.illustration === "shuffle";
     this.board.squaresEl.inert = shuffle;
     this.board.el.setAttribute("aria-label", shuffle ? "Illustration of randomly scattered pieces" : "Chessboard");
@@ -412,6 +461,29 @@ class VisualPlayer {
     }
   }
 
+  renderSlide(number) {
+    const frame = this.frame;
+    $("#opening").innerHTML = icon("book") + frame.kind;
+    $("#turn").textContent = `Text slide ${number + 1} of ${this.slides.length}`;
+    $("h1").textContent = frame.heading;
+    const body = $("#caption");
+    body.replaceChildren();
+    for (const { caption } of frame.paragraphs) {
+      const p = document.createElement("p");
+      p.textContent = caption;
+      body.append(p);
+    }
+    $("#assist").replaceChildren();
+    $("#actions").replaceChildren();
+    if (this.last) this.nextAction();
+    this.updateControls();
+  }
+
+  nextAction() {
+    const label = this.topics[this.topicIndex + 1] ? "Next lesson" : this.nextSection ? "Next section" : "Contents";
+    $("#actions").replaceChildren(button(label + icon("arrow"), () => this.advance(), "primary"));
+  }
+
   render() {
     const frame = this.frame;
     $("h1").textContent = frame.heading ?? this.topic.title;
@@ -436,7 +508,7 @@ class VisualPlayer {
     } else if (frame.ask || frame.target || frame.blind) {
       actions.textContent = frame.target ? "Tap a square" : "Play on the board";
     } else if (this.last) {
-      actions.append(button(`${this.topics[this.topicIndex + 1] ? "Next lesson" : this.nextSection ? "Next section" : "Contents"} ${icon("arrow")}`, () => this.advance(), "primary"));
+      this.nextAction();
       if (this.branch) {
         assist.append(button(`${icon("replay")} Try again`, () => {
           this.frames = this.topic.frames;
@@ -476,6 +548,17 @@ class VisualPlayer {
   }
 
   updateControls() {
+    const reading = !!this.frame.reading;
+    if (reading) {
+      [...$("#caption").children].forEach((p, i) => {
+        p.classList.toggle("spoken", (this.playing || this.paused) && this.paragraph === i);
+      });
+    }
+    const toBoard = reading && !this.last && !this.frames[this.index + 1].reading;
+    const next = $("#next-frame");
+    next.innerHTML = toBoard ? "To board " + icon("arrow") : icon("next");
+    next.ariaLabel = next.title = toBoard ? "To board" : "Next frame";
+    next.classList.toggle("to-board", toBoard);
     const label = this.playing ? "Pause" : this.paused ? "Resume" : this.question ? "Listen" : this.finished ? "Replay" : "Play";
     const symbol = this.playing ? "pause" : label === "Replay" ? "replay" : "play";
     const start = !this.index && !this.question && !this.playing && !this.paused;
@@ -491,13 +574,15 @@ class VisualPlayer {
     $("#count").textContent = frameCount === 1 ? "" : `${this.index + 1} / ${frameCount}`;
     const timeline = $("#timeline");
     timeline.hidden = frameCount === 1;
-    $("#prev").hidden = $("#next-frame").hidden = frameCount === 1;
+    $("#prev").hidden = frameCount === 1 || (reading && !this.index);
+    next.hidden = frameCount === 1 || (reading && this.last);
     timeline.replaceChildren();
     this.frames.forEach((frame, i) => {
       const segment = button("", () => this.show(i), i <= this.index ? "past" : "");
-      segment.ariaLabel = `Frame ${i + 1}`;
+      segment.ariaLabel = frame.reading ? `Text slide · ${frame.heading}` : `Frame ${i + 1}`;
       segment.title = frame.heading ?? (frame.move ? this.notation(frame) : frame.caption);
       if (frame.kind) segment.classList.add("context");
+      if (frame.reading) segment.classList.add("page-mark");
       if (i === this.index) segment.setAttribute("aria-current", "step");
       timeline.append(segment);
     });
