@@ -2,10 +2,10 @@
   "book": "What It Takes to Become a Chess Master",
   "author": "Andrew Soltis",
   "chapter": "Chapter 4 · More",
-  "section": "4.4 — The More Test",
+  "section": "4.4 — Quiz · 20–25",
   "visualTopics": [
     {
-      "title": "Leave the repetition",
+      "title": "20 · Leave the repetition",
       "position": "Carlsen vs Nepomniachtchi · Wijk aan Zee 2011",
       "start": "Leave the repetition",
       "frames": [
@@ -85,7 +85,39 @@
             "f8d8+",
             "f4g5!"
           ],
-          "move": "Kg1"
+          "move": "Kg1",
+          "lines": [
+            {
+              "title": "Take the bait",
+              "frames": [
+                {
+                  "caption": "Queen takes on b2.",
+                  "audio": "d037fb5eb723",
+                  "move": "Qxb2"
+                },
+                {
+                  "caption": "White activates the bishop with tempo.",
+                  "audio": "9959faba4ba2",
+                  "move": "Be5"
+                }
+              ]
+            },
+            {
+              "title": "Rook first",
+              "frames": [
+                {
+                  "caption": "Rook to d8.",
+                  "audio": "2c10fd80fd33",
+                  "move": "Rd8"
+                },
+                {
+                  "caption": "White hits the rook.",
+                  "audio": "a57fb23b99a3",
+                  "move": "Bg5"
+                }
+              ]
+            }
+          ]
         },
         {
           "caption": "The knight attacks the queen with the black queen behind it.",
@@ -146,12 +178,73 @@
             "g6g1!"
           ],
           "move": "Re6"
+        },
+        {
+          "caption": "King to h2.",
+          "audio": "65263ab26702",
+          "move": "Kh2"
+        },
+        {
+          "caption": "The f-pawn joins.",
+          "audio": "8d390182fc32",
+          "move": "f5"
+        },
+        {
+          "caption": "Pawn to b4.",
+          "audio": "45d83dcaa1b5",
+          "move": "b4"
+        },
+        {
+          "caption": "King to h7.",
+          "audio": "43cd96192d1b",
+          "move": "Kh7"
+        },
+        {
+          "caption": "Rook to e3.",
+          "audio": "c4ff0dbcdfec",
+          "move": "Re3"
+        },
+        {
+          "caption": "The rook reaches g6.",
+          "audio": "2900048ce16e",
+          "move": "Rg6"
+        },
+        {
+          "caption": "Rook to e2.",
+          "audio": "78c5c8c2fafc",
+          "move": "Re2"
+        },
+        {
+          "caption": "Queen to b5.",
+          "audio": "d70c1be99820",
+          "move": "Qb5"
+        },
+        {
+          "caption": "Rook to e1.",
+          "audio": "229615275d4e",
+          "move": "Re1"
+        },
+        {
+          "caption": "Rook to c6.",
+          "audio": "52a306dc4f52",
+          "move": "Rc6"
+        },
+        {
+          "caption": "White gives up the exchange.",
+          "audio": "76d75dee871d",
+          "move": "Rxe4"
+        },
+        {
+          "caption": "Pawn takes on e4.",
+          "audio": "e5258e2f346d",
+          "move": "fxe4"
         }
       ],
-      "orientation": "black"
+      "orientation": "black",
+      "pages": "81"
     },
     {
-      "title": "The pawn can wait",
+      "title": "21 · The pawn can wait",
       "position": "Smyslov vs O’Kelly · Groningen 1946",
       "start": "The pawn can wait",
       "frames": [
@@ -198,7 +291,39 @@
                   "arrows": [
                     "f1f7!"
                   ],
-                  "move": "Rf1"
+                  "move": "Rf1",
+                  "lines": [
+                    {
+                      "title": "Retreat to d8",
+                      "frames": [
+                        {
+                          "caption": "Rook to d8.",
+                          "audio": "2c10fd80fd33",
+                          "move": "Rd8"
+                        },
+                        {
+                          "caption": "White takes the seventh rank.",
+                          "audio": "de3341db7a00",
+                          "move": "Rff7"
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Retreat to e8",
+                      "frames": [
+                        {
+                          "caption": "Rook to e8.",
+                          "audio": "6c5a03aea2b5",
+                          "move": "Re8"
+                        },
+                        {
+                          "caption": "White takes the seventh rank.",
+                          "audio": "de3341db7a00",
+                          "move": "Rff7"
+                        }
+                      ]
+                    }
+                  ]
                 },
                 {
                   "caption": "Black agrees to trade. The white king can join in.",
@@ -251,7 +376,34 @@
                   "arrows": [
                     "a7a5!"
                   ],
-                  "move": "Ra7"
+                  "move": "Ra7",
+                  "lines": [
+                    {
+                      "title": "Try the fifth rank",
+                      "frames": [
+                        {
+                          "caption": "Rook to b5.",
+                          "audio": "25e4d6aca613",
+                          "move": "Rb5"
+                        },
+                        {
+                          "caption": "Rook to a8.",
+                          "audio": "9c508ab34f79",
+                          "move": "Ra8"
+                        },
+                        {
+                          "caption": "Rook to c5.",
+                          "audio": "f27e0218825c",
+                          "move": "Rc5"
+                        },
+                        {
+                          "caption": "The bishop picks up a pawn.",
+                          "audio": "9df24b845d79",
+                          "move": "Bxe6"
+                        }
+                      ]
+                    }
+                  ]
                 },
                 {
                   "caption": "White could chase the rook with the move to a8 and win e6. Smyslov waits again.",
@@ -263,7 +415,39 @@
                     "a7a8+",
                     "a8c8!"
                   ],
-                  "move": "Rb6"
+                  "move": "Rb6",
+                  "lines": [
+                    {
+                      "title": "Win the pawn now",
+                      "frames": [
+                        {
+                          "caption": "Rook to a8.",
+                          "audio": "9c508ab34f79",
+                          "move": "Ra8"
+                        },
+                        {
+                          "caption": "Rook to c6.",
+                          "audio": "52a306dc4f52",
+                          "move": "Rc6"
+                        },
+                        {
+                          "caption": "Bishop takes on e6.",
+                          "audio": "5882daf4c8c0",
+                          "move": "Bxe6"
+                        },
+                        {
+                          "caption": "Rook takes on e6.",
+                          "audio": "666b345d6263",
+                          "move": "Rxe6"
+                        },
+                        {
+                          "caption": "White wins material. Compare keeping the pressure.",
+                          "audio": "491c350aa357",
+                          "move": "Rxc8+"
+                        }
+                      ]
+                    }
+                  ]
                 },
                 {
                   "caption": "The bishop finds a new diagonal before the rook enters. The threat on c8 still matters.",
@@ -458,10 +642,11 @@
           "hint": "Compare forcing the bishop off the board with exchanging the active rook on f8. Which route brings your king closer?",
           "guide": "d1f1 c7c8+"
         }
-      ]
+      ],
+      "pages": "81"
     },
     {
-      "title": "What if she refuses?",
+      "title": "22 · What if she refuses?",
       "position": "Mádl vs Chiburdanidze · Batumi 2000",
       "start": "What if she refuses?",
       "frames": [
@@ -531,7 +716,39 @@
             "d2d1!",
             "f3d1"
           ],
-          "move": "Qf3"
+          "move": "Qf3",
+          "lines": [
+            {
+              "title": "Take the queen",
+              "frames": [
+                {
+                  "caption": "Rook takes on f3.",
+                  "audio": "55b68f6d23af",
+                  "move": "Rxf3"
+                },
+                {
+                  "caption": "The rook mates.",
+                  "audio": "23642252ecb9",
+                  "move": "Rd1#"
+                }
+              ]
+            },
+            {
+              "title": "Cover the back rank",
+              "frames": [
+                {
+                  "caption": "Rook to e1.",
+                  "audio": "229615275d4e",
+                  "move": "Re1"
+                },
+                {
+                  "caption": "The rook arrives with check.",
+                  "audio": "0284d65ed406",
+                  "move": "Rd1+"
+                }
+              ]
+            }
+          ]
         },
         {
           "caption": "White tries checks to get out of trouble.",
@@ -587,10 +804,11 @@
           "move": "Rd7"
         }
       ],
-      "orientation": "black"
+      "orientation": "black",
+      "pages": "82"
     },
     {
-      "title": "Improve the move order",
+      "title": "23 · Improve the move order",
       "position": "Lputian vs Ivanchuk · Montecatini Terme 2000",
       "start": "Improve the move order",
       "frames": [
@@ -606,6 +824,126 @@
             "c3d4+",
             "d8d4",
             "e1c2!"
+          ],
+          "lines": [
+            {
+              "title": "Bishop first",
+              "frames": [
+                {
+                  "caption": "Bishop takes on d4.",
+                  "audio": "dadc92264138",
+                  "move": "Bxd4"
+                },
+                {
+                  "caption": "Bishop takes on d4.",
+                  "audio": "dadc92264138",
+                  "move": "Bxd4"
+                },
+                {
+                  "caption": "Queen takes on d4.",
+                  "audio": "5fe4d0df7de2",
+                  "move": "Qxd4"
+                },
+                {
+                  "caption": "Knight to c2.",
+                  "audio": "231035e007f4",
+                  "move": "Nec2"
+                },
+                {
+                  "caption": "Queen to d3.",
+                  "audio": "8e5d6ba40bf1",
+                  "move": "Qd3"
+                },
+                {
+                  "caption": "White can recover the pawn on e4.",
+                  "audio": "2beef283898b",
+                  "arrows": [
+                    "e7e4"
+                  ],
+                  "move": "Qe7"
+                }
+              ]
+            },
+            {
+              "title": "Knight first",
+              "frames": [
+                {
+                  "caption": "Knight to f5.",
+                  "audio": "f2405a4d2258",
+                  "move": "Nf5"
+                },
+                {
+                  "caption": "Knight to c2.",
+                  "audio": "231035e007f4",
+                  "move": "Nec2"
+                },
+                {
+                  "caption": "Knight takes on d4.",
+                  "audio": "b6abfc9ee238",
+                  "move": "Nxd4"
+                },
+                {
+                  "caption": "Knight takes on d4.",
+                  "audio": "b6abfc9ee238",
+                  "move": "Nxd4"
+                },
+                {
+                  "caption": "Bishop takes on d4.",
+                  "audio": "dadc92264138",
+                  "move": "Bxd4"
+                },
+                {
+                  "caption": "Bishop takes on d4.",
+                  "audio": "dadc92264138",
+                  "move": "Bxd4"
+                },
+                {
+                  "caption": "Queen takes on d4.",
+                  "audio": "5fe4d0df7de2",
+                  "move": "Qxd4"
+                },
+                {
+                  "caption": "Knight to c2.",
+                  "audio": "231035e007f4",
+                  "move": "Nc2"
+                },
+                {
+                  "caption": "Queen to d3.",
+                  "audio": "8e5d6ba40bf1",
+                  "move": "Qd3"
+                },
+                {
+                  "caption": "The position is approximately equal.",
+                  "audio": "50f39b6864f2",
+                  "move": "Ne3"
+                }
+              ]
+            },
+            {
+              "title": "The pawn break alone",
+              "frames": [
+                {
+                  "caption": "Pawn to c5.",
+                  "audio": "28579a85d526",
+                  "move": "c5"
+                },
+                {
+                  "caption": "Pawn takes on c5.",
+                  "audio": "ece55a35fc8e",
+                  "move": "dxc5"
+                },
+                {
+                  "caption": "Knight takes on c3.",
+                  "audio": "4d187236d5cf",
+                  "move": "Nxc3"
+                },
+                {
+                  "caption": "The pawns look ugly but the king is still safe.",
+                  "audio": "d83637d3a8ee",
+                  "move": "dxc3"
+                }
+              ]
+            }
           ]
         },
         {
@@ -654,7 +992,44 @@
             "e1f3+",
             "h6g4"
           ],
-          "move": "e3"
+          "move": "e3",
+          "lines": [
+            {
+              "title": "The better defense",
+              "frames": [
+                {
+                  "caption": "Knight to f3.",
+                  "audio": "c3991b3a52d0",
+                  "move": "Nf3"
+                },
+                {
+                  "caption": "Pawn to c5.",
+                  "audio": "28579a85d526",
+                  "move": "c5"
+                },
+                {
+                  "caption": "Pawn takes on c5.",
+                  "audio": "ece55a35fc8e",
+                  "move": "dxc5"
+                },
+                {
+                  "caption": "Knight takes on c3.",
+                  "audio": "4d187236d5cf",
+                  "move": "Nxc3"
+                },
+                {
+                  "caption": "Pawn takes on c3.",
+                  "audio": "875557f771bd",
+                  "move": "dxc3"
+                },
+                {
+                  "caption": "Black retains pressure against the king.",
+                  "audio": "3677b39b20f5",
+                  "move": "Ng4"
+                }
+              ]
+            }
+          ]
         },
         {
           "caption": "Now the diagonal toward the king is open. Remember the pawn on e3.",
@@ -706,7 +1081,24 @@
             "d2e3!",
             "d2c3!"
           ],
-          "move": "Qd2"
+          "move": "Qd2",
+          "lines": [
+            {
+              "title": "Defend the second rank",
+              "frames": [
+                {
+                  "caption": "Rook to f2.",
+                  "audio": "1910e3e8824e",
+                  "move": "Rf2"
+                },
+                {
+                  "caption": "The queen takes the pawn.",
+                  "audio": "0395f455a7d2",
+                  "move": "Qxc3"
+                }
+              ]
+            }
+          ]
         },
         {
           "caption": "White brings a knight back into play. Black can add an attacker faster.",
@@ -759,10 +1151,11 @@
           "move": "Nf2+"
         }
       ],
-      "orientation": "black"
+      "orientation": "black",
+      "pages": "82"
     },
     {
-      "title": "Two pawns down",
+      "title": "24 · Two pawns down",
       "position": "Ivanchuk vs Blatný · Sharjah 1985",
       "start": "Two pawns down",
       "frames": [
@@ -811,7 +1204,58 @@
             "g6g2!",
             "h4g3"
           ],
-          "move": "h4"
+          "move": "h4",
+          "lines": [
+            {
+              "title": "Trade the rooks",
+              "frames": [
+                {
+                  "caption": "Rook takes on g6.",
+                  "audio": "a37c5934db46",
+                  "move": "Rxg6"
+                },
+                {
+                  "caption": "Queen takes on g6.",
+                  "audio": "0c6f93369df3",
+                  "move": "Qxg6"
+                },
+                {
+                  "caption": "Bishop to g3.",
+                  "audio": "0cf5f84ec359",
+                  "move": "Bg3"
+                },
+                {
+                  "caption": "Pawn takes on g3.",
+                  "audio": "3ba53a102e44",
+                  "move": "hxg3"
+                },
+                {
+                  "caption": "Queen takes on g3.",
+                  "audio": "0e5cada57fc2",
+                  "move": "Qxg3"
+                },
+                {
+                  "caption": "Queen takes on g3.",
+                  "audio": "0e5cada57fc2",
+                  "move": "Qxg3"
+                },
+                {
+                  "caption": "Pawn takes on g3.",
+                  "audio": "3ba53a102e44",
+                  "move": "fxg3"
+                },
+                {
+                  "caption": "The king heads for e4 via f5.",
+                  "audio": "e22c9c02c8ff",
+                  "arrows": [
+                    "g6f5",
+                    "f5e4"
+                  ],
+                  "move": "Kg6"
+                }
+              ]
+            }
+          ]
         },
         {
           "caption": "The rook steps forward to force a different recapture.",
@@ -857,7 +1301,19 @@
           "arrows": [
             "d1g4+"
           ],
-          "move": "Kh2"
+          "move": "Kh2",
+          "lines": [
+            {
+              "title": "Take the nearest pawn",
+              "frames": [
+                {
+                  "caption": "The queen leaves the mating route. Compare f1.",
+                  "audio": "0cb0e52f0b45",
+                  "move": "Qxg4"
+                }
+              ]
+            }
+          ]
         },
         {
           "caption": "The queen attacks g2 again with the bishop behind it.",
@@ -900,7 +1356,44 @@
             "f1g2!",
             "f3g2"
           ],
-          "move": "Bxf3"
+          "move": "Bxf3",
+          "lines": [
+            {
+              "title": "A tougher defense",
+              "frames": [
+                {
+                  "caption": "King to h4.",
+                  "audio": "956c0fd25fcb",
+                  "move": "Kh4"
+                },
+                {
+                  "caption": "Queen takes on g2.",
+                  "audio": "fa49bd60e18e",
+                  "move": "Qxg2"
+                },
+                {
+                  "caption": "Queen to c8.",
+                  "audio": "0c0941677be5",
+                  "move": "Qc8"
+                },
+                {
+                  "caption": "Pawn to f6.",
+                  "audio": "54717d7bace1",
+                  "move": "f6"
+                },
+                {
+                  "caption": "Queen to f5, check.",
+                  "audio": "af3dcfea6360",
+                  "move": "Qf5+"
+                },
+                {
+                  "caption": "Black can keep playing for a win.",
+                  "audio": "660f6589a6c9",
+                  "move": "g6"
+                }
+              ]
+            }
+          ]
         },
         {
           "caption": "Going to h4 offered more resistance. Even there Black could take on g2 and meet a queen retreat to c8 by pushing the f-pawn one step.",
@@ -921,10 +1414,11 @@
           "move": "Qxg2+"
         }
       ],
-      "orientation": "black"
+      "orientation": "black",
+      "pages": "83"
     },
     {
-      "title": "Give the bishop a future",
+      "title": "25 · Give the bishop a future",
       "position": "Gurgenidze vs Tal · Gori 1968",
       "start": "Give the bishop a future",
       "frames": [
@@ -1035,7 +1529,34 @@
             "c5b5!",
             "f4f3"
           ],
-          "move": "Rf5"
+          "move": "Rf5",
+          "lines": [
+            {
+              "title": "Save the bishop",
+              "frames": [
+                {
+                  "caption": "Bishop to a3.",
+                  "audio": "bcca3c94f1b4",
+                  "move": "Ba3"
+                },
+                {
+                  "caption": "Pawn to f3.",
+                  "audio": "1b8df7ae50f0",
+                  "move": "f3"
+                },
+                {
+                  "caption": "Pawn to g3.",
+                  "audio": "91043856047b",
+                  "move": "g3"
+                },
+                {
+                  "caption": "The bishop joins the attack.",
+                  "audio": "56702bb577e2",
+                  "move": "Bd4"
+                }
+              ]
+            }
+          ]
         },
         {
           "caption": "White blocks the pawn. A bishop check on d4 would uncover the pin. If White took the bishop, the rook would take the queen. Tal chooses a different trap.",
@@ -1045,7 +1566,29 @@
             "c5d4+",
             "f5b5!"
           ],
-          "move": "f3"
+          "move": "f3",
+          "lines": [
+            {
+              "title": "Take the queen",
+              "frames": [
+                {
+                  "caption": "Bishop to d4, check.",
+                  "audio": "7db7c065fa3c",
+                  "move": "Bd4+"
+                },
+                {
+                  "caption": "Bishop takes on d4.",
+                  "audio": "dadc92264138",
+                  "move": "Bxd4"
+                },
+                {
+                  "caption": "The rook can collect the queen. Tal found an even stronger way.",
+                  "audio": "fe1200750a80",
+                  "move": "Rxb5"
+                }
+              ]
+            }
+          ]
         },
         {
           "caption": "The bishop clears the rook’s path to c5 and guards d4. The white bishop has very little room.",
@@ -1082,7 +1625,8 @@
           "kind": "Takeaway"
         }
       ],
-      "orientation": "black"
+      "orientation": "black",
+      "pages": "83"
     }
   ],
   "baseFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
@@ -1111,7 +1655,7 @@
       ]
     },
     {
-      "title": "The pawn can wait",
+      "title": "21 · The pawn can wait",
       "steps": [
         {
           "title": "The pawn can wait",
@@ -1165,7 +1709,7 @@
       ]
     },
     {
-      "title": "What if she refuses?",
+      "title": "22 · What if she refuses?",
       "steps": [
         {
           "title": "What if she refuses?",
@@ -1184,7 +1728,7 @@
       ]
     },
     {
-      "title": "Improve the move order",
+      "title": "23 · Improve the move order",
       "steps": [
         {
           "title": "Improve the move order",
@@ -1199,7 +1743,7 @@
       ]
     },
     {
-      "title": "Two pawns down",
+      "title": "24 · Two pawns down",
       "steps": [
         {
           "title": "Two pawns down",
@@ -1214,21 +1758,6 @@
       ]
     },
     {
-      "title": "Give the bishop a future",
-      "steps": [
-        {
-          "title": "Give the bishop a future",
-          "text": "Choose an initiative over a routine exchange. Switch from threats against the king to winning a pinned piece.",
-          "quiz": {
-            "solution": "f5",
-            "hint": "Push the f-pawn two squares. From f5 it controls e4 and can advance to f4.",
-            "praise": "The knight has lost its forward square. The bishop may soon have to move."
-          },
-          "fen": "r4rk1/ppqn1ppp/3bp3/2p5/Q1P5/3PB2P/PP1N1PP1/R4RK1 b - - 0 14"
-        }
-      ]
-    },
-    {
       "title": "When to stop",
       "steps": [
         {
@@ -1239,6 +1768,21 @@
             "eb4af2365a04",
             "c7188fcb4eca"
           ]
+        }
+      ]
+    },
+    {
+      "title": "25 · Give the bishop a future",
+      "steps": [
+        {
+          "title": "Give the bishop a future",
+          "text": "Choose an initiative over a routine exchange. Switch from threats against the king to winning a pinned piece.",
+          "quiz": {
+            "solution": "f5",
+            "hint": "Push the f-pawn two squares. From f5 it controls e4 and can advance to f4.",
+            "praise": "The knight has lost its forward square. The bishop may soon have to move."
+          },
+          "fen": "r4rk1/ppqn1ppp/3bp3/2p5/Q1P5/3PB2P/PP1N1PP1/R4RK1 b - - 0 14"
         }
       ]
     }

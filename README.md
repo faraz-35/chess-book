@@ -22,7 +22,7 @@ it in chess.js before it ships.
   choice plays first, then the board resets to show the other line.
 - Tap a square name in a caption to locate it. The timeline and arrow keys
   let you revisit individual positions. Muting switches to timed captions.
-- All 28 sections in chapters 1–5 open the same player.
+- All 35 sections in chapters 1–5 open the same player.
   The original step data still supplies positions, quizzes and memory questions.
   Sections without visual topics retain the basic reader fallback.
 
@@ -69,62 +69,26 @@ the pawn capture. The queen capture is analysis. The final lesson returns to
 the game after the queen trade. Tests check the historical positions and moves
 against the PGN, separately from the analysis lines.
 
-## Chapter 2 · Habits
+## Chapters 2–4
 
-This chapter adapts the three habits and review exercises in
-[Soltis, chapter 2](https://studylib.net/doc/26976820/what-it-takes-to-become-a-chess-master)
-into original lessons. Use the chapter menu below the board to jump between sections.
+The [lesson and variation guide](docs/chapters-2-4.md) lists the examples,
+page references, playable lines and reconstruction notes. The numbered
+quizzes follow the order of the printed answer key.
 
-| Section | What to practise | Board examples |
+| Sections | Pages | Lessons |
 | --- | --- | --- |
-| 2.1 Finding Targets | Notice loose pawns and future entry squares. Switch targets to keep the initiative or defend actively. | Morphy, Grischuk, Volkov and a [Philidor rook ending](https://www.chess.com/terms/philidor-position-chess) |
-| 2.2 Give Every Piece a Job | Reroute a piece, free a square, coordinate an attack or trade an idle piece. | Morozevich, two stages of Ståhlberg–Keres and Karpov |
-| 2.3 How Far to Calculate | Compare winning routes, test a plan against a dangerous reply and visualize an ending before exchanging. | Shirov–Carlsen, Karjakin–Onischuk and two stages of Lautier–Cvitan |
-| 2.4 The Habits Test | Make nine decisions, including a defensive calculation and a choice before the time control. Practise reviewing your own decisions. | Smyslov, Leko, Kholmov and Shirov |
-
-The twelve additional game scores come from the [PGN Mentor player archives](https://www.pgnmentor.com/files.html).
-The Opera Game reuses the chapter 1 score. The Philidor position is a study.
-In the historical comparisons, Shirov played the queen move and Kholmov kept
-the queens on. The alternatives are analysis. Either order is playable.
-
-## Chapter 3 · Little Tactics
-
-The lessons adapt [Soltis, chapter 3](https://studylib.net/doc/26976820/what-it-takes-to-become-a-chess-master).
-After each exchange, look for an improvement that survives a good defense.
-
-| Section | What to practise | Board examples |
-| --- | --- | --- |
-| 3.1 A Threat with a Purpose | Use a temporary lead, fight a pin, interrupt a recapture and create lasting pawn targets. | McShane–Carlsen, Hertneck–Vaganian and Grischuk–Giri |
-| 3.2 One Move Further | Compare the capture and the refusal. Turn a small concession into an entry square. | Smyslov–Tal, Bareev–Yudasin and Botvinnik–Szilágyi |
-| 3.3 Turning Pressure into Progress | Stop a knight maneuver, switch wings, protect a passer and count the moves to promotion. | Averbakh–Neikirch, a study and the finish of Smyslov–Tal |
-| 3.4 The Little Tactics Test | Find the problem piece or target, play a move and judge the result. | Anand–Topalov, Piket–Timman, Botvinnik–Tal and Vaganian–Hübner |
-
-The eleven game scores come from the [PGN Mentor player archives](https://www.pgnmentor.com/files.html).
-In the comparisons, Hertneck inserted a knight move, Yudasin retreated the bishop
-and Szilágyi blocked with a pawn. The other branches are analysis.
-The protected passer in 3.3 is a composed position. In 3.4, the knight routes
-starting with 14.Ng5 and 18.Nf3 are analysis. Anand played 14.Qc1 and Piket
-played 18.Bh6. The lessons also explore possible play after Smyslov and Hübner resigned.
-
-## Chapter 4 · More
-
-These lessons adapt [Soltis, chapter 4](https://studylib.net/doc/26976820/what-it-takes-to-become-a-chess-master)
-and questions 20–25. The twelve additional game scores come from the
-[PGN Mentor player archives](https://www.pgnmentor.com/files.html).
-
-| Section | Decision to practise | Examples |
-| --- | --- | --- |
-| 4.1 Keep the Game Alive | Pose new problems without gambling. Spot a fortress before trading. | Two stages of a study based on Kmoch–Grünfeld, then Salov–Anand |
-| 4.2 Look Past the First Good Move | Improve a forcing sequence and compare the practical difficulty of two defenses. | Sasikiran–Kasimdzhanov and Björnsson–Tal |
-| 4.3 Give the Idea Another Chance | Test the counterattack, decide when to spend time and reassess after escaping danger. | A study inspired by Vorobyev–Belov, [Browne–Bisguier](https://www.chess.com/article/view/walter-brownes-best-games), Karjakin–Gelfand and Adams–Zhukova |
-| 4.4 The More Test | Play all six review positions, including the cases where the best immediate gain is worth postponing. | Carlsen–Nepomniachtchi, Smyslov–O’Kelly, Mádl–Chiburdanidze, Lputian–Ivanchuk, Ivanchuk–Blatný and Gurgenidze–Tal |
-
-Four lessons use study positions. The Vienna and Moscow studies illustrate
-ideas from the book without claiming to reproduce game scores. The comparison
-before Tal’s exchange sacrifice puts the bishop on b7 to allow a queen trade
-on d2. In the recorded game that bishop started the maneuver on d7. Both
-positions converge after the bishop goes to c6. Variations and continuations
-after resignation in historical lessons are marked as analysis.
+| 2.1–2.2 | 28–35 | Find targets, keep the initiative and defend by counterattacking |
+| 2.3–2.4 | 35–41 | Reroute, coordinate and exchange idle pieces |
+| 2.5–2.6 | 41–47 | Compare visualization and exact calculation, then review time spent |
+| 2.7–2.8 | 48–50 | Quiz 7–15, including the Leningrad–Moscow match |
+| 2.9 | Extra | Morphy, Keres, Smyslov and Shirov practice |
+| 3.1–3.2 | 51–57 | Force concessions, interrupt a recapture and sacrifice for a square |
+| 3.3–3.4 | 57–66 | Check a quiet move, accumulate small gains and mix threats with plans |
+| 3.5 | 66–67 | Convert a passed pawn, then revisit Tal’s ending |
+| 3.6 | 68–69 | Quiz 16–19 |
+| 4.1–4.2 | 70–77 | Keep the game alive, avoid a fortress and compare candidate moves |
+| 4.3 | 77–80 | Rework a promising move and look for winning chances after defending |
+| 4.4 | 81–83 | Quiz 20–25 |
 
 ## Chapter 5 · Sense
 

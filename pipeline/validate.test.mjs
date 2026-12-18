@@ -9,33 +9,37 @@ import { validateSection } from "./validate.mjs";
 import { Chess } from "chess.js";
 import { compileTopics, compareLines } from "../reader/story.js";
 
-const chapterOne = Array.from({ length: 9 }, (_, i) =>
-  JSON.parse(readFileSync(new URL(`../content/1.${i + 1}.json`, import.meta.url), "utf8")));
+const readChapter = (id, count) => Array.from({ length: count }, (_, i) =>
+  JSON.parse(readFileSync(new URL(`../content/${id}.${i + 1}.json`, import.meta.url), "utf8")));
+const chapterOne = readChapter(1, 9);
 const [matters, rules, priorities, applying, reviewOne, masters, pilot, improve, steering] = chapterOne;
 const core = chapterOne.slice(0, 5);
-const habits = [1, 2, 3, 4].map(n =>
-  JSON.parse(readFileSync(new URL(`../content/2.${n}.json`, import.meta.url), "utf8")));
-const [targets, pieces, calculation, practice] = habits;
-const tactics = [1, 2, 3, 4].map(n =>
-  JSON.parse(readFileSync(new URL(`../content/3.${n}.json`, import.meta.url), "utf8")));
-const [threats, further, progress, tacticsTest] = tactics;
-const more = [1, 2, 3, 4].map(n =>
-  JSON.parse(readFileSync(new URL(`../content/4.${n}.json`, import.meta.url), "utf8")));
+const habits = readChapter(2, 9);
+const tactics = readChapter(3, 6);
+const more = readChapter(4, 4);
 const [pressure, candidates, loyalty, moreTest] = more;
-const sense = [1, 2, 3, 4, 5, 6, 7].map(n =>
-  JSON.parse(readFileSync(new URL(`../content/5.${n}.json`, import.meta.url), "utf8")));
+const sense = readChapter(5, 7);
 const [urgency, counterplay, prevention, critical, trends, rooks, senseTest] = sense;
 const chaptersAfterOne = [...habits, ...tactics, ...more, ...sense];
-const senseCounts = [3, 3, 2, 4, 3, 2, 6];
-const topicCount = doc => [2, 3, 2, 4, 6][core.indexOf(doc)] ?? senseCounts[sense.indexOf(doc)] ?? (doc === moreTest ? 6 : 4);
+const revised = [...habits, ...tactics, ...more];
+const expectedTopics = new Map([
+  ...[...core, ...revised, ...sense].map((doc, i) => [doc, [
+    2, 3, 2, 4, 6,
+    3, 3, 3, 2, 4, 3, 4, 5, 4,
+    3, 2, 3, 3, 2, 4,
+    4, 4, 4, 6,
+    3, 3, 2, 4, 3, 2, 6,
+  ][i]]),
+]);
+const topicCount = doc => expectedTopics.get(doc) ?? 4;
 
 test("the lesson presents each text slide once, using all paragraphs from the written step", () => {
   for (const [doc, count] of [
     [matters, 3], [rules, 3], [priorities, 4], [applying, 4], [reviewOne, 2],
     [masters, 6], [pilot, 2], [improve, 4], [steering, 3],
-    [targets, 3], [pieces, 4], [calculation, 4], [practice, 4],
-    [threats, 3], [further, 3], [progress, 3], [tacticsTest, 4],
-    [pressure, 2], [candidates, 3], [loyalty, 4], [moreTest, 2],
+    ...habits.map((doc, i) => [doc, [3, 3, 3, 4, 4, 4, 3, 2, 4][i]]),
+    ...tactics.map((doc, i) => [doc, [4, 4, 4, 5, 3, 4][i]]),
+    [pressure, 4], [candidates, 4], [loyalty, 4], [moreTest, 2],
     [urgency, 5], [counterplay, 3], [prevention, 3], [critical, 4], [trends, 4], [rooks, 3], [senseTest, 2],
   ]) {
     const topics = compileTopics(doc, Chess);
@@ -95,7 +99,9 @@ test("each original quiz is playable in the lesson from its actual position", ()
 test("move exercises face the player to move, including the six-position reviews", () => {
   for (const [doc, count] of [
     [matters, 2], [rules, 3], [priorities, 3], [applying, 8], [reviewOne, 9],
-    [improve, 2], [steering, 3], ...chaptersAfterOne.map(doc => [doc, topicCount(doc)]),
+    [improve, 2], [steering, 3], ...habits.map((doc, i) => [doc, [3, 3, 3, 2, 6, 4, 5, 8, 4][i]]),
+    ...tactics.map((doc, i) => [doc, [3, 2, 4, 3, 3, 4][i]]),
+    ...[...more, ...sense].map(doc => [doc, topicCount(doc)]),
   ]) {
     const topics = compileTopics(doc, Chess);
     assert.equal(topics.length, topicCount(doc));
@@ -110,10 +116,9 @@ test("move exercises face the player to move, including the six-position reviews
 test("square selections have hints and leave the displayed position unchanged", () => {
   for (const [doc, expected] of [
     [matters, ["a8"]], [rules, ["f2"]], [priorities, ["a6"]], [applying, ["b5"]],
-    [targets, ["b7", "h3"]], [pieces, ["e6", "e4"]], [calculation, ["f7", "g6"]],
-    [practice, ["b7", "e4", "c3", "c2", "f4"]],
-    [threats, ["d5"]], [further, ["g8"]], [progress, ["f7", "a6"]],
-    [tacticsTest, ["b5", "e6", "c4", "h7"]],
+    [habits[0], ["g7", "h3"]], [habits[1], ["h8"]], [habits[4], ["f7", "g6"]], [habits[5], ["c2"]],
+    [habits[6], ["f2", "b7", "c3"]], [habits[7], ["e6", "e5"]], [habits[8], ["b7", "e4", "b7", "e4", "f4"]],
+    [tactics[0], ["d5"]], [tactics[2], ["g8"]], [tactics[3], ["f7"]], [tactics[5], ["b5", "e6", "c4", "h7"]],
     [pressure, ["c1"]], [candidates, ["h3"]], [loyalty, ["d6"]], [moreTest, ["b7", "f1", "g2"]],
     [urgency, ["h3"]], [prevention, ["h1"]], [critical, ["d3"]], [rooks, ["g7"]], [senseTest, []],
   ]) {
@@ -135,8 +140,8 @@ test("historical examples follow the seed games up to the start of any analysis"
   const [intro, principles, rank, practiceOne, quizOne] = core.map(doc => compileTopics(doc, Chess));
   const strategy = compileTopics(improve, Chess);
   const review = compileTopics(steering, Chess);
-  const [find, work, think, quiz] = habits.map(doc => compileTopics(doc, Chess));
-  const [force, justify, convert, test] = tactics.map(doc => compileTopics(doc, Chess));
+  const [find, defense, lazy, work, think, must, quizA, quizB, extra] = habits.map(doc => compileTopics(doc, Chess));
+  const [force, combo, further, habit, convert, test] = tactics.map(doc => compileTopics(doc, Chess));
   const [press, compare, persist, reviewMore] = more.map(doc => compileTopics(doc, Chess));
   const [rush, race, slow, turn, forecast, lift, reviewSense] = sense.map(doc => compileTopics(doc, Chess));
   for (const [topic, event, ply, white, black] of [
@@ -150,21 +155,27 @@ test("historical examples follow the seed games up to the start of any analysis"
     [quizOne[5], "ECC", 34, "Beliavsky"],
     [strategy[0], "Hoogovens", 88], [strategy[3], "Linares", 39],
     [review[0], "Caro-Kann catastrophe", 16], [review[2], "Novgorod", 35], [review[3], "Novgorod", 49],
-    [find[0], "Opera Game", 12], [find[1], "39th Olympiad Men", 51, "Kamsky"],
-    [find[2], "Aeroflot Open", 40], [work[0], "RUS-Cup6", 60],
-    [work[1], "Muenchen ol", 35], [work[2], "Muenchen ol", 65], [work[3], "PlusGSM Rapid Match", 64],
+    [find[1], "Cap Mem B", 42], [find[2], "39th Olympiad Men", 51, "Kamsky"],
+    [defense[0], "Cup European Club", 26], [defense[1], "XXXVI Capablanca Mem Elite", 71],
+    [lazy[0], "Dhaka", 32], [lazy[1], "Erevan", 33], [lazy[2], "Muenchen ol", 35],
+    [work[0], "PlusGSM Rapid Match", 64], [work[1], "Bundesliga 2003-4", 34],
     [think[0], "Tal Mem", 64], [think[1], "39th Olympiad Men", 50, "Karjakin"],
     [think[2], "2nd IECC", 68], [think[3], "2nd IECC", 114],
-    [quiz[0], "Alekhine mem", 62], [quiz[1], "Yopal", 54], [quiz[2], "URS-ch31", 78],
-    [quiz[3], "ch-ESP Final", 85],
+    [must[0], "URS-ch31", 36], [must[1], "URS-ch31", 56], [must[2], "URS-ch31", 78],
+    [quizA[0], "ch-ESP Final", 53], [quizA[1], "British Championship", 26],
+    [quizA[2], "Aeroflot Open", 38], [quizA[3], "Yopal", 54],
+    [quizB[0], "RUS-Cup6", 60], [quizB[1], "RUS vs. ROW", 63], [quizB[2], "Ch Slovenia", 40],
+    [quizB[4], "Leningrad vs Moscow", 30],
+    [extra[0], "Opera Game", 12], [extra[1], "Muenchen ol", 65], [extra[2], "Alekhine mem", 62],
+    [extra[3], "ch-ESP Final", 85],
     [force[0], "2nd London Chess Classic", 34], [force[1], "2nd London Chess Classic", 40],
-    [force[2], "Bundesliga 9192", 28], [force[3], "20th Amber Rapid", 34],
-    [justify[0], "URS Spartakiad", 41], [justify[1], "Groningen PCA", 20],
-    [justify[2], "IBM", 34], [justify[3], "IBM", 50],
-    [convert[0], "Portoroz Interzonal", 34], [convert[1], "Portoroz Interzonal", 48],
-    [convert[3], "URS Spartakiad", 129],
+    [force[2], "Bundesliga 9192", 28], [combo[0], "20th Amber Rapid", 34],
+    [combo[1], "URS Spartakiad", 41], [further[0], "Malmo", 36], [further[1], "IBM", 34], [further[2], "IBM", 50],
+    [habit[0], "Groningen PCA", 20], [habit[1], "Portoroz Interzonal", 34], [habit[2], "Portoroz Interzonal", 48],
+    [convert[0], "Slanchev Breag", 44], [convert[1], "URS Spartakiad", 129],
     [test[0], "Amber Blindfold", 26], [test[1], "NLD-ch", 22],
     [test[2], "World Championship 24th", 26], [test[3], "Thessaloniki ol (Men)", 24],
+    [press[0], "It", 19, "Kmoch"], [press[1], "It", 28, "Kmoch"], [persist[0], "Moscow", 30, "Vorobyev"],
     [press[2], "Hoogovens", 85, "Salov"], [press[3], "Hoogovens", 88, "Salov"],
     [compare[0], "FIDE World Cup Gp C", 61], [compare[1], "FIDE World Cup Gp C", 62],
     [compare[3], "Reykjavik", 32], [persist[1], "USA-ch", 26], [persist[2], "World Cup", 20],
@@ -296,6 +307,64 @@ test("Chapter 1 keeps the printed headings, all six decisions and the opening re
   assert.deepEqual(quiz.map(t => t.frames.find(f => f.ask || f.choices)).map(f =>
     f.ask ?? f.choices.map(choice => choice.move.san)), ["Rxe8+", "Nc7", ["Nf3", "Nxc6"], "b5", "Bxe5", "c5"]);
   assert.match(quiz[2].position, /Reconstructed/);
+});
+
+test("Chapters 2–4 preserve the page order and return from each variation", () => {
+  checkBookOrder(habits.slice(0, 8), [
+    "Habits · Finding Targets",
+    "Targets and Initiative · Targets in Defense",
+    "Lazy Pieces · Moving the Furniture",
+    "Work it or Trade it",
+    "Low-Calc Thinking",
+    "Must-Calc",
+    "Quiz · 7–10",
+    "Quiz · 11–15"
+  ], [
+    [5, 4, 4],
+    [10, 6, 0],
+    [2, 2, 7],
+    [3, 2],
+    [10, 3, 1, 1],
+    [6, 2, 1],
+    [3, 4, 2, 1],
+    [2, 2, 1, 1, 2]
+  ]);
+  checkBookOrder(tactics, [
+    "Little Tactics · Separate Boxes",
+    "Petite Combinaison",
+    "One Move Further · Baby Steps",
+    "The Tactical Habit · Happy Accident",
+    "Tactical Technique",
+    "Quiz · 16–19"
+  ], [
+    [3, 1, 7],
+    [3, 5],
+    [7, 5, 2],
+    [6, 4, 0],
+    [7, 0],
+    [2, 4, 0, 0]
+  ]);
+  checkBookOrder(more, [
+    "More · Prolong!",
+    "Good, Better, Best",
+    "Move Loyalty · My Turn",
+    "Quiz · 20–25"
+  ], [
+    [3, 3, 2, 6],
+    [2, 4, 4, 4],
+    [7, 0, 6, 2],
+    [2, 4, 2, 5, 3, 2]
+  ]);
+});
+
+test("quizzes 7–25 start with the book decisions, including the match game", () => {
+  const quiz = [habits[6], habits[7], tactics[5], moreTest].flatMap(doc => compileTopics(doc, Chess));
+  assert.deepEqual(quiz.map(t => Number(t.title.split(" ")[0])), Array.from({ length: 19 }, (_, i) => i + 7));
+  assert.deepEqual(quiz.map(t => t.frames.find(f => f.ask || f.choices)).map(f => f.ask ?? f.choices[0].move.san),
+    ["Bb8", "Ra3", "h3", "c4", "Bd3", "Nd6", "Bd3", "Be2", "Qe1",
+      "Ng5", "Bh3", "Ne6", "Ng5", "Qc8", "Rf1", "Qf3", "e3", "h4", "f5"]);
+  assert.match(quiz[7].position, /Reconstruction/);
+  assert.match(quiz[8].position, /Leningrad/);
 });
 
 test("Sense keeps the book order, page references and each returning variation", () => {

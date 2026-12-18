@@ -2,8 +2,305 @@
   "book": "What It Takes to Become a Chess Master",
   "author": "Andrew Soltis",
   "chapter": "Chapter 3 · Little Tactics",
-  "section": "3.2 — One Move Further",
+  "section": "3.2 — Petite Combinaison",
   "visualTopics": [
+    {
+      "title": "A sacrifice for a square",
+      "position": "Grischuk vs Giri · Monaco 2011",
+      "start": "A sacrifice for a square",
+      "frames": [
+        {
+          "reading": "Petite Combinaison",
+          "heading": "Petite Combinaison",
+          "kind": "Theory"
+        },
+        {
+          "reading": "What the sacrifice bought",
+          "heading": "What the sacrifice bought",
+          "kind": "History"
+        },
+        {
+          "caption": "Black just pushed the c-pawn two squares to attack the knight. Taking en passant would let Black open the b-file with a recapture.",
+          "audio": "d1332ffa658d",
+          "focus": [
+            "c5",
+            "b7",
+            "b8",
+            "d4"
+          ],
+          "arrows": [
+            "c5d4!",
+            "d5c6+",
+            "b7c6+"
+          ],
+          "lines": [
+            {
+              "title": "Take en passant",
+              "frames": [
+                {
+                  "caption": "Pawn takes on c6.",
+                  "audio": "78ec0ee3d7b2",
+                  "move": "dxc6"
+                },
+                {
+                  "caption": "Black accepts weaknesses on a6 and c6 to open the b-file.",
+                  "audio": "d6bd2f02b2f3",
+                  "arrows": [
+                    "b8b2"
+                  ],
+                  "move": "bxc6"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Draw a line from White’s queen to the black king. Two pawns interrupt it.",
+          "audio": "a4fe04454215",
+          "focus": [
+            "b3",
+            "g8",
+            "d5",
+            "f7",
+            "d4",
+            "c5"
+          ],
+          "arrows": [
+            "b3g8",
+            "c5d4!"
+          ]
+        },
+        {
+          "caption": "Jump the attacked knight onto that diagonal. Fork the queen and the rook on f8.",
+          "audio": "e953cf22bf61",
+          "focus": [
+            "d4",
+            "d8",
+            "f8"
+          ],
+          "hintAudio": "a630e30e7281",
+          "ask": "Ne6",
+          "hint": "The knight on d4 can land between the two pawns on e6.",
+          "guide": "d4e6 e6d8! e6f8!"
+        },
+        {
+          "caption": "The fork invites the f-pawn to capture. Notice what will happen to both blockers.",
+          "audio": "aa2b40ff51d8",
+          "focus": [
+            "b3",
+            "g8"
+          ],
+          "arrows": [
+            "f7e6!",
+            "d5e6"
+          ],
+          "move": "Ne6"
+        },
+        {
+          "caption": "The first blocker is gone from f7. The white pawn can now advance along the diagonal with a capture.",
+          "audio": "4b79a25ff7c8",
+          "focus": [
+            "f7",
+            "b3",
+            "g8"
+          ],
+          "arrows": [
+            "d5e6"
+          ],
+          "move": "fxe6"
+        },
+        {
+          "caption": "The pawn attacks the bishop. Taking it on d7 would uncover a queen check.",
+          "audio": "3fccc3088ec5",
+          "focus": [
+            "d8"
+          ],
+          "arrows": [
+            "e6d7!",
+            "b3g8"
+          ],
+          "move": "dxe6"
+        },
+        {
+          "caption": "White can also take on d6 with the bishop or rook. If the pawn on e7 recaptures, the white pawn pushes with discovered check and attacks the queen.",
+          "audio": "f69167d445ef",
+          "focus": [
+            "d8",
+            "e7"
+          ],
+          "arrows": [
+            "e5d6",
+            "d1d6",
+            "e7d6+",
+            "e6e7!"
+          ]
+        },
+        {
+          "caption": "The king steps off the line. Now White can recover the piece.",
+          "audio": "12d43d762a36",
+          "focus": [
+            "h8"
+          ],
+          "arrows": [
+            "e6d7"
+          ],
+          "move": "Kh8"
+        },
+        {
+          "caption": "The pawn takes the bishop. Black’s queen can take it.",
+          "audio": "4ad2a8527552",
+          "focus": [
+            "e7"
+          ],
+          "arrows": [
+            "d8d7"
+          ],
+          "move": "exd7"
+        },
+        {
+          "caption": "Material is level. White has both bishops. Black has an isolated pawn on e7 and no neighboring pawn to chase a piece from e6.",
+          "audio": "29feb5c13a64",
+          "focus": [
+            "e7",
+            "e6",
+            "e5",
+            "e2",
+            "g7"
+          ],
+          "move": "Qxd7",
+          "lines": [
+            {
+              "title": "Improve the bishop",
+              "frames": [
+                {
+                  "caption": "The bishop joins the long diagonal.",
+                  "audio": "ece9f351fb26",
+                  "move": "Bf3"
+                }
+              ]
+            },
+            {
+              "title": "Look at the knight",
+              "frames": [
+                {
+                  "caption": "The knight attacks the pawn on c5.",
+                  "audio": "7be5ec018d82",
+                  "move": "Na4"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "A simpler threat can improve the ending even further. Look for a way to attack c5 with the queen.",
+          "audio": "f8a723172bfe",
+          "focus": [
+            "b3",
+            "c5",
+            "b6"
+          ],
+          "arrows": [
+            "b3b6",
+            "b6c5!"
+          ]
+        },
+        {
+          "caption": "The queen attacks c5 and puts pressure on the knight on d6.",
+          "audio": "5e52e42e489c",
+          "focus": [
+            "c5",
+            "d6"
+          ],
+          "arrows": [
+            "b6c5!",
+            "b6d6!"
+          ],
+          "move": "Qb6"
+        },
+        {
+          "caption": "Black offers to trade queens. Predict the pawn structure after the exchange.",
+          "audio": "0967e93963ba",
+          "focus": [
+            "a6",
+            "c5",
+            "e7"
+          ],
+          "arrows": [
+            "b6c6",
+            "b7c6+"
+          ],
+          "move": "Qc6"
+        },
+        {
+          "caption": "The b-pawn has to leave its neighbors to recapture.",
+          "audio": "939ab85b624e",
+          "focus": [
+            "a6",
+            "c5"
+          ],
+          "arrows": [
+            "b7c6"
+          ],
+          "move": "Qxc6"
+        },
+        {
+          "caption": "Black now has doubled c-pawns and isolated pawns on a6 and e7. Four targets remain long after the combination.",
+          "audio": "a12a93b751f2",
+          "focus": [
+            "a6",
+            "c6",
+            "c5",
+            "e7"
+          ],
+          "move": "bxc6"
+        },
+        {
+          "caption": "White plugs the open file and limits the rook’s counterplay. A quiet move can finish a tactical plan.",
+          "audio": "fe49d6ba2329",
+          "focus": [
+            "a6",
+            "c5",
+            "c6",
+            "e7"
+          ],
+          "arrows": [
+            "b8b3!"
+          ],
+          "move": "b3"
+        },
+        {
+          "caption": "One last trick.",
+          "audio": "7283b685d28b",
+          "move": "Nfe4"
+        },
+        {
+          "caption": "Knight takes on e4.",
+          "audio": "bd384c5cb72e",
+          "move": "Nxe4"
+        },
+        {
+          "caption": "Bishop takes on e5.",
+          "audio": "f5ff341fe69a",
+          "move": "Bxe5"
+        },
+        {
+          "caption": "The knight takes on c5.",
+          "audio": "0e810b81670d",
+          "move": "Nxc5"
+        },
+        {
+          "caption": "Rook to a8.",
+          "audio": "9c508ab34f79",
+          "move": "Ra8"
+        },
+        {
+          "caption": "Black resigned.",
+          "audio": "d6edbe3fdf7a",
+          "move": "Nd7"
+        }
+      ],
+      "pages": "54–56"
+    },
     {
       "title": "The queen goes closer",
       "position": "Smyslov vs Tal · 1964",
@@ -26,6 +323,23 @@
           "arrows": [
             "d6f5+",
             "d1e1+"
+          ],
+          "lines": [
+            {
+              "title": "Recapture at once",
+              "frames": [
+                {
+                  "caption": "Knight takes on f5.",
+                  "audio": "55ac0fb318e3",
+                  "move": "Nxf5"
+                },
+                {
+                  "caption": "White activates a rook.",
+                  "audio": "d1b846469279",
+                  "move": "Re1"
+                }
+              ]
+            }
           ]
         },
         {
@@ -38,7 +352,34 @@
             "b7g2!",
             "e7b7+"
           ],
-          "move": "Ne5"
+          "move": "Ne5",
+          "lines": [
+            {
+              "title": "Grab the pawn",
+              "frames": [
+                {
+                  "caption": "Pawn takes on g6.",
+                  "audio": "66bb1b78132a",
+                  "move": "fxg6"
+                },
+                {
+                  "caption": "Bishop takes on g2.",
+                  "audio": "ec52d7b373ab",
+                  "move": "Bxg2"
+                },
+                {
+                  "caption": "King takes on g2.",
+                  "audio": "f99eeeb1a317",
+                  "move": "Kxg2"
+                },
+                {
+                  "caption": "The queen joins with check.",
+                  "audio": "b909a2dc3bd1",
+                  "move": "Qb7+"
+                }
+              ]
+            }
+          ]
         },
         {
           "caption": "White attacks the knight. If the bishop takes on g2, the king can take back and White keeps the extra pawn.",
@@ -48,7 +389,47 @@
             "b7g2",
             "g1g2+"
           ],
-          "move": "f4"
+          "move": "f4",
+          "lines": [
+            {
+              "title": "Win a knight?",
+              "frames": [
+                {
+                  "caption": "Bishop takes on g2.",
+                  "audio": "ec52d7b373ab",
+                  "move": "Bxg2"
+                },
+                {
+                  "caption": "Pawn takes on e5.",
+                  "audio": "c20813f205bb",
+                  "move": "fxe5"
+                },
+                {
+                  "caption": "The queen will enter on b7.",
+                  "audio": "d9d98cad8f05",
+                  "arrows": [
+                    "e7b7"
+                  ],
+                  "move": "Ba8"
+                }
+              ]
+            },
+            {
+              "title": "Take the bishop",
+              "frames": [
+                {
+                  "caption": "Bishop takes on g2.",
+                  "audio": "ec52d7b373ab",
+                  "move": "Bxg2"
+                },
+                {
+                  "caption": "The extra pawn is safe.",
+                  "audio": "302ac1628c88",
+                  "move": "Qxg2"
+                }
+              ]
+            }
+          ]
         },
         {
           "caption": "Tal inserts a check. The knight also attacks the queen.",
@@ -134,7 +515,40 @@
             "e2g2!",
             "g2h2!"
           ],
-          "move": "Rxe2"
+          "move": "Rxe2",
+          "lines": [
+            {
+              "title": "Keep queens on",
+              "frames": [
+                {
+                  "caption": "Queen to e1.",
+                  "audio": "a000ac1a0af7",
+                  "move": "Qe1"
+                },
+                {
+                  "caption": "Rook to g2, check.",
+                  "audio": "0573334f3a04",
+                  "move": "Rg2+"
+                },
+                {
+                  "caption": "King to f1.",
+                  "audio": "3f020f35d596",
+                  "move": "Kf1"
+                },
+                {
+                  "caption": "Another rook can enter on e2. The knight can attack g3.",
+                  "audio": "c056c42359a5",
+                  "arrows": [
+                    "d8e8",
+                    "e8e2",
+                    "d6f5",
+                    "f5g3"
+                  ],
+                  "move": "Rxh2"
+                }
+              ]
+            }
+          ]
         },
         {
           "caption": "Smyslov heads for the ending instead.",
@@ -178,840 +592,55 @@
             "d4e3"
           ],
           "move": "gxf5"
+        },
+        {
+          "reading": "What did Tal win?",
+          "heading": "What did Tal win?",
+          "kind": "Practice"
         }
       ],
-      "orientation": "black"
-    },
-    {
-      "title": "Who guards the pawn?",
-      "position": "Bareev vs Yudasin · Groningen 1993",
-      "start": "Who guards the pawn?",
-      "frames": [
-        {
-          "reading": "An invisible defender",
-          "heading": "An invisible defender",
-          "kind": "Theory"
-        },
-        {
-          "caption": "Moving the knight on f3 first would chase the queen. But after a bishop trade and a later pawn push, the bishop on c5 could attack the knight on c3 with a move to b4.",
-          "audio": "d07aed82f4c6",
-          "focus": [
-            "g2",
-            "c6",
-            "c3"
-          ],
-          "arrows": [
-            "f3e1+",
-            "g2c6+",
-            "c5b4!"
-          ]
-        },
-        {
-          "caption": "Bareev takes the center straight away. The knight and queen both attack the pawn. One defender is easy to see.",
-          "audio": "6a9d6390ab90",
-          "focus": [
-            "g2"
-          ],
-          "arrows": [
-            "f6e4!",
-            "c6e4!",
-            "c3e4"
-          ],
-          "move": "e4"
-        },
-        {
-          "caption": "Play Black. Try taking with the knight and moving the bishop to safety. What does White get in each case?",
-          "audio": "529fde6f4a56",
-          "arrows": [
-            "c5e7",
-            "f6e4+"
-          ],
-          "hintAudio": "12a049d4975e",
-          "choices": [
-            {
-              "label": "Save the bishop",
-              "compare": {
-                "caption": "Rewind. Black can leave the pawn alone and get the bishop out of danger.",
-                "audio": "1ea777edc75f",
-                "arrows": [
-                  "c5e7"
-                ],
-                "kind": "Compare",
-                "heading": "Save the bishop"
-              },
-              "frames": [
-                {
-                  "caption": "The bishop steps back before a pawn on d6 could cut off its retreat. The queen now eyes c4.",
-                  "audio": "6693faba2ac6",
-                  "focus": [
-                    "e4"
-                  ],
-                  "arrows": [
-                    "c6c4!"
-                  ],
-                  "move": "Be7"
-                },
-                {
-                  "caption": "White gains space with tempo.",
-                  "audio": "a6f11d943940",
-                  "arrows": [
-                    "e5f6!"
-                  ],
-                  "move": "e5"
-                },
-                {
-                  "caption": "The knight has gone to the rim. Watch where it could retreat if the g-pawn chased it.",
-                  "audio": "5974df224f25",
-                  "focus": [
-                    "f6"
-                  ],
-                  "arrows": [
-                    "g3g4",
-                    "g4h5!"
-                  ],
-                  "move": "Nh5"
-                },
-                {
-                  "caption": "The bishop gets out of the way. Taking on c4 now allows the knight to d2, attacking the queen and opening the long diagonal.",
-                  "audio": "32dbcee27704",
-                  "focus": [
-                    "b7",
-                    "g2"
-                  ],
-                  "arrows": [
-                    "c6c4+",
-                    "f3d2",
-                    "d2c4!"
-                  ],
-                  "move": "Be3"
-                },
-                {
-                  "caption": "Black protects the knight indirectly. Now if White pushes to g4, the pawn on f5 can take.",
-                  "audio": "84d403073d12",
-                  "focus": [
-                    "c6"
-                  ],
-                  "arrows": [
-                    "g3g4+",
-                    "f5g4!"
-                  ],
-                  "move": "f5"
-                },
-                {
-                  "caption": "A backward move uncovers a bishop attack on the queen and frees the f-pawn.",
-                  "audio": "63656e1b5e70",
-                  "arrows": [
-                    "g2c6!",
-                    "f2f4"
-                  ],
-                  "move": "Ne1"
-                },
-                {
-                  "caption": "The queen retreats. The pawn on c4 looks loose again. White has time for another improvement.",
-                  "audio": "ef0aedb7f7b2",
-                  "focus": [
-                    "f2",
-                    "e5"
-                  ],
-                  "arrows": [
-                    "c8c4+"
-                  ],
-                  "move": "Qc8"
-                },
-                {
-                  "caption": "The pawns on f4 and e5 secure more space. The bishop exchange will show why White could wait to guard c4.",
-                  "audio": "57f8efd371c4",
-                  "focus": [
-                    "c4"
-                  ],
-                  "arrows": [
-                    "f4e5",
-                    "b7g2+"
-                  ],
-                  "move": "f4"
-                },
-                {
-                  "caption": "The bishops come off. Trace the diagonal from g2 all the way to the corner.",
-                  "audio": "e62bf7e8024b",
-                  "focus": [
-                    "a8"
-                  ],
-                  "arrows": [
-                    "c2g2",
-                    "g2a8"
-                  ],
-                  "move": "Bxg2"
-                },
-                {
-                  "caption": "If the queen grabs c4 now, White takes the rook on a8. The center grew while tactics did the defending.",
-                  "audio": "7379a92bacf9",
-                  "focus": [
-                    "f4",
-                    "e5"
-                  ],
-                  "arrows": [
-                    "c8c4+",
-                    "g2a8!"
-                  ],
-                  "move": "Qxg2"
-                },
-                {
-                  "caption": "The knight develops. The queen can now leave g2 with a threat.",
-                  "audio": "b4d5f8d82c80",
-                  "focus": [
-                    "h5"
-                  ],
-                  "arrows": [
-                    "g2e2"
-                  ],
-                  "move": "Na6"
-                },
-                {
-                  "caption": "The queen attacks the knight on the rim.",
-                  "audio": "5f95122774d5",
-                  "arrows": [
-                    "e2h5!"
-                  ],
-                  "move": "Qe2"
-                },
-                {
-                  "caption": "A pawn has to step forward to protect it. Now follow the rooks.",
-                  "audio": "22ac26cc2a2d",
-                  "focus": [
-                    "a1",
-                    "f1"
-                  ],
-                  "arrows": [
-                    "g6h5"
-                  ],
-                  "move": "g6"
-                },
-                {
-                  "caption": "The rook attacks the backward pawn on d7.",
-                  "audio": "fd9a9ec5a367",
-                  "focus": [
-                    "c4"
-                  ],
-                  "arrows": [
-                    "d1d7!"
-                  ],
-                  "move": "Rd1"
-                },
-                {
-                  "caption": "Black adds a defender.",
-                  "audio": "853f98ebde1c",
-                  "focus": [
-                    "c8"
-                  ],
-                  "arrows": [
-                    "d8d7"
-                  ],
-                  "move": "Rd8"
-                },
-                {
-                  "caption": "The knight returns. The rook can use the third rank.",
-                  "audio": "5a75460dc701",
-                  "focus": [
-                    "f3"
-                  ],
-                  "arrows": [
-                    "d1d3"
-                  ],
-                  "move": "Nf3"
-                },
-                {
-                  "caption": "Black brings a knight toward the center.",
-                  "audio": "25d77859467a",
-                  "focus": [
-                    "d7"
-                  ],
-                  "arrows": [
-                    "c7e8+"
-                  ],
-                  "move": "Nc7"
-                },
-                {
-                  "caption": "The rook makes room for its partner.",
-                  "audio": "3e9e408846e4",
-                  "focus": [
-                    "c4"
-                  ],
-                  "arrows": [
-                    "f1d1"
-                  ],
-                  "move": "Rd3"
-                },
-                {
-                  "caption": "Now the queen can take on c4. Would you spend a move defending it?",
-                  "audio": "029d6b533cb6",
-                  "focus": [
-                    "b2",
-                    "f1"
-                  ],
-                  "arrows": [
-                    "c8c4!"
-                  ],
-                  "move": "Ne8"
-                },
-                {
-                  "caption": "Bareev doubles instead. If the queen takes on c4, the rook takes on d7. Even a queen trade leaves White deep in Black’s position.",
-                  "audio": "7061617c0cfa",
-                  "focus": [
-                    "e2"
-                  ],
-                  "arrows": [
-                    "c8c4+",
-                    "d3d7!",
-                    "d1d7"
-                  ],
-                  "move": "Rfd1"
-                },
-                {
-                  "caption": "The target moves. The bargain has changed.",
-                  "audio": "a044b7c5d178",
-                  "focus": [
-                    "c4"
-                  ],
-                  "arrows": [
-                    "d6e5!"
-                  ],
-                  "move": "d6"
-                },
-                {
-                  "caption": "Only now does White guard the pawn directly. All that time went into improving the pieces first.",
-                  "audio": "b66ac842fb6e",
-                  "focus": [
-                    "d1",
-                    "d3",
-                    "f3"
-                  ],
-                  "arrows": [
-                    "b3c4"
-                  ],
-                  "move": "b3"
-                }
-              ]
-            },
-            {
-              "label": "Take the pawn",
-              "compare": {
-                "caption": "Try accepting the pawn. Follow both lines that open when the white knight moves.",
-                "audio": "8b6217f5f486",
-                "arrows": [
-                  "f6e4+"
-                ],
-                "kind": "Compare",
-                "heading": "Take the pawn"
-              },
-              "frames": [
-                {
-                  "caption": "The knight takes on e4. The queen on c6 and the bishop on b7 seem to support it.",
-                  "audio": "57cf78709e3b",
-                  "focus": [
-                    "g2",
-                    "f3"
-                  ],
-                  "arrows": [
-                    "c6e4",
-                    "b7e4"
-                  ],
-                  "move": "Nxe4",
-                  "kind": "Analysis"
-                },
-                {
-                  "caption": "The knight attacks the queen. Behind it, the bishop has joined the attack on e4.",
-                  "audio": "bf1cbe27a607",
-                  "focus": [
-                    "b7"
-                  ],
-                  "arrows": [
-                    "e5c6!",
-                    "g2e4!",
-                    "c3e4!"
-                  ],
-                  "move": "Ne5"
-                },
-                {
-                  "caption": "Try moving the queen to safety. Now White can take the knight.",
-                  "audio": "0d74ebc39cf4",
-                  "focus": [
-                    "b7"
-                  ],
-                  "arrows": [
-                    "g2e4"
-                  ],
-                  "move": "Qc8"
-                },
-                {
-                  "caption": "White is a piece ahead for a pawn. Black can push the white knight back, but look at b7.",
-                  "audio": "1673dbc1ebef",
-                  "focus": [
-                    "d7",
-                    "e5"
-                  ],
-                  "arrows": [
-                    "e4b7!"
-                  ],
-                  "move": "Bxe4"
-                },
-                {
-                  "caption": "The pawn attacks the knight. A bishop trade comes first.",
-                  "audio": "6f09ab81e31d",
-                  "arrows": [
-                    "d6e5!",
-                    "e4b7"
-                  ],
-                  "move": "d6"
-                },
-                {
-                  "caption": "Taking the bishop also attacks the queen.",
-                  "audio": "8e4a60a05163",
-                  "arrows": [
-                    "b7c8!"
-                  ],
-                  "move": "Bxb7"
-                },
-                {
-                  "caption": "The knight can move away. White has two knights against one for the price of a pawn.",
-                  "audio": "a9c2c4b513b1",
-                  "focus": [
-                    "c3",
-                    "b8"
-                  ],
-                  "arrows": [
-                    "e5d3"
-                  ],
-                  "move": "Qxb7"
-                }
-              ]
-            }
-          ],
-          "hint": "The knight on f3 is blocking a bishop. Imagine it moving with an attack on the queen.",
-          "guide": "c5e7 f6e4+"
-        }
-      ],
-      "orientation": "black"
-    },
-    {
-      "title": "The bishop comes back",
-      "position": "Botvinnik vs Szilágyi · Amsterdam 1966",
-      "start": "The bishop comes back",
-      "frames": [
-        {
-          "reading": "How far to calculate",
-          "heading": "How far to calculate",
-          "kind": "Theory"
-        },
-        {
-          "caption": "White could push the a-pawn or bring a rook to d1. If the knight then takes on c4, the bishop will recapture on a fine diagonal.",
-          "audio": "b46e6d5fe0b1",
-          "focus": [
-            "c4",
-            "e2",
-            "d6"
-          ],
-          "arrows": [
-            "a4a5+",
-            "f1d1+",
-            "e2c4"
-          ]
-        },
-        {
-          "caption": "Botvinnik develops with an attack on the queen first. Blocking with the knight would pin it and let White reroute the other knight through e3 to d5.",
-          "audio": "29166b60f8a6",
-          "arrows": [
-            "g5e7!",
-            "d7f6+",
-            "c4e3",
-            "e3d5"
-          ],
-          "move": "Bg5"
-        },
-        {
-          "caption": "Take the bishop or push it back with a pawn. Which square changes hands in each line?",
-          "audio": "3b26a9bae782",
-          "arrows": [
-            "f7f6",
-            "e7g5+"
-          ],
-          "hintAudio": "995b76fcbefc",
-          "choices": [
-            {
-              "label": "Block with a pawn",
-              "compare": {
-                "caption": "Back to the queen attack. Try making the bishop retreat.",
-                "audio": "a87811ed053f",
-                "arrows": [
-                  "f7f6"
-                ],
-                "kind": "Compare",
-                "heading": "Block with a pawn"
-              },
-              "frames": [
-                {
-                  "caption": "Black blocks the attack and hits the bishop. Mark the square the pawn just left.",
-                  "audio": "b1d6dcd327bd",
-                  "focus": [
-                    "f7"
-                  ],
-                  "arrows": [
-                    "f6g5!"
-                  ],
-                  "move": "f6"
-                },
-                {
-                  "caption": "The bishop retreats, but it has developed. The pawn can never go back.",
-                  "audio": "53c1b2b43792",
-                  "focus": [
-                    "f7"
-                  ],
-                  "arrows": [
-                    "e2c4",
-                    "c4g8"
-                  ],
-                  "move": "Be3"
-                },
-                {
-                  "caption": "The knight takes on c4. This time the recapture will come with check.",
-                  "audio": "c8ce8f7a458c",
-                  "arrows": [
-                    "e2c4"
-                  ],
-                  "move": "Nxc4"
-                },
-                {
-                  "caption": "The bishop sees all the way through f7 to the king.",
-                  "audio": "d727a69c6318",
-                  "focus": [
-                    "f7"
-                  ],
-                  "arrows": [
-                    "c4g8!"
-                  ],
-                  "move": "Bxc4+"
-                },
-                {
-                  "caption": "The king steps aside. White can now play both of the moves that looked good at the start.",
-                  "audio": "6a9d675646db",
-                  "arrows": [
-                    "a4a5",
-                    "f1d1"
-                  ],
-                  "move": "Kh8"
-                },
-                {
-                  "caption": "First chase the bishop.",
-                  "audio": "d0c59ff05527",
-                  "focus": [
-                    "c7"
-                  ],
-                  "arrows": [
-                    "a5b6!"
-                  ],
-                  "move": "a5"
-                },
-                {
-                  "caption": "The bishop retreats. Now there is time for the rook.",
-                  "audio": "5f5778666f55",
-                  "arrows": [
-                    "f1d1"
-                  ],
-                  "move": "Bc7"
-                },
-                {
-                  "caption": "The rook puts pressure on the knight on d7.",
-                  "audio": "11b3d7849587",
-                  "arrows": [
-                    "d1d7!"
-                  ],
-                  "move": "Rfd1"
-                },
-                {
-                  "caption": "The knight would like to get back into play through e6.",
-                  "audio": "f90f88fe9832",
-                  "focus": [
-                    "c4"
-                  ],
-                  "arrows": [
-                    "f8e6+"
-                  ],
-                  "move": "Nf8"
-                },
-                {
-                  "caption": "The queen backs up the bishop. On e6 a knight would block a line White can attack twice. The pawn on f6 cannot guard e6.",
-                  "audio": "9ce25fb1e355",
-                  "focus": [
-                    "f7",
-                    "e6"
-                  ],
-                  "arrows": [
-                    "a2c4",
-                    "c4e6!"
-                  ],
-                  "move": "Qa2"
-                }
-              ]
-            },
-            {
-              "label": "Take the bishop",
-              "compare": {
-                "caption": "Try the free bishop instead. Look for a capture that also attacks a rook.",
-                "audio": "5e6ceacf23f6",
-                "arrows": [
-                  "e7g5+"
-                ],
-                "kind": "Compare",
-                "heading": "Take the bishop"
-              },
-              "frames": [
-                {
-                  "caption": "The queen has escaped, but White can take a knight on d6.",
-                  "audio": "117fdddafbf9",
-                  "arrows": [
-                    "c4d6"
-                  ],
-                  "move": "Qxg5",
-                  "kind": "Analysis"
-                },
-                {
-                  "caption": "Material is level. The knight attacks the rook. A retreat to c7 would take away the bishop’s escape after the pawn push to a5.",
-                  "audio": "63d4cecf2a3f",
-                  "focus": [
-                    "b6"
-                  ],
-                  "arrows": [
-                    "d6c8!",
-                    "c8c7+",
-                    "a4a5"
-                  ],
-                  "move": "Nxd6"
-                },
-                {
-                  "caption": "The rook leaves c7 free. Now the knight and a bishop can gang up on f7.",
-                  "audio": "9610e6552665",
-                  "arrows": [
-                    "d6f7!",
-                    "e2c4"
-                  ],
-                  "move": "Rb8"
-                },
-                {
-                  "caption": "Two attackers. Black needs a defender.",
-                  "audio": "ed32664b7a1c",
-                  "focus": [
-                    "g8"
-                  ],
-                  "arrows": [
-                    "c4f7!",
-                    "d6f7!"
-                  ],
-                  "move": "Bc4"
-                },
-                {
-                  "caption": "White can build on the d-file or send the bishop to d5 to attack b7. The active knight is the reward for the exchange.",
-                  "audio": "8e6f1277a4c8",
-                  "focus": [
-                    "d6"
-                  ],
-                  "arrows": [
-                    "f1d1",
-                    "c4d5",
-                    "d5b7!"
-                  ],
-                  "move": "Rf8"
-                }
-              ]
-            }
-          ],
-          "hint": "Look at the knight on d6 if the queen moves. If the pawn moves, look along the diagonal from c4.",
-          "guide": "f7f6 e7g5+"
-        }
-      ],
-      "orientation": "black"
-    },
-    {
-      "title": "Put the queen in front",
-      "position": "Botvinnik vs Szilágyi · Move 26",
-      "start": "Put the queen in front",
-      "frames": [
-        {
-          "caption": "Both pairs of rooks have come off. The bishop on c4 still looks through the hole on f7. First freeze the queenside.",
-          "audio": "8fe12be7f779",
-          "focus": [
-            "a5",
-            "b7",
-            "c4",
-            "f7"
-          ],
-          "arrows": [
-            "c4g8",
-            "a5a6"
-          ]
-        },
-        {
-          "caption": "The pawn attacks b7 and takes that square away from Black’s pieces.",
-          "audio": "47a0cec0f5db",
-          "arrows": [
-            "a6b7!"
-          ],
-          "move": "a6"
-        },
-        {
-          "caption": "The queenside locks. The queen could aim for d5 via d2, but a black queen on d7 would contest the route.",
-          "audio": "424757ec99b7",
-          "focus": [
-            "a6",
-            "b6"
-          ],
-          "arrows": [
-            "a2d2+",
-            "d2d5+",
-            "e7d7!"
-          ],
-          "move": "b6"
-        },
-        {
-          "caption": "White improves the king before bringing the queen over.",
-          "audio": "5ab2d56814be",
-          "focus": [
-            "h8"
-          ],
-          "arrows": [
-            "c4g8"
-          ],
-          "move": "Kg2"
-        },
-        {
-          "caption": "Black has covered d5. White still has a route onto the diagonal.",
-          "audio": "367b4ecd2123",
-          "focus": [
-            "c4",
-            "a2"
-          ],
-          "arrows": [
-            "d7d5!"
-          ],
-          "move": "Qd7"
-        },
-        {
-          "caption": "Which empty square beside the king would mean mate if White could put the queen there now with the bishop behind her?",
-          "audio": "e1a3bf150706",
-          "focus": [
-            "c4",
-            "h8"
-          ],
-          "hintAudio": "0e3f46cf00f2",
-          "target": "g8",
-          "hint": "Follow the line from c4 through f7 to the back rank.",
-          "guide": "c4g8"
-        },
-        {
-          "caption": "Find the queen move along the second rank that prepares to replace the bishop on c4 without using d2.",
-          "audio": "549c7c1c8cf2",
-          "focus": [
-            "a2",
-            "c4"
-          ],
-          "hintAudio": "5e4c56e2538b",
-          "ask": "Qe2",
-          "hint": "Move the queen to e2. Once the bishop steps back to b3, the queen can reach c4.",
-          "guide": "a2e2 e2c4 c4b3"
-        },
-        {
-          "caption": "Now the bishop can step back and make room for the queen.",
-          "audio": "6174d53dfe43",
-          "arrows": [
-            "c4b3",
-            "e2c4"
-          ],
-          "move": "Qe2"
-        },
-        {
-          "caption": "The knight leaves the back rank. A queen defending from f8 would have a long way back to the queenside.",
-          "audio": "befa3e026268",
-          "focus": [
-            "f8",
-            "a7",
-            "b6"
-          ],
-          "move": "Ng6"
-        },
-        {
-          "caption": "The bishop still covers the same diagonal.",
-          "audio": "332ef69baf6c",
-          "focus": [
-            "c4"
-          ],
-          "arrows": [
-            "b3g8"
-          ],
-          "move": "Bb3"
-        },
-        {
-          "caption": "The knight sees the danger. It covers the mating square on g8.",
-          "audio": "7d7c8524b0ae",
-          "focus": [
-            "c4"
-          ],
-          "arrows": [
-            "e7g8"
-          ],
-          "move": "Ne7"
-        },
-        {
-          "caption": "Now the queen leads. The knight guards g8 against mate, but the queen can enter on f7.",
-          "audio": "a0ee8850a738",
-          "focus": [
-            "h8"
-          ],
-          "arrows": [
-            "c4f7",
-            "e7g8!",
-            "b3c4"
-          ],
-          "move": "Qc4"
-        },
-        {
-          "caption": "Black makes an escape square. White can still invade.",
-          "audio": "3b5b286ea5ab",
-          "focus": [
-            "f7"
-          ],
-          "arrows": [
-            "h8h7+"
-          ],
-          "move": "h6"
-        },
-        {
-          "caption": "The queen occupies the very square Black’s pawn gave up when it chased the bishop away.",
-          "audio": "ed6f98822b60",
-          "focus": [
-            "h7"
-          ],
-          "arrows": [
-            "f7e7!",
-            "b3f7"
-          ],
-          "move": "Qf7"
-        },
-        {
-          "caption": "The king runs. One pawn move turned a quiet piece improvement into a direct attack. Botvinnik went on to win.",
-          "audio": "d6b4c9b1cb8d",
-          "focus": [
-            "f6",
-            "f7",
-            "h7"
-          ],
-          "arrows": [
-            "b3f7"
-          ],
-          "move": "Kh7"
-        }
-      ]
+      "orientation": "black",
+      "pages": "56–57"
     }
   ],
   "baseFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
   "sections": [
+    {
+      "title": "Petite Combinaison",
+      "steps": [
+        {
+          "title": "Petite Combinaison",
+          "text": "A single threat may improve one piece. A short combination can win several positional advantages at once. Count weaknesses and squares as carefully as you count the material returned.",
+          "slideAudio": [
+            "d21650acc658"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What the sacrifice bought",
+      "steps": [
+        {
+          "title": "What the sacrifice bought",
+          "text": "Capablanca was known for short combinations that left him with a more comfortable game. Sometimes the entire reward was a better pawn structure.\n\nA single threat can force a concession. A combination links several moves, often with a temporary sacrifice. Judge both by the position you get against good defense.\n\nWhen the exchanges end, count more than pieces. Compare the bishops, the holes that pawns can no longer cover and the play available to your opponent.",
+          "slideAudio": [
+            "59ed3eb0c7a9",
+            "b2a79b800fd5",
+            "6bae5ddf9923"
+          ]
+        },
+        {
+          "title": "A sacrifice for a square",
+          "text": "Use a temporary sacrifice to change the structure. Follow with a simpler threat to secure a favorable ending.",
+          "quiz": {
+            "solution": "Ne6",
+            "hint": "The knight on d4 can land between the two pawns on e6.",
+            "praise": "The fork invites the f-pawn to capture. Notice what will happen to both blockers."
+          },
+          "fen": "1r1q1rk1/1p1bppbp/p2n1np1/2pPB3/3N4/1QN1P2P/PP2BPP1/3R1RK1 w - c6 0 18"
+        }
+      ]
+    },
     {
       "title": "The modest prize",
       "steps": [
@@ -1021,6 +650,18 @@
           "slideAudio": [
             "564ac51f4674",
             "bcf3de7a8772"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "What did Tal win?",
+      "steps": [
+        {
+          "title": "What did Tal win?",
+          "text": "Tal had to consider variations more than a dozen moves deep to secure a slight endgame advantage. The finish came about forty-five moves later. The next examples train the same habit over much shorter distances.",
+          "slideAudio": [
+            "c3a9968742c5"
           ]
         },
         {
@@ -1040,148 +681,6 @@
             "Re1"
           ],
           "fen": "3rr1k1/pb2q2p/1pnn2p1/2p2P2/N2p4/1P1P2P1/P1NQ1PBP/1R1R2K1 b - - 0 21"
-        }
-      ]
-    },
-    {
-      "title": "An invisible defender",
-      "steps": [
-        {
-          "title": "An invisible defender",
-          "text": "Start with the move you would love to play if it were safe. It might gain space, cut off a knight’s route or leave you free to attack a second target.\n\nNow let your opponent take the loose pawn. Before you discard your idea, look for a forcing reply. Check each possible capture separately.\n\nIf the tactic works, put the pawn back. What have you gained if your opponent simply leaves it there?",
-          "slideAudio": [
-            "4073c9b557ea",
-            "a9a33d6369ae",
-            "bf5911f61006"
-          ]
-        },
-        {
-          "title": "Who guards the pawn?",
-          "text": "Compare capturing the e-pawn with allowing White to gain space.",
-          "quiz": {
-            "solution": "Be7",
-            "hint": "The knight on f3 is blocking a bishop. Imagine it moving with an attack on the queen.",
-            "praise": "Only now does White guard the pawn directly. All that time went into improving the pieces first.",
-            "variations": [
-              {
-                "moves": [
-                  "Be7",
-                  "e5",
-                  "Nh5",
-                  "Be3",
-                  "f5",
-                  "Ne1",
-                  "Qc8",
-                  "f4",
-                  "Bxg2",
-                  "Qxg2",
-                  "Na6",
-                  "Qe2",
-                  "g6",
-                  "Rd1",
-                  "Rd8",
-                  "Nf3",
-                  "Nc7",
-                  "Rd3",
-                  "Ne8",
-                  "Rfd1",
-                  "d6",
-                  "b3"
-                ],
-                "feedback": "Only now does White guard the pawn directly. All that time went into improving the pieces first."
-              },
-              {
-                "moves": [
-                  "Nxe4",
-                  "Ne5",
-                  "Qc8",
-                  "Bxe4",
-                  "d6",
-                  "Bxb7",
-                  "Qxb7"
-                ],
-                "feedback": "The knight can move away. White has two knights against one for the price of a pawn."
-              }
-            ]
-          },
-          "moves": [
-            "e4"
-          ],
-          "fen": "rn3rk1/pb1p1ppp/1pq1pn2/2b5/2P2B2/2N2NP1/PPQ1PPBP/R4RK1 w - - 6 11"
-        }
-      ]
-    },
-    {
-      "title": "How far to calculate",
-      "steps": [
-        {
-          "title": "How far to calculate",
-          "text": "When a piece lands on an attractive square, name its next job. An open diagonal may be worthless if there is nothing useful at the far end.\n\nTry to find a defense that spoils the idea. Seeing a good answer to two replies tells you very little about the third.",
-          "slideAudio": [
-            "657ae7061c16",
-            "922b9fad41e2"
-          ]
-        },
-        {
-          "title": "The bishop comes back",
-          "text": "Compare development with tempo against taking the bishop or pushing it back.",
-          "quiz": {
-            "solution": "f6",
-            "hint": "Look at the knight on d6 if the queen moves. If the pawn moves, look along the diagonal from c4.",
-            "praise": "The queen backs up the bishop. On e6 a knight would block a line White can attack twice. The pawn on f6 cannot guard e6.",
-            "variations": [
-              {
-                "moves": [
-                  "f6",
-                  "Be3",
-                  "Nxc4",
-                  "Bxc4+",
-                  "Kh8",
-                  "a5",
-                  "Bc7",
-                  "Rfd1",
-                  "Nf8",
-                  "Qa2"
-                ],
-                "feedback": "The queen backs up the bishop. On e6 a knight would block a line White can attack twice. The pawn on f6 cannot guard e6."
-              },
-              {
-                "moves": [
-                  "Qxg5",
-                  "Nxd6",
-                  "Rb8",
-                  "Bc4",
-                  "Rf8"
-                ],
-                "feedback": "White can build on the d-file or send the bishop to d5 to attack b7. The active knight is the reward for the exchange."
-              }
-            ]
-          },
-          "moves": [
-            "Bg5"
-          ],
-          "fen": "2rr2k1/pp1nqppp/1b1n4/1Pp1p3/P1N1P3/2P3PP/2Q1BP2/R1B2RK1 w - - 3 18"
-        }
-      ]
-    },
-    {
-      "title": "Put the queen in front",
-      "steps": [
-        {
-          "title": "Put the queen in front",
-          "text": "Turn the concession on f7 into a mating threat while restricting the queenside.",
-          "quiz": {
-            "solution": "Qe2",
-            "hint": "Move the queen to e2. Once the bishop steps back to b3, the queen can reach c4.",
-            "praise": "Now the bishop can step back and make room for the queen."
-          },
-          "moves": [
-            "a6",
-            "b6",
-            "Kg2",
-            "Qd7"
-          ],
-          "fen": "3b1n1k/pp2q1pp/5p2/PPp1p3/2B1P3/2P1B1PP/Q4P2/6K1 w - - 0 26"
         }
       ]
     }

@@ -84,97 +84,160 @@
     {
       "id": "2.1",
       "chapter": "Habits",
-      "title": "Finding Targets",
+      "title": "Habits · Finding Targets",
       "attempts": 0,
-      "note": "7 steps · 4 quizzes",
+      "note": "6 steps · 3 quizzes",
       "status": "done",
-      "updated": "2026-12-17"
+      "updated": "2026-12-18"
     },
     {
       "id": "2.2",
       "chapter": "Habits",
-      "title": "Give Every Piece a Job",
+      "title": "Targets and Initiative · Targets in Defense",
       "attempts": 0,
-      "note": "8 steps · 4 quizzes",
+      "note": "6 steps · 3 quizzes",
       "status": "done",
-      "updated": "2026-12-17"
+      "updated": "2026-12-18"
     },
     {
       "id": "2.3",
       "chapter": "Habits",
-      "title": "How Far to Calculate",
+      "title": "Lazy Pieces · Moving the Furniture",
       "attempts": 0,
-      "note": "8 steps · 4 quizzes",
+      "note": "6 steps · 3 quizzes",
       "status": "done",
-      "updated": "2026-12-17"
+      "updated": "2026-12-18"
     },
     {
       "id": "2.4",
       "chapter": "Habits",
-      "title": "The Habits Test",
+      "title": "Work it or Trade it",
+      "attempts": 0,
+      "note": "6 steps · 2 quizzes",
+      "status": "done",
+      "updated": "2026-12-18"
+    },
+    {
+      "id": "2.5",
+      "chapter": "Habits",
+      "title": "Low-Calc Thinking",
       "attempts": 0,
       "note": "8 steps · 4 quizzes",
       "status": "done",
-      "updated": "2026-12-17"
+      "updated": "2026-12-18"
+    },
+    {
+      "id": "2.6",
+      "chapter": "Habits",
+      "title": "Must-Calc",
+      "attempts": 0,
+      "note": "7 steps · 3 quizzes",
+      "status": "done",
+      "updated": "2026-12-18"
+    },
+    {
+      "id": "2.7",
+      "chapter": "Habits",
+      "title": "Quiz · 7–10",
+      "attempts": 0,
+      "note": "7 steps · 4 quizzes",
+      "status": "done",
+      "updated": "2026-12-18"
+    },
+    {
+      "id": "2.8",
+      "chapter": "Habits",
+      "title": "Quiz · 11–15",
+      "attempts": 0,
+      "note": "7 steps · 5 quizzes",
+      "status": "done",
+      "updated": "2026-12-18"
+    },
+    {
+      "id": "2.9",
+      "chapter": "Habits",
+      "title": "Extra practice · Targets and endings",
+      "attempts": 0,
+      "note": "8 steps · 4 quizzes",
+      "status": "done",
+      "updated": "2026-12-18"
     },
     {
       "id": "3.1",
       "chapter": "Little Tactics",
-      "title": "A Threat with a Purpose",
+      "title": "Little Tactics · Separate Boxes",
       "attempts": 0,
-      "note": "7 steps · 4 quizzes",
+      "note": "7 steps · 3 quizzes",
       "status": "done",
-      "updated": "2026-12-17"
+      "updated": "2026-12-18"
     },
     {
       "id": "3.2",
       "chapter": "Little Tactics",
-      "title": "One Move Further",
+      "title": "Petite Combinaison",
       "attempts": 0,
-      "note": "7 steps · 4 quizzes",
+      "note": "6 steps · 2 quizzes",
       "status": "done",
-      "updated": "2026-12-17"
+      "updated": "2026-12-18"
     },
     {
       "id": "3.3",
       "chapter": "Little Tactics",
-      "title": "Turning Pressure into Progress",
+      "title": "One Move Further · Baby Steps",
       "attempts": 0,
-      "note": "7 steps · 4 quizzes",
+      "note": "7 steps · 3 quizzes",
       "status": "done",
-      "updated": "2026-12-17"
+      "updated": "2026-12-18"
     },
     {
       "id": "3.4",
       "chapter": "Little Tactics",
-      "title": "The Little Tactics Test",
+      "title": "The Tactical Habit · Happy Accident",
+      "attempts": 0,
+      "note": "8 steps · 3 quizzes",
+      "status": "done",
+      "updated": "2026-12-18"
+    },
+    {
+      "id": "3.5",
+      "chapter": "Little Tactics",
+      "title": "Tactical Technique",
+      "attempts": 0,
+      "note": "5 steps · 2 quizzes",
+      "status": "done",
+      "updated": "2026-12-18"
+    },
+    {
+      "id": "3.6",
+      "chapter": "Little Tactics",
+      "title": "Quiz · 16–19",
       "attempts": 0,
       "note": "8 steps · 4 quizzes",
       "status": "done",
-      "updated": "2026-12-17"
+      "updated": "2026-12-18"
     },
     {
       "id": "4.1",
       "chapter": "More",
-      "title": "Keep the Game Alive",
+      "title": "More · Prolong!",
       "attempts": 0,
-      "note": "6 steps · 4 quizzes",
+      "note": "8 steps · 4 quizzes",
       "status": "done",
       "updated": "2026-12-18"
     },
     {
       "id": "4.2",
       "chapter": "More",
-      "title": "Look Past the First Good Move",
+      "title": "Good, Better, Best",
       "attempts": 0,
-      "note": "7 steps · 4 quizzes",
+      "note": "8 steps · 4 quizzes",
       "status": "done",
       "updated": "2026-12-18"
     },
     {
       "id": "4.3",
       "chapter": "More",
-      "title": "Give the Idea Another Chance",
+      "title": "Move Loyalty · My Turn",
       "attempts": 0,
       "note": "8 steps · 4 quizzes",
       "status": "done",
@@ -183,7 +246,7 @@
     {
       "id": "4.4",
       "chapter": "More",
-      "title": "The More Test",
+      "title": "Quiz · 20–25",
       "attempts": 0,
       "note": "8 steps · 6 quizzes",
       "status": "done",

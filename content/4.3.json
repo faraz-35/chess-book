@@ -2,17 +2,138 @@
   "book": "What It Takes to Become a Chess Master",
   "author": "Andrew Soltis",
   "chapter": "Chapter 4 · More",
-  "section": "4.3 — Give the Idea Another Chance",
+  "section": "4.3 — Move Loyalty · My Turn",
   "visualTopics": [
     {
       "title": "Which knight can help?",
-      "position": "Study · A counter to the counter",
+      "position": "Vorobyev vs Belov · Moscow 1998",
       "start": "Which knight can help?",
       "frames": [
         {
           "reading": "Change one detail",
           "heading": "Change one detail",
           "kind": "Theory"
+        },
+        {
+          "caption": "The bishop attacks a knight but has no defender. A knight capture could uncover an attack on it while threatening a fork.",
+          "audio": "8775613c42ac",
+          "arrows": [
+            "d2b4",
+            "c3d5",
+            "d5c7"
+          ],
+          "lines": [
+            {
+              "title": "Take on d5",
+              "frames": [
+                {
+                  "caption": "Knight takes on d5.",
+                  "audio": "a425b649693b",
+                  "move": "Nxd5"
+                },
+                {
+                  "caption": "Bishop takes on d2.",
+                  "audio": "82d4da91bbb4",
+                  "move": "Bxd2"
+                },
+                {
+                  "caption": "The knight forks king and queen.",
+                  "audio": "a69be3c202d9",
+                  "move": "Nxc7+"
+                }
+              ]
+            },
+            {
+              "title": "Recapture with a pawn",
+              "frames": [
+                {
+                  "caption": "Knight takes on d5.",
+                  "audio": "a425b649693b",
+                  "move": "Nxd5"
+                },
+                {
+                  "caption": "Pawn takes on d5.",
+                  "audio": "effce0f39501",
+                  "move": "exd5"
+                },
+                {
+                  "caption": "The loose bishop falls.",
+                  "audio": "c6894fe18a83",
+                  "move": "Qxb4"
+                }
+              ]
+            },
+            {
+              "title": "The refutation",
+              "frames": [
+                {
+                  "caption": "Knight takes on d5.",
+                  "audio": "a425b649693b",
+                  "move": "Nxd5"
+                },
+                {
+                  "caption": "The knight protects the bishop on b4.",
+                  "audio": "76e316a3d0fe",
+                  "arrows": [
+                    "d5b4"
+                  ],
+                  "move": "Nxd5"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Keep the threat on c7 but change the route.",
+          "audio": "38050ffb8fa5",
+          "move": "Ncxb5"
+        },
+        {
+          "caption": "Black protects the bishop with tempo.",
+          "audio": "b7f1f5614231",
+          "move": "Qc5",
+          "lines": [
+            {
+              "title": "Retreat",
+              "frames": [
+                {
+                  "caption": "Knight to c3.",
+                  "audio": "da94fdfc1d28",
+                  "move": "Nc3"
+                },
+                {
+                  "caption": "The queen takes the other knight.",
+                  "audio": "b77edbeb880d",
+                  "move": "Qxd4"
+                }
+              ]
+            },
+            {
+              "title": "Block with a pawn",
+              "frames": [
+                {
+                  "caption": "Pawn to c3.",
+                  "audio": "38a7ae21e8c9",
+                  "move": "c3"
+                },
+                {
+                  "caption": "Pawn takes on b5.",
+                  "audio": "e52a5b920b01",
+                  "move": "axb5"
+                },
+                {
+                  "caption": "Pawn takes on b4.",
+                  "audio": "d67f1b2c49e4",
+                  "move": "cxb4"
+                },
+                {
+                  "caption": "White loses material.",
+                  "audio": "83c4e0c04cee",
+                  "move": "Qxd4"
+                }
+              ]
+            }
+          ]
         },
         {
           "caption": "Black’s queen protects the bishop on b4 and attacks both knights. The bishop attacks your queen. Which threat needs an answer first?",
@@ -59,7 +180,24 @@
             "c5f8+",
             "c2c3"
           ],
-          "move": "Nb3"
+          "move": "Nb3",
+          "lines": [
+            {
+              "title": "The queen retreats",
+              "frames": [
+                {
+                  "caption": "Queen to f8.",
+                  "audio": "ec3b5abea350",
+                  "move": "Qf8"
+                },
+                {
+                  "caption": "Now the pawn attack works.",
+                  "audio": "ef7cb23e8970",
+                  "move": "c3"
+                }
+              ]
+            }
+          ]
         },
         {
           "caption": "Test the capture. Only one knight can take the queen.",
@@ -77,7 +215,27 @@
             "d7c5+",
             "c8c5+"
           ],
-          "move": "Nxc5"
+          "move": "Nxc5",
+          "lines": [
+            {
+              "title": "Take a rook instead",
+              "frames": [
+                {
+                  "caption": "Bishop takes on e1.",
+                  "audio": "aeb328cc1420",
+                  "move": "Bxe1"
+                },
+                {
+                  "caption": "The fork wins the rook back.",
+                  "audio": "33d9a2c7bf0c",
+                  "arrows": [
+                    "d6c8"
+                  ],
+                  "move": "Nd6+"
+                }
+              ]
+            }
+          ]
         },
         {
           "caption": "The rook is still on c8. Look at the king and the rook together.",
@@ -146,7 +304,8 @@
           ],
           "move": "Nxb6+"
         }
-      ]
+      ],
+      "pages": "77–78"
     },
     {
       "title": "A bishop on offer",
@@ -387,7 +546,8 @@
           "guide": "h8g8 g7h6+"
         }
       ],
-      "orientation": "black"
+      "orientation": "black",
+      "pages": "78"
     },
     {
       "title": "Would you still lift the rook?",
@@ -410,6 +570,36 @@
             "a8a6",
             "d2f3+",
             "a6g6"
+          ],
+          "lines": [
+            {
+              "title": "The expected knight move",
+              "frames": [
+                {
+                  "caption": "Knight to d2.",
+                  "audio": "044307921764",
+                  "move": "Nd2"
+                },
+                {
+                  "caption": "Rook to a6.",
+                  "audio": "572172fab17d",
+                  "move": "Ra6"
+                },
+                {
+                  "caption": "Knight to f3.",
+                  "audio": "c3991b3a52d0",
+                  "move": "Nf3"
+                },
+                {
+                  "caption": "The bishop threatens h3.",
+                  "audio": "2f9c9d639b0d",
+                  "arrows": [
+                    "c8h3"
+                  ],
+                  "move": "Rg6"
+                }
+              ]
+            }
           ]
         },
         {
@@ -423,7 +613,29 @@
             "d8d5+",
             "e1e7!"
           ],
-          "move": "Re1"
+          "move": "Re1",
+          "lines": [
+            {
+              "title": "Protect the bishop",
+              "frames": [
+                {
+                  "caption": "Black has given up the immediate rook lift.",
+                  "audio": "22bbf7ac4875",
+                  "move": "Be6"
+                }
+              ]
+            },
+            {
+              "title": "Another defense",
+              "frames": [
+                {
+                  "caption": "The bishop escapes but White has gained time.",
+                  "audio": "589eb7944132",
+                  "move": "Bf6"
+                }
+              ]
+            }
+          ]
         },
         {
           "caption": "Gelfand plays the lift anyway. Switch to White and test the sacrifice.",
@@ -465,7 +677,39 @@
                     "h5d5!",
                     "b3d5!"
                   ],
-                  "move": "Qh5"
+                  "move": "Qh5",
+                  "lines": [
+                    {
+                      "title": "Improve on the game",
+                      "frames": [
+                        {
+                          "caption": "Bishop to b4.",
+                          "audio": "ee68c6dedd88",
+                          "move": "Bb4"
+                        },
+                        {
+                          "caption": "Bishop to d2.",
+                          "audio": "8af21031116b",
+                          "move": "Bd2"
+                        },
+                        {
+                          "caption": "Knight to f4.",
+                          "audio": "4ee50b836c5d",
+                          "move": "Nf4"
+                        },
+                        {
+                          "caption": "Queen to f3.",
+                          "audio": "16010a0c4e63",
+                          "move": "Qf3"
+                        },
+                        {
+                          "caption": "The rook attacks the queen.",
+                          "audio": "0837b5d4da8a",
+                          "move": "Rf6"
+                        }
+                      ]
+                    }
+                  ]
                 },
                 {
                   "caption": "The knight escapes with an attack on c2. Another possibility was a bishop move to b4, attacking the rook.",
@@ -546,7 +790,39 @@
                     "f2f3+"
                   ],
                   "move": "Rg6",
-                  "kind": "Analysis"
+                  "kind": "Analysis",
+                  "lines": [
+                    {
+                      "title": "Block with one step",
+                      "frames": [
+                        {
+                          "caption": "Pawn to g3.",
+                          "audio": "91043856047b",
+                          "move": "g3"
+                        },
+                        {
+                          "caption": "The bishop cuts in.",
+                          "audio": "9b21b96d186c",
+                          "move": "Bxh3"
+                        }
+                      ]
+                    },
+                    {
+                      "title": "The line Gelfand liked",
+                      "frames": [
+                        {
+                          "caption": "Pawn to g4.",
+                          "audio": "0e7e8b3c7cfd",
+                          "move": "g4"
+                        },
+                        {
+                          "caption": "Black opens a second front.",
+                          "audio": "697fa8f01f16",
+                          "move": "f5"
+                        }
+                      ]
+                    }
+                  ]
                 },
                 {
                   "caption": "Try pushing two squares. Black could open lines with the f-pawn, or bring the queen closer.",
@@ -575,7 +851,8 @@
           "hint": "Trace the line from d5 to g2 after the queen recaptures. Imagine the rook beside the queen’s target.",
           "guide": "d1h5 b3d5+"
         }
-      ]
+      ],
+      "pages": "79"
     },
     {
       "title": "Your turn to press",
@@ -584,7 +861,7 @@
       "frames": [
         {
           "reading": "The relief trap",
-          "heading": "The relief trap",
+          "heading": "My Turn",
           "kind": "Psychology"
         },
         {
@@ -598,6 +875,34 @@
           "arrows": [
             "d6d1",
             "d1g1!"
+          ],
+          "lines": [
+            {
+              "title": "Another waiting square",
+              "frames": [
+                {
+                  "caption": "The queen can enter on d1.",
+                  "audio": "922e7cfb6518",
+                  "arrows": [
+                    "d6d1"
+                  ],
+                  "move": "Ra1"
+                }
+              ]
+            },
+            {
+              "title": "One file closer",
+              "frames": [
+                {
+                  "caption": "The same threat restricts White.",
+                  "audio": "7c59d84c1715",
+                  "arrows": [
+                    "d6d1"
+                  ],
+                  "move": "Rc1"
+                }
+              ]
+            }
           ]
         },
         {
@@ -629,14 +934,15 @@
           "move": "Qe4"
         },
         {
-          "caption": "Black threatens mate on g1. If the white queen leaves the diagonal, h1 may also be available.",
-          "audio": "8f9cb0aa64bf",
+          "caption": "The queen threatens mate on g1. If White leaves the long diagonal, h1 also becomes a target.",
+          "audio": "37decf99d62c",
           "focus": [
             "h1"
           ],
           "arrows": [
-            "d1g1!",
-            "b1g1"
+            "d1g1",
+            "d1h1",
+            "e4h1"
           ],
           "move": "Qd1"
         },
@@ -732,9 +1038,30 @@
             "b5b8!"
           ],
           "move": "Qb5+"
+        },
+        {
+          "caption": "The king steps out.",
+          "audio": "651c2a4bb489",
+          "move": "Ka7"
+        },
+        {
+          "caption": "Queen to c5, check.",
+          "audio": "b50c07dc8e4d",
+          "move": "Qc5+"
+        },
+        {
+          "caption": "King to b8.",
+          "audio": "84d2364a390b",
+          "move": "Kb8"
+        },
+        {
+          "caption": "White repeats. The game was drawn.",
+          "audio": "94e8391d0ff2",
+          "move": "Qb5+"
         }
       ],
-      "orientation": "black"
+      "orientation": "black",
+      "pages": "79–80"
     }
   ],
   "baseFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
@@ -753,13 +1080,17 @@
         },
         {
           "title": "Which knight can help?",
-          "fen": "2r1k3/3n1ppp/pn2p3/1Nqp4/1b1N4/3P4/PPPQ1PPP/R3RBK1 w - - 0 1",
           "text": "Meet a double attack with a counterattack, then calculate beyond the queen exchange.",
           "quiz": {
             "solution": "Nb3",
             "hint": "Move back to b3. From there the knight attacks c5.",
             "praise": "Both queens are attacked. If the black queen retreats to f8, a pawn block on c3 is much stronger now that d4 is empty."
-          }
+          },
+          "moves": [
+            "Ncxb5",
+            "Qc5"
+          ],
+          "fen": "2r1k2r/1bqn1ppp/pn2p3/1p1p2B1/1b1NP1PP/2NB1P2/PPPQ4/1K1RR3 w k - 4 16"
         }
       ]
     },

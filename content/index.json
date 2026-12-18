@@ -124,137 +124,232 @@
     {
       "id": "2.1",
       "chapter": "Chapter 2 · Habits",
-      "section": "2.1 — Finding Targets",
+      "section": "2.1 — Habits · Finding Targets",
       "file": "content/2.1.json",
-      "steps": 7,
+      "steps": 6,
       "topics": [
-        "Two wings at once",
-        "An empty target",
-        "Pass the attack on",
-        "Defend with a threat"
-      ]
+        "Look past the capture",
+        "Two screens on the g-file",
+        "An empty target"
+      ],
+      "pages": "28–31"
     },
     {
       "id": "2.2",
       "chapter": "Chapter 2 · Habits",
-      "section": "2.2 — Give Every Piece a Job",
+      "section": "2.2 — Targets and Initiative · Targets in Defense",
       "file": "content/2.2.json",
-      "steps": 8,
+      "steps": 6,
       "topics": [
-        "A bishop takes the long way",
-        "Clear a seat",
-        "Count partnerships",
-        "Trade to improve"
-      ]
+        "Two corner rooks",
+        "Attack to hold the draw",
+        "Extra practice · Cut off the king"
+      ],
+      "pages": "32–35"
     },
     {
       "id": "2.3",
       "chapter": "Chapter 2 · Habits",
-      "section": "2.3 — How Far to Calculate",
+      "section": "2.3 — Lazy Pieces · Moving the Furniture",
       "file": "content/2.3.json",
+      "steps": 6,
+      "topics": [
+        "A bishop on two wings",
+        "Retreat to defend",
+        "Clear a seat"
+      ],
+      "pages": "35–39"
+    },
+    {
+      "id": "2.4",
+      "chapter": "Chapter 2 · Habits",
+      "section": "2.4 — Work it or Trade it",
+      "file": "content/2.4.json",
+      "steps": 6,
+      "topics": [
+        "Trade to improve",
+        "Trade one attacker"
+      ],
+      "pages": "39–41"
+    },
+    {
+      "id": "2.5",
+      "chapter": "Chapter 2 · Habits",
+      "section": "2.5 — Low-Calc Thinking",
+      "file": "content/2.5.json",
       "steps": 8,
       "topics": [
         "Two winning moves",
         "Picture the attack",
         "Remove two rooks",
         "The king arrives"
-      ]
+      ],
+      "pages": "41–45"
     },
     {
-      "id": "2.4",
+      "id": "2.6",
       "chapter": "Chapter 2 · Habits",
-      "section": "2.4 — The Habits Test",
-      "file": "content/2.4.json",
+      "section": "2.6 — Must-Calc",
+      "file": "content/2.6.json",
+      "steps": 7,
+      "topics": [
+        "Calculate the queen offer",
+        "Keep control",
+        "The last minute"
+      ],
+      "pages": "45–47"
+    },
+    {
+      "id": "2.7",
+      "chapter": "Chapter 2 · Habits",
+      "section": "2.7 — Quiz · 7–10",
+      "file": "content/2.7.json",
+      "steps": 7,
+      "topics": [
+        "7 · Which pawn first?",
+        "8 · More than equality?",
+        "9 · Four targets",
+        "10 · Can the queen take?"
+      ],
+      "pages": "48–49"
+    },
+    {
+      "id": "2.8",
+      "chapter": "Chapter 2 · Habits",
+      "section": "2.8 — Quiz · 11–15",
+      "file": "content/2.8.json",
+      "steps": 7,
+      "topics": [
+        "11 · A better diagonal",
+        "12 · Is the knight really good?",
+        "13 · When to calculate",
+        "14 · A choice of wings",
+        "15 · Both habits at once"
+      ],
+      "pages": "49–50"
+    },
+    {
+      "id": "2.9",
+      "chapter": "Chapter 2 · Habits",
+      "section": "2.9 — Extra practice · Targets and endings",
+      "file": "content/2.9.json",
       "steps": 8,
       "topics": [
+        "Two wings at once",
+        "Count partnerships",
         "A rook with time to spare",
-        "One move for safety",
-        "The last minute",
         "Three pawns in a line"
       ]
     },
     {
       "id": "3.1",
       "chapter": "Chapter 3 · Little Tactics",
-      "section": "3.1 — A Threat with a Purpose",
+      "section": "3.1 — Little Tactics · Separate Boxes",
       "file": "content/3.1.json",
       "steps": 7,
       "topics": [
         "Where is the knight going?",
         "Step into the pin",
-        "Before you take back",
-        "A sacrifice for a square"
-      ]
+        "Before you take back"
+      ],
+      "pages": "51–54"
     },
     {
       "id": "3.2",
       "chapter": "Chapter 3 · Little Tactics",
-      "section": "3.2 — One Move Further",
+      "section": "3.2 — Petite Combinaison",
       "file": "content/3.2.json",
-      "steps": 7,
+      "steps": 6,
       "topics": [
-        "The queen goes closer",
-        "Who guards the pawn?",
-        "The bishop comes back",
-        "Put the queen in front"
-      ]
+        "A sacrifice for a square",
+        "The queen goes closer"
+      ],
+      "pages": "54–57"
     },
     {
       "id": "3.3",
       "chapter": "Chapter 3 · Little Tactics",
-      "section": "3.3 — Turning Pressure into Progress",
+      "section": "3.3 — One Move Further · Baby Steps",
       "file": "content/3.3.json",
       "steps": 7,
       "topics": [
-        "A race for two squares",
-        "Draw the defenders across",
-        "Make the passer stick",
-        "What Tal did with the edge"
-      ]
+        "What if they refuse?",
+        "The bishop comes back",
+        "Put the queen in front"
+      ],
+      "pages": "57–61"
     },
     {
       "id": "3.4",
       "chapter": "Chapter 3 · Little Tactics",
-      "section": "3.4 — The Little Tactics Test",
+      "section": "3.4 — The Tactical Habit · Happy Accident",
       "file": "content/3.4.json",
       "steps": 8,
       "topics": [
-        "The blocked file",
-        "A color worth owning",
-        "Same fork, different diagonal",
-        "The threat that comes back"
-      ]
+        "Who guards the pawn?",
+        "A race for two squares",
+        "Draw the defenders across"
+      ],
+      "pages": "61–66"
+    },
+    {
+      "id": "3.5",
+      "chapter": "Chapter 3 · Little Tactics",
+      "section": "3.5 — Tactical Technique",
+      "file": "content/3.5.json",
+      "steps": 5,
+      "topics": [
+        "Make the passer stick",
+        "What Tal did with the edge"
+      ],
+      "pages": "66–67"
+    },
+    {
+      "id": "3.6",
+      "chapter": "Chapter 3 · Little Tactics",
+      "section": "3.6 — Quiz · 16–19",
+      "file": "content/3.6.json",
+      "steps": 8,
+      "topics": [
+        "16 · The blocked file",
+        "17 · A color worth owning",
+        "18 · Same fork, different diagonal",
+        "19 · The threat that comes back"
+      ],
+      "pages": "68–69"
     },
     {
       "id": "4.1",
       "chapter": "Chapter 4 · More",
-      "section": "4.1 — Keep the Game Alive",
+      "section": "4.1 — More · Prolong!",
       "file": "content/4.1.json",
-      "steps": 6,
+      "steps": 8,
       "topics": [
         "Give White a decision",
         "Leave the rook alone",
         "A queen or a fortress?",
         "The same square, later"
-      ]
+      ],
+      "pages": "70–73"
     },
     {
       "id": "4.2",
       "chapter": "Chapter 4 · More",
-      "section": "4.2 — Look Past the First Good Move",
+      "section": "4.2 — Good, Better, Best",
       "file": "content/4.2.json",
-      "steps": 7,
+      "steps": 8,
       "topics": [
         "The check can wait",
         "A second checking square",
         "A harder ending to defend",
         "The cost of taking"
-      ]
+      ],
+      "pages": "74–77"
     },
     {
       "id": "4.3",
       "chapter": "Chapter 4 · More",
-      "section": "4.3 — Give the Idea Another Chance",
+      "section": "4.3 — Move Loyalty · My Turn",
       "file": "content/4.3.json",
       "steps": 8,
       "topics": [
@@ -262,22 +357,24 @@
         "A bishop on offer",
         "Would you still lift the rook?",
         "Your turn to press"
-      ]
+      ],
+      "pages": "77–80"
     },
     {
       "id": "4.4",
       "chapter": "Chapter 4 · More",
-      "section": "4.4 — The More Test",
+      "section": "4.4 — Quiz · 20–25",
       "file": "content/4.4.json",
       "steps": 8,
       "topics": [
-        "Leave the repetition",
-        "The pawn can wait",
-        "What if she refuses?",
-        "Improve the move order",
-        "Two pawns down",
-        "Give the bishop a future"
-      ]
+        "20 · Leave the repetition",
+        "21 · The pawn can wait",
+        "22 · What if she refuses?",
+        "23 · Improve the move order",
+        "24 · Two pawns down",
+        "25 · Give the bishop a future"
+      ],
+      "pages": "81–83"
     },
     {
       "id": "5.1",
