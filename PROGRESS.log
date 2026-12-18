@@ -163,3 +163,6 @@
 2026-12-18T19:05:51.709Z  Mapped Winnability pages 106–131 and quizzes 32–37 to 24 lessons with 28 readings, 35 board decisions and 70 returning variations
 2026-12-18T19:05:51.711Z  Added 20 seed scores and labeled the reconstructed Polovodin position
 2026-12-18T19:05:51.711Z  Verified Chapter 6 controls, decoded 778 narration clips, passed 33 tests and validated all 43 sections plus seed games
+2026-12-18T19:13:34.588Z  Pushed Chapter 6 and verified the production reader, contents index, eight section files and eight sampled voice clips
+2026-12-18T19:13:34.592Z  Marked the model drafting pipeline and prompts obsolete and documented the direct authoring workflow
+2026-12-18T19:13:34.592Z  Passed 33 tests and compared all eight Chapter 6 authored previews with the generated JSON

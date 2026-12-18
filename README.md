@@ -129,38 +129,26 @@ including the six quizzes. Four comparisons let you try either move first.
 | 6.6 When the Plan Outweighs the Ranking | 127–129 | Can the king win in an opposite-colored bishop ending? |
 | 6.7–6.8 Quiz | 129–131 | Apply the ideas in positions 32–37 |
 
-## Generate
+## Author and rebuild lessons
 
-Content is produced by a resumable pipeline (the same shape as Parhako's):
+Read [How the interactive chapters are made](docs/authoring.md) for the
+Chapter 6 workflow, from checking historical games to recording narration.
 
-    syllabus/book.json  →  opencode (glm-5.3-flash) draft  →  validator
-                            ↑ repair loop (validation errors go back)  ←
+All 43 sections are authored in `syllabus/book.json`. With `"hand-made": true`
+and `spec.fixedSteps`, the builder compiles the section locally and refreshes
+the contents index. The [old OpenCode drafting pipeline](pipeline/README.md)
+and [draft and repair prompts](prompts/README.md) are obsolete.
 
-    npm run generate -- 1.2
-
-The model workflow drafts and validates a section, runs up to one repair,
-then rebuilds the manifest and commits the result. The authored sections
-in chapters 1–6 use the same generate command to build directly from their
-syllabus specs. Their `visualTopics` reference starting steps by title.
-Set `"orientation": "black"` on a topic to show Black at the bottom.
-`reader/story.js` replays the same frames in the browser and validator.
-For a full text slide, use a `reading` frame that names a written step by
-title. Separate the step's plain-text paragraphs with blank lines and supply
-an ordered `slideAudio` array of clip IDs. Each slide must appear exactly once.
-Each caption has a local Kokoro voice clip (voice `af_heart`) in
-`reader/voice/<audio>.mp3`. The audio ID is the first 12 hex characters
-of the UTF-8 caption's SHA-256. Regenerate the clip when changing a caption.
-
-- `npm run queue -- list` — what's done, what's pending
-- `npm run validate -- --all` — replay the sections and seed games
-- `npm test` — check validator regressions
-- `npm run generate -- 1.3 --dry` — preview the authored section without writing files
+    npm run generate -- 6.1 --dry   # preview the authored JSON
+    npm run generate -- 6.1         # rebuild the section
+    npm run validate -- --all
+    npm test
 
 ## Structure
 
     syllabus/   book.json — chapters, section specs (source of truth)
     data/       queue.json (derived) · source/games.pgn (verified seed games)
-    prompts/    draft + repair prompt templates
+    prompts/    obsolete draft and repair templates
     pipeline/   queue.mjs · generate.mjs · validate.mjs · log.mjs
     content/    <id>.json sections + index.json manifest (derived)
     reader/     static reader — no framework, no build step

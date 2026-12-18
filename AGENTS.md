@@ -1,57 +1,47 @@
 # chess-book
 
-An interactive chess book: sections of *What It Takes to Become a Chess
-Master* (Andrew Soltis, Batsford 2012) as an original, board- beside-text
-reader, produced by a data pipeline that runs on opencode + glm-5.3-flash.
+Build original, narrated chess lessons based on Andrew Soltis’s *What It Takes
+to Become a Chess Master* (Batsford, 2012). Read the [authoring guide](docs/authoring.md)
+and the [Chapter 6 coverage guide](docs/chapter-6.md) before adding a chapter.
 
-## Layout
+## Current workflow
 
-- `syllabus/book.json` — the source of truth. Chapters of the book, and for
-  each section we want: its goal, key ideas, exercise mix. Only sections that
-  exist here can be generated.
-- `data/source/games.pgn` — verified seed games the generator may copy moves
-  from. Never invent historical games; add real ones here instead.
-- `prompts/` — the draft and repair prompts (templates, `{{VARS}}` filled by
-  the generator).
-- `pipeline/` — queue, generator, validator (all plain Node ESM + chess.js).
-- `content/` — generated section JSON + `index.json` manifest (derived, do
-  not hand-edit).
-- `reader/` — the static reader (no build step, no framework).
+Author the chapter directly in `syllabus/book.json`. All sections in Chapters
+1–6 use `"hand-made": true` with `spec.fixedSteps` and `spec.visualTopics`.
+The active part of `pipeline/generate.mjs` compiles and validates these specs
+without calling a model.
+
+**Obsolete** — the OpenCode/GLM draft and repair pipeline and both templates
+in `prompts/`. Do not use them for new lessons. The legacy fallback is still
+executable when the authored fields are missing. Check both fields before
+running the generator. The queue, authored builder, validator and tests in
+`pipeline/` remain active.
+
+## Lesson rules
+
+- Map headings, page ranges, examples, concepts, variations and numbered
+  quizzes against the chapter and answer key. Record sources, adaptations
+  and gaps in a chapter guide. Write original explanations. Never quote Soltis.
+- Add verified game scores to `data/source/games.pgn`. Never invent historical
+  moves. Mark reconstructions and distinguish analysis from recorded play.
+  Check positions against scores separately from checking legality.
+- Keep sections to 5–8 fixed steps, including 2–6 quiz steps. Combine brief
+  narrated readings with board demonstrations in one flow. Use the board
+  for moves, threats and alternatives. Include hints and explain the outcome.
+- Regenerate narration for changed captions, hints and reading paragraphs.
+  Store MP3s in `reader/voice/`. Check both audio and the rendered lesson.
+- Use the shared static reader in `reader/`. Never generate per-section HTML.
+  Edit the syllabus and rebuild derived `content/<id>.json`, `content/index.json`
+  and queue state through the tools. Do not hand-edit generated files.
+- Extend `pipeline/validate.test.mjs` for chapter coverage, game replay and
+  variation returns. Log actions in `PROGRESS.log`, one timestamped line each.
 
 ## Commands
 
-    npm run read                     # reader on http://localhost:8878/
-    npm run queue -- list            # what exists / what is pending
-    npm run validate -- --all        # replay every section + seed games
-    npm run generate                 # next pending section, end to end
-    npm run generate -- 1.3          # one specific section
-    npm run generate -- 1.3 --dry    # print the prompt, don't call the model
-
-## Rules
-
-- One section = one model turn. Sections in the syllabus are small on
-  purpose (5–8 steps); keep new specs in that range.
-- The pipeline decides all chess content (moves, positions, quiz solutions),
-  verifies it with chess.js, and hands it to the model as a fixed skeleton
-  (`fixedSteps` in the spec). The model writes prose only. Never ask the
-  model to design or verify chess: glm-5.3-flash will simulate the whole
-  section in its head (evidence: 32k-token reasoning monologues,
-  finish="length" cutoffs) and never ship.
-- Prompts stay minimal (`prompts/`). Do not add rules, quality bars or
-  multi-pass schemes without strong evidence they help.
-- The validator is the only ground truth and it is cheap. The model gets at
-  most one repair pass; if it still fails, the section fails loudly and is
-  deleted. Do not grow the repair loop.
-- Prose may reference moves as `<m SAN>plain words</m>`; the reader clicks
-  them to see the move played. The validator checks every wrapped move is
-  legal in the position where the reader sees it.
-- Never hand-edit `content/<id>.json` without re-running
-  `npm run validate -- content/<id>.json`.
-- Never quote Soltis's text. Sections are original treatments of his ideas.
-- `content/index.json` is derived — rebuilt by the generator after each run
-  (`npm run queue -- reindex` rebuilds it by hand).
-- Model is `zai-coding-plan/glm-5.3-flash` (opencode auth = zai-coding-plan).
-- Content is JSON, the reader renders it. Do not generate HTML per section:
-  every section would have to re-emit the board/quiz/scroll JavaScript
-  (huge output, unverifiable). The JSON is small and machine-checkable.
-- Progress is logged to `PROGRESS.log`, one timestamped line per action.
+    npm run generate -- 6.1 --dry   # preview authored JSON
+    npm run generate -- 6.1         # rebuild one section and refresh the index
+    npm run queue -- list           # inspect section status
+    npm run queue -- reindex        # rebuild only the derived index
+    npm run validate -- --all       # replay all sections and seed games
+    npm test                        # regression and chapter checks
+    npm run read                    # http://localhost:8878/

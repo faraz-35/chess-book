@@ -1,11 +1,9 @@
-// One section per run. The model writes content/<id>.json with its file
-// tools; the validator replays every move locally (cheap, no model); if
-// validation fails the model gets ONE repair pass with the error list.
-// Nothing is committed unless the section is green.
+// Current workflow: compile authored syllabus specs via buildAuthored.
+// The OpenCode draft/repair pipeline and prompts are obsolete. The fallback
+// remains executable for legacy specs. See docs/authoring.md.
 //
-//   npm run generate                # next pending section from the queue
-//   npm run generate -- 1.2         # one specific section
-//   npm run generate -- 1.2 --dry   # print the prompt, don't call the model
+//   npm run generate -- 6.1         # rebuild an authored section
+//   npm run generate -- 6.1 --dry   # preview its JSON
 
 import { spawn, execFileSync } from "child_process";
 import fs from "fs";
@@ -168,6 +166,7 @@ async function main() {
     log(`built authored section ${id} — ${steps} steps, ${quizzes} quizzes`);
     return;
   }
+  // Obsolete model workflow for legacy sections only.
   if (fs.existsSync(outfile)) {
     console.error(`content/${id}.json already exists — delete it first if you want it regenerated`);
     process.exit(1);
