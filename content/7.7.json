@@ -1,0 +1,441 @@
+{
+  "book": "What It Takes to Become a Chess Master",
+  "author": "Andrew Soltis",
+  "chapter": "Chapter 7 · Easier",
+  "section": "7.7 — Reducing Three Results to Two · Defense",
+  "visualTopics": [
+    {
+      "title": "How dangerous is the check?",
+      "start": "How dangerous is the check?",
+      "position": "Sax vs Ehlvest · Rotterdam 1989",
+      "pages": "145–146",
+      "frames": [
+        {
+          "reading": "A defender’s choice",
+          "heading": "A defender’s choice",
+          "kind": "Theory"
+        },
+        {
+          "reading": "Calculate the danger first",
+          "heading": "Calculate the danger first",
+          "kind": "Theory"
+        },
+        {
+          "caption": "The pawn on d4 looks free. The bishop on d3 is pointing straight at h7.",
+          "audio": "3e31701812b1",
+          "focus": [
+            "d4",
+            "h7"
+          ],
+          "lines": [
+            {
+              "title": "Capture with the pawn",
+              "frames": [
+                {
+                  "caption": "Pawn takes on d4.",
+                  "audio": "57dcc7d058b4",
+                  "move": "cxd4"
+                },
+                {
+                  "caption": "Bishop takes on h7, check.",
+                  "audio": "d3350e9d8eb6",
+                  "move": "Bxh7+"
+                },
+                {
+                  "caption": "Knight takes on h7.",
+                  "audio": "b313ad129d50",
+                  "move": "Nxh7"
+                },
+                {
+                  "caption": "The knight forks queen and rook. It also threatens a check on h6 followed by mate on g6.",
+                  "audio": "f68b92ca62c9",
+                  "arrows": [
+                    "f7d6",
+                    "f7d8",
+                    "f7h6",
+                    "e5g6"
+                  ],
+                  "move": "Ngxf7"
+                }
+              ]
+            },
+            {
+              "title": "Make an escape square",
+              "frames": [
+                {
+                  "caption": "Pawn to h6.",
+                  "audio": "c19a33fff78d",
+                  "move": "h6"
+                },
+                {
+                  "caption": "The bishop checks anyway. The knight on g5 protects it.",
+                  "audio": "83cf484b9b98",
+                  "arrows": [
+                    "g5h7"
+                  ],
+                  "move": "Bh7+"
+                }
+              ]
+            },
+            {
+              "title": "Defend with g6",
+              "frames": [
+                {
+                  "caption": "Pawn to g6.",
+                  "audio": "8cc44653c6c4",
+                  "move": "g6"
+                },
+                {
+                  "caption": "Knight takes on h7.",
+                  "audio": "b313ad129d50",
+                  "move": "Nxh7"
+                },
+                {
+                  "caption": "King takes on h7.",
+                  "audio": "cb6275739e23",
+                  "move": "Kxh7"
+                },
+                {
+                  "caption": "Pawn takes on c5.",
+                  "audio": "ece55a35fc8e",
+                  "move": "dxc5"
+                },
+                {
+                  "caption": "Pawn takes on c5.",
+                  "audio": "ece55a35fc8e",
+                  "move": "bxc5"
+                },
+                {
+                  "caption": "The bishop opens another line with check.",
+                  "audio": "e141b7a92c6b",
+                  "move": "Bxg6+"
+                }
+              ]
+            },
+            {
+              "title": "Take with the queen instead",
+              "frames": [
+                {
+                  "caption": "Pawn to g6.",
+                  "audio": "8cc44653c6c4",
+                  "move": "g6"
+                },
+                {
+                  "caption": "Knight takes on h7.",
+                  "audio": "b313ad129d50",
+                  "move": "Nxh7"
+                },
+                {
+                  "caption": "King takes on h7.",
+                  "audio": "cb6275739e23",
+                  "move": "Kxh7"
+                },
+                {
+                  "caption": "Pawn takes on c5.",
+                  "audio": "ece55a35fc8e",
+                  "move": "dxc5"
+                },
+                {
+                  "caption": "Queen takes on c5.",
+                  "audio": "73be8da93e9b",
+                  "move": "Qxc5"
+                },
+                {
+                  "caption": "The second knight joins the attack on the king.",
+                  "audio": "cfe6ba181b37",
+                  "move": "Nxg6"
+                }
+              ]
+            },
+            {
+              "title": "Retreat the queen",
+              "frames": [
+                {
+                  "caption": "Pawn to g6.",
+                  "audio": "8cc44653c6c4",
+                  "move": "g6"
+                },
+                {
+                  "caption": "Knight takes on h7.",
+                  "audio": "b313ad129d50",
+                  "move": "Nxh7"
+                },
+                {
+                  "caption": "King takes on h7.",
+                  "audio": "cb6275739e23",
+                  "move": "Kxh7"
+                },
+                {
+                  "caption": "Pawn takes on c5.",
+                  "audio": "ece55a35fc8e",
+                  "move": "dxc5"
+                },
+                {
+                  "caption": "Queen to c7.",
+                  "audio": "9cfcc2e81e52",
+                  "move": "Qc7"
+                },
+                {
+                  "caption": "Pawn takes on b6.",
+                  "audio": "8faea592f3ee",
+                  "move": "cxb6"
+                },
+                {
+                  "caption": "Pawn takes on b6.",
+                  "audio": "8faea592f3ee",
+                  "move": "axb6"
+                },
+                {
+                  "caption": "Pawn to h5.",
+                  "audio": "6ec6facdedd0",
+                  "move": "h5"
+                },
+                {
+                  "caption": "Knight takes on h5.",
+                  "audio": "1ca92fa7d228",
+                  "move": "Nxh5"
+                },
+                {
+                  "caption": "The rook swings all the way to h1. Black has another attack to calculate.",
+                  "audio": "044dda56edeb",
+                  "arrows": [
+                    "h1h5"
+                  ],
+                  "move": "Rh1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Take on d4 with the queen. Allow the bishop check.",
+          "audio": "501d398f308d",
+          "ask": "Qxd4",
+          "hint": "The queen can come down the d-file to d4.",
+          "guide": "d6d4",
+          "hintAudio": "fe4043b45b6a"
+        },
+        {
+          "caption": "The queen steps onto the rook’s file.",
+          "audio": "673be828dbc0",
+          "move": "Qxd4"
+        },
+        {
+          "caption": "White checks, uncovering an attack on the queen.",
+          "audio": "7a149cd6e18d",
+          "arrows": [
+            "d1d4"
+          ],
+          "move": "Bxh7+"
+        },
+        {
+          "caption": "Remove the bishop.",
+          "audio": "35bb55a8071e",
+          "move": "Nxh7"
+        },
+        {
+          "caption": "White takes the queen. What will be left of the attack?",
+          "audio": "d3bfcefafbad",
+          "move": "Rxd4"
+        },
+        {
+          "caption": "Black recaptures. The checking bishop and a rook have gone.",
+          "audio": "5742c2f97006",
+          "move": "Rxd4"
+        },
+        {
+          "caption": "Queen to e3.",
+          "audio": "6da9b5f701ed",
+          "move": "Qe3"
+        },
+        {
+          "caption": "Remove a knight too.",
+          "audio": "d1bdadfeab80",
+          "move": "Nxg5"
+        },
+        {
+          "caption": "The attacking pawn has become a target.",
+          "audio": "5c862719ad23",
+          "move": "hxg5"
+        },
+        {
+          "caption": "The queen cost Black less than it seemed. White gave up a bishop, rook and knight for the queen and a knight. Compare the safety of the two kings.",
+          "audio": "53506232bd13",
+          "focus": [
+            "c1",
+            "g8"
+          ]
+        }
+      ],
+      "orientation": "black"
+    },
+    {
+      "title": "Turn attackers into targets",
+      "start": "Turn attackers into targets",
+      "position": "Sax vs Ehlvest · Rotterdam 1989",
+      "pages": "146",
+      "frames": [
+        {
+          "reading": "The move after the sacrifice",
+          "heading": "The move after the sacrifice",
+          "kind": "Theory"
+        },
+        {
+          "caption": "Attack the queen from the fourth rank.",
+          "audio": "8705868e6f9b",
+          "ask": "Re4",
+          "hint": "Slide the rook from d4 toward the center.",
+          "guide": "d4e4",
+          "hintAudio": "146795d251ef"
+        },
+        {
+          "caption": "The rook hits the queen. White must respond.",
+          "audio": "30985bb9b6a8",
+          "arrows": [
+            "e4e3"
+          ],
+          "move": "Re4"
+        },
+        {
+          "caption": "The queen steps away.",
+          "audio": "f51718e52375",
+          "move": "Qc3"
+        },
+        {
+          "caption": "The bishop joins the pressure on e5.",
+          "audio": "84f2712898c9",
+          "arrows": [
+            "d6e5",
+            "e4e5"
+          ],
+          "move": "Bd6"
+        },
+        {
+          "caption": "White props up the knight. Now another pawn is loose.",
+          "audio": "049c89dd693e",
+          "move": "f4"
+        },
+        {
+          "caption": "Remove the pawn that just advanced.",
+          "audio": "c5ab337ee532",
+          "ask": "Rxf4",
+          "hint": "Take on f4 with the rook.",
+          "guide": "e4f4",
+          "hintAudio": "5e9e4143ca1c"
+        },
+        {
+          "caption": "White is losing pawns instead of attacking.",
+          "audio": "823ffca32905",
+          "move": "Rxf4"
+        },
+        {
+          "caption": "Rook to d3.",
+          "audio": "cf3f09e5c5eb",
+          "move": "Rd3"
+        },
+        {
+          "caption": "Centralize the bishop.",
+          "audio": "d5fe86cde874",
+          "move": "Bd5"
+        },
+        {
+          "caption": "Knight to f3.",
+          "audio": "c3991b3a52d0",
+          "move": "Nf3"
+        },
+        {
+          "caption": "Attack g2. The white rook has left g3.",
+          "audio": "bfa900b75c47",
+          "arrows": [
+            "g4g2"
+          ],
+          "move": "Rg4"
+        },
+        {
+          "caption": "Queen to e1.",
+          "audio": "a000ac1a0af7",
+          "move": "Qe1"
+        },
+        {
+          "caption": "Gain time on the rook.",
+          "audio": "7098465e8cc7",
+          "move": "c4"
+        },
+        {
+          "caption": "Rook to d4.",
+          "audio": "b3e8689049d7",
+          "move": "Rd4"
+        },
+        {
+          "caption": "The second pawn falls. Ehlvest went on to win.",
+          "audio": "dadaff4519fb",
+          "move": "Rxg2"
+        },
+        {
+          "caption": "The queen sacrifice removed White’s attack and gave Black a sequence of threats. Saving calculation can also save half a point.",
+          "audio": "79e963eacee6"
+        }
+      ],
+      "orientation": "black"
+    }
+  ],
+  "baseFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "sections": [
+    {
+      "title": "A defender’s choice",
+      "steps": [
+        {
+          "title": "A defender’s choice",
+          "text": "White has just brought a rook to g3. Before defending h7, ask which attacking pieces White needs. Can you remove them even if the price looks much too high?",
+          "slideAudio": [
+            "6532e9413f05"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Calculate the danger first",
+      "steps": [
+        {
+          "title": "Calculate the danger first",
+          "text": "Work out what goes wrong after the natural pawn capture. Then compare a pawn move that seems safe with the much more drastic choice Black actually made.",
+          "slideAudio": [
+            "3ba04745e6cb"
+          ]
+        },
+        {
+          "title": "How dangerous is the check?",
+          "text": "White has just brought a rook to g3. Before defending h7, ask which attacking pieces White needs. Can you remove them even if the price looks much too high?",
+          "quiz": {
+            "solution": "Qxd4",
+            "hint": "The queen can come down the d-file to d4.",
+            "praise": "The queen steps onto the rook’s file."
+          },
+          "fen": "3r1rk1/pb2bppp/1p1qpn2/2p1N1N1/3P1Q1P/3B2R1/PPP2PP1/2KR4 b - - 1 16"
+        }
+      ]
+    },
+    {
+      "title": "The move after the sacrifice",
+      "steps": [
+        {
+          "title": "The move after the sacrifice",
+          "text": "It is easy to stop calculating when a queen falls. Stay on the board for a few moves. Look for a rook move that attacks the queen and turns White’s advanced pawns into targets.",
+          "slideAudio": [
+            "5af8a826eeb4"
+          ]
+        },
+        {
+          "title": "Turn attackers into targets",
+          "text": "It is easy to stop calculating when a queen falls. Stay on the board for a few moves. Look for a rook move that attacks the queen and turns White’s advanced pawns into targets.",
+          "quiz": {
+            "solution": "Re4",
+            "hint": "Slide the rook from d4 toward the center.",
+            "praise": "The rook hits the queen. White must respond."
+          },
+          "fen": "5rk1/pb2bpp1/1p2p3/2p1N1P1/3r4/4Q1R1/PPP2PP1/2K5 b - - 0 20"
+        }
+      ]
+    }
+  ]
+}

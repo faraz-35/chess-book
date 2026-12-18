@@ -1,0 +1,562 @@
+{
+  "book": "What It Takes to Become a Chess Master",
+  "author": "Andrew Soltis",
+  "chapter": "Chapter 7 · Easier",
+  "section": "7.3 — Work Load · The Championship Clock",
+  "visualTopics": [
+    {
+      "title": "Thirty-four minutes well spent",
+      "start": "Thirty-four minutes well spent",
+      "position": "Kasparov vs Karpov · Seville 1987 · Game 4",
+      "pages": "137",
+      "frames": [
+        {
+          "reading": "A match decided on the clock",
+          "heading": "A match decided on the clock",
+          "kind": "Theory"
+        },
+        {
+          "caption": "The knight is attacking c1. Grandmasters following the game expected White to attack with the knight on d4.",
+          "audio": "657a516bd0b7",
+          "focus": [
+            "d3",
+            "c1",
+            "d4"
+          ],
+          "lines": [
+            {
+              "title": "The press room attack",
+              "frames": [
+                {
+                  "caption": "Knight to f5.",
+                  "audio": "f2405a4d2258",
+                  "move": "Nf5"
+                },
+                {
+                  "caption": "Queen to c5.",
+                  "audio": "60f008d12ee6",
+                  "move": "Qc5"
+                },
+                {
+                  "caption": "Knight to h6, check.",
+                  "audio": "a3da43913317",
+                  "move": "Nh6+"
+                },
+                {
+                  "caption": "King to f8.",
+                  "audio": "e260c3fdf676",
+                  "move": "Kf8"
+                },
+                {
+                  "caption": "Rook takes on f6.",
+                  "audio": "4afeaaa40a8c",
+                  "move": "Rxf6"
+                },
+                {
+                  "caption": "Pawn takes on f6.",
+                  "audio": "9ac7894c2996",
+                  "move": "gxf6"
+                },
+                {
+                  "caption": "The bishop joins the attack while the knight cuts off g8.",
+                  "audio": "37df780ca6fe",
+                  "arrows": [
+                    "d5f7",
+                    "h6g8"
+                  ],
+                  "move": "Bd5"
+                }
+              ]
+            },
+            {
+              "title": "The queen goes home",
+              "frames": [
+                {
+                  "caption": "Knight to f5.",
+                  "audio": "f2405a4d2258",
+                  "move": "Nf5"
+                },
+                {
+                  "caption": "The queen leaves the attack. White must calculate again.",
+                  "audio": "62dacc966327",
+                  "focus": [
+                    "d8",
+                    "f5"
+                  ],
+                  "move": "Qd8"
+                }
+              ]
+            },
+            {
+              "title": "Another queen retreat",
+              "frames": [
+                {
+                  "caption": "Knight to f5.",
+                  "audio": "f2405a4d2258",
+                  "move": "Nf5"
+                },
+                {
+                  "caption": "Black has a different defense. Even a strong attack can be hard for both players.",
+                  "audio": "6272f77e0345",
+                  "move": "Qe6"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Instead, connect the rooks and allow the knight to take the bishop.",
+          "audio": "0a436b67fd7d",
+          "ask": "Qe2",
+          "hint": "Place the queen on e2.",
+          "guide": "d1e2",
+          "hintAudio": "651513747429"
+        },
+        {
+          "caption": "White chooses a forcing sequence.",
+          "audio": "e5080c881503",
+          "move": "Qe2"
+        },
+        {
+          "caption": "The knight takes the bishop.",
+          "audio": "e64183b65687",
+          "move": "Nxc1"
+        },
+        {
+          "caption": "The corner rook enters play.",
+          "audio": "140669b4d42c",
+          "move": "Raxc1"
+        },
+        {
+          "caption": "Karpov was nearly half an hour ahead. Find the next three improvements for White.",
+          "audio": "7e84e8304e7e",
+          "arrows": [
+            "f1f4",
+            "c1f1",
+            "e2d3"
+          ],
+          "move": "d6"
+        },
+        {
+          "caption": "White can bring both rooks to the f-file. Black must choose a pawn structure, develop the bishop and watch for a sacrifice on f6.",
+          "audio": "6164b832a597",
+          "focus": [
+            "c7",
+            "c8",
+            "f6"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Put the hard choices on Black",
+      "start": "Put the hard choices on Black",
+      "position": "Kasparov vs Karpov · Seville 1987 · Game 4",
+      "pages": "137–138",
+      "frames": [
+        {
+          "reading": "Make a threat while improving",
+          "heading": "Make a threat while improving",
+          "kind": "Theory"
+        },
+        {
+          "caption": "Lift the rook so its partner can slide in behind it.",
+          "audio": "7977c39a0a47",
+          "ask": "Rf4",
+          "hint": "Use the fourth rank on the f-file.",
+          "guide": "f1f4",
+          "hintAudio": "5674e196b912"
+        },
+        {
+          "caption": "Now the second rook has a clear route.",
+          "audio": "d719be9d337c",
+          "move": "Rf4"
+        },
+        {
+          "caption": "Black chooses c6 over c5.",
+          "audio": "1910f74976c0",
+          "move": "c6"
+        },
+        {
+          "caption": "Double up. The sacrifice on f6 is in the air.",
+          "audio": "02c51594f4c3",
+          "arrows": [
+            "f4f6",
+            "f1f6"
+          ],
+          "move": "Rcf1",
+          "lines": [
+            {
+              "title": "Natural development",
+              "frames": [
+                {
+                  "caption": "Bishop to e6.",
+                  "audio": "26d2ddd73744",
+                  "move": "Be6"
+                },
+                {
+                  "caption": "Rook takes on f6.",
+                  "audio": "4afeaaa40a8c",
+                  "move": "Rxf6"
+                },
+                {
+                  "caption": "Pawn takes on f6.",
+                  "audio": "9ac7894c2996",
+                  "move": "gxf6"
+                },
+                {
+                  "caption": "The bishop can join the attack on the light squares.",
+                  "audio": "eb6c4c9b6ea1",
+                  "focus": [
+                    "e4",
+                    "h7"
+                  ],
+                  "move": "Be4"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Karpov finds a queen move that keeps the bishop flexible.",
+          "audio": "0b9f87963f05",
+          "move": "Qe5"
+        },
+        {
+          "caption": "The queen aims down the diagonal at h7.",
+          "audio": "3caf62ef2ac6",
+          "arrows": [
+            "d3h7"
+          ],
+          "move": "Qd3",
+          "lines": [
+            {
+              "title": "A queen excursion",
+              "frames": [
+                {
+                  "caption": "Queen to h5.",
+                  "audio": "70569f5f6226",
+                  "move": "Qh5"
+                },
+                {
+                  "caption": "If the queen leaves the center, the rook can break through again.",
+                  "audio": "990b24e47b75",
+                  "move": "Rxf6"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "The bishop develops without allowing that version of the sacrifice.",
+          "audio": "77407825a778",
+          "move": "Bd7"
+        },
+        {
+          "caption": "Now the knight comes to f5 with the rooks already in place.",
+          "audio": "6a09e7f96359",
+          "move": "Nf5"
+        },
+        {
+          "caption": "Bishop takes on f5.",
+          "audio": "646bae5ec4b9",
+          "move": "Bxf5"
+        },
+        {
+          "caption": "The rook attacks the queen. The clock advantage is disappearing.",
+          "audio": "13b0e524b0d1",
+          "arrows": [
+            "f5e5"
+          ],
+          "move": "Rxf5",
+          "lines": [
+            {
+              "title": "The safer retreat",
+              "frames": [
+                {
+                  "caption": "The queen can support the defense from e7.",
+                  "audio": "df0b5082a7a1",
+                  "move": "Qe7"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "The queen goes to e6 instead.",
+          "audio": "03e65fe11ca7",
+          "move": "Qe6"
+        },
+        {
+          "caption": "The queen adds pressure on f6 along the long diagonal.",
+          "audio": "48e9ec8c5406",
+          "arrows": [
+            "d4f6"
+          ],
+          "move": "Qd4",
+          "lines": [
+            {
+              "title": "A second chance",
+              "frames": [
+                {
+                  "caption": "The queen could still have gone back to e7.",
+                  "audio": "b9d2b3297b8f",
+                  "move": "Qe7"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "The rook steps in instead.",
+          "audio": "9c8c0b70596d",
+          "move": "Re7"
+        },
+        {
+          "caption": "The queen heads for the king.",
+          "audio": "f469863ff070",
+          "move": "Qh4"
+        },
+        {
+          "caption": "Knight to d7.",
+          "audio": "7a582b151e15",
+          "move": "Nd7"
+        },
+        {
+          "caption": "The rook on f5 masks a bishop attack on the queen. Moving it will uncover the attack.",
+          "audio": "0a2e906b5352",
+          "arrows": [
+            "h3f5",
+            "f5e6"
+          ],
+          "move": "Bh3"
+        },
+        {
+          "caption": "The knight retreats. Now White has the time advantage as well as the attack.",
+          "audio": "dada9a9741d2",
+          "move": "Nf8"
+        },
+        {
+          "caption": "The same rook sacrifice kept coming up in Black’s calculations. White mostly had to decide which piece to improve next.",
+          "audio": "966245eb92fd"
+        }
+      ]
+    },
+    {
+      "title": "The four-minute retreat",
+      "start": "The four-minute retreat",
+      "position": "Kasparov vs Karpov · Seville 1987 · Game 4",
+      "pages": "138",
+      "frames": [
+        {
+          "reading": "When the attack can end",
+          "heading": "When the attack can end",
+          "kind": "Theory"
+        },
+        {
+          "caption": "The front rook can take a pawn, slide toward the king or cross to the queenside.",
+          "audio": "63966c561cf6",
+          "focus": [
+            "f5",
+            "f7",
+            "g5",
+            "b5"
+          ],
+          "lines": [
+            {
+              "title": "Take f7",
+              "frames": [
+                {
+                  "caption": "The invasion looks powerful. You still need to work through the exchanges.",
+                  "audio": "03a3461a84a0",
+                  "move": "Rxf7"
+                }
+              ]
+            },
+            {
+              "title": "Swing right",
+              "frames": [
+                {
+                  "caption": "The rook attacks along the g-file, but Black still has heavy pieces.",
+                  "audio": "9a21f8926f5f",
+                  "move": "Rg5"
+                }
+              ]
+            },
+            {
+              "title": "Swing left",
+              "frames": [
+                {
+                  "caption": "The rook eyes b7. The question of king safety remains.",
+                  "audio": "fb02b7ee34a0",
+                  "arrows": [
+                    "b5b7"
+                  ],
+                  "move": "Rb5"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Keep the rooks doubled. Withdraw the front rook to the third rank.",
+          "audio": "97d23e4047ce",
+          "ask": "R5f3",
+          "hint": "Move the rook on f5 to f3, leaving f1 occupied.",
+          "guide": "f5f3",
+          "hintAudio": "f2e059db536e"
+        },
+        {
+          "caption": "The bishop has a clear diagonal to e6 and the rooks still control the file.",
+          "audio": "2416eb5189a5",
+          "arrows": [
+            "h3e6",
+            "f3f7"
+          ],
+          "move": "R5f3"
+        },
+        {
+          "caption": "The queen moves away.",
+          "audio": "93e88e0cf60c",
+          "move": "Qe5"
+        },
+        {
+          "caption": "Gain time on the queen.",
+          "audio": "8aa949c0c890",
+          "move": "d4"
+        },
+        {
+          "caption": "Queen to e4.",
+          "audio": "d9efcdf40de5",
+          "move": "Qe4"
+        },
+        {
+          "caption": "Exchange queens now.",
+          "audio": "44de6daac27a",
+          "move": "Qxe4"
+        },
+        {
+          "caption": "White can invade the seventh rank without worrying about queen checks.",
+          "audio": "0ae98fcaa32c",
+          "move": "Rxe4"
+        },
+        {
+          "caption": "Take f7.",
+          "audio": "f68a2ba7d74a",
+          "move": "Rxf7"
+        },
+        {
+          "caption": "Black takes on e3.",
+          "audio": "cc27a636323d",
+          "move": "Rxe3",
+          "lines": [
+            {
+              "title": "The quick route",
+              "frames": [
+                {
+                  "caption": "The rook attacks the flank immediately. White can press with little risk.",
+                  "audio": "00fc152dd75a",
+                  "move": "Rxb7"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Kasparov first advanced in the center.",
+          "audio": "85ba1c9887a8",
+          "move": "d5"
+        },
+        {
+          "caption": "Rook to e8.",
+          "audio": "6c5a03aea2b5",
+          "move": "Rae8"
+        },
+        {
+          "caption": "The rook collects b7 after all.",
+          "audio": "6ab27425280c",
+          "move": "Rxb7"
+        },
+        {
+          "caption": "Black takes on d5.",
+          "audio": "e9e7e38161c4",
+          "move": "cxd5"
+        },
+        {
+          "caption": "Kasparov won on move forty-one. The quiet retreat let him carry an advantage into a position he could play quickly.",
+          "audio": "01db7ceda841"
+        }
+      ]
+    }
+  ],
+  "baseFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "sections": [
+    {
+      "title": "A match decided on the clock",
+      "steps": [
+        {
+          "title": "A match decided on the clock",
+          "text": "In Soltis’s account of the 1987 title match, time trouble contributed to six of eight decisive games. Karpov later felt that twenty more seconds in the last game might have saved him the title and six hundred thousand dollars.\n\nGo back to game four. Kasparov spent thirty-four minutes here. No later decision cost him more than fourteen.",
+          "slideAudio": [
+            "937af1556d21",
+            "200c6ada3b63"
+          ]
+        },
+        {
+          "title": "Thirty-four minutes well spent",
+          "text": "In Soltis’s account of the 1987 title match, time trouble contributed to six of eight decisive games. Karpov later felt that twenty more seconds in the last game might have saved him the title and six hundred thousand dollars.",
+          "quiz": {
+            "solution": "Qe2",
+            "hint": "Place the queen on e2.",
+            "praise": "White chooses a forcing sequence."
+          },
+          "fen": "r1b1r1k1/ppppqppp/5n2/8/2PN4/2PnP1P1/P2P2BP/R1BQ1RK1 w - - 3 13"
+        }
+      ]
+    },
+    {
+      "title": "Make a threat while improving",
+      "steps": [
+        {
+          "title": "Make a threat while improving",
+          "text": "A useful move can improve a piece and give your opponent one more thing to check. Watch how often Black has to recalculate the very same sacrifice.",
+          "slideAudio": [
+            "6607c7cf02c9"
+          ]
+        },
+        {
+          "title": "Put the hard choices on Black",
+          "text": "A useful move can improve a piece and give your opponent one more thing to check. Watch how often Black has to recalculate the very same sacrifice.",
+          "quiz": {
+            "solution": "Rf4",
+            "hint": "Use the fourth rank on the f-file.",
+            "praise": "Now the second rook has a clear route."
+          },
+          "fen": "r1b1r1k1/ppp1qppp/3p1n2/8/2PN4/2P1P1P1/P2PQ1BP/2R2RK1 w - - 0 15"
+        }
+      ]
+    },
+    {
+      "title": "When the attack can end",
+      "steps": [
+        {
+          "title": "When the attack can end",
+          "text": "The analysts suggested three active rook moves. Kasparov used just four minutes to choose a retreat. Compare what each move asks you to calculate.",
+          "slideAudio": [
+            "dffaa278a4a7"
+          ]
+        },
+        {
+          "title": "The four-minute retreat",
+          "text": "The analysts suggested three active rook moves. Kasparov used just four minutes to choose a retreat. Compare what each move asks you to calculate.",
+          "quiz": {
+            "solution": "R5f3",
+            "hint": "Move the rook on f5 to f3, leaving f1 occupied.",
+            "praise": "The bishop has a clear diagonal to e6 and the rooks still control the file."
+          },
+          "fen": "r4nk1/pp2rppp/2ppq3/5R2/2P4Q/2P1P1PB/P2P3P/5RK1 w - - 7 23"
+        }
+      ]
+    }
+  ]
+}

@@ -18,6 +18,7 @@ const habits = readChapter(2, 9);
 const tactics = readChapter(3, 6);
 const more = readChapter(4, 4);
 const [pressure, candidates, loyalty, moreTest] = more;
+const easier = readChapter(7, 8);
 const winnability = readChapter(6, 8);
 const sense = readChapter(5, 7);
 const [urgency, counterplay, prevention, critical, trends, rooks, senseTest] = sense;
@@ -58,9 +59,9 @@ test("the lesson presents each text slide once, using all paragraphs from the wr
 
 test("both choices run exactly once, starting with the student's move and resetting the board", () => {
   const topics = compileTopics(pilot, Chess);
-  const comparisons = [reviewOne, pilot, steering, ...chaptersAfterOne, ...winnability].flatMap(doc =>
+  const comparisons = [reviewOne, pilot, steering, ...chaptersAfterOne, ...winnability, ...easier].flatMap(doc =>
     compileTopics(doc, Chess).filter(topic => topic.frames.at(-1).choices));
-  assert.equal(comparisons.length, 27);
+  assert.equal(comparisons.length, 32);
   for (const topic of comparisons) {
     const question = topic.frames.at(-1);
     for (const choice of question.choices) {
@@ -82,7 +83,7 @@ test("both choices run exactly once, starting with the student's move and resett
 });
 
 test("each original quiz is playable in the lesson from its actual position", () => {
-  for (const doc of [...chapterOne, ...chaptersAfterOne, ...winnability]) {
+  for (const doc of [...chapterOne, ...chaptersAfterOne, ...winnability, ...easier]) {
     const frames = compileTopics(doc, Chess).flatMap(t => t.frames);
     const game = new Chess(doc.baseFen);
     for (const step of doc.sections.flatMap(s => s.steps)) {
@@ -381,9 +382,27 @@ test("Winnability covers pages 106–131 and quizzes 32–37 in order", () => {
   const counts = [[1, 2, 2, 2], [4, 6, 1, 0], [6, 4, 4], [10, 2, 6],
     [2, 4], [3, 2], [0, 1, 2], [4, 2, 0]];
   checkBookOrder(winnability, headings, counts);
+  checkCoverage(winnability, counts, 106, 131);
+  const quiz = winnability.slice(-2).flatMap(doc => doc.visualTopics);
+  assert.deepEqual(quiz.map(t => t.title.split(" · ")[0]), ["32", "33", "34", "35", "36", "37"]);
+});
+
+test("Easier covers pages 132–147, every return and the four quiz positions", () => {
+  const headings = ["Easier", "Work Load", "Work Load · The Championship Clock", "Easiness Equation",
+    "Easiness Equation · The Endgame", "Reducing Three Results to Two",
+    "Reducing Three Results to Two · Defense", "Quiz · 38–41"];
+  const counts = [[0, 6, 0, 0], [3, 1, 2], [3, 4, 4], [1, 6, 2], [1, 0, 3], [0, 6, 5], [5, 0], [4, 3, 6, 4]];
+  checkBookOrder(easier, headings, counts);
+  checkCoverage(easier, counts, 132, 147);
+  const quiz = compileTopics(easier.at(-1), Chess);
+  assert.deepEqual(quiz.map(t => [t.title.split(" · ")[0], t.frames.find(f => f.ask).ask]),
+    [["38", "Ka8"], ["39", "Rxc6"], ["40", "O-O"], ["41", "Bxc2"]]);
+});
+
+function checkCoverage(docs, counts, start, end) {
   const pages = new Set();
-  let previous = 106;
-  for (const [i, doc] of winnability.entries()) {
+  let previous = start;
+  for (const [i, doc] of docs.entries()) {
     assert.deepEqual(validateSection(doc), []);
     const topics = compileTopics(doc, Chess);
     assert.equal(topics.length, counts[i].length);
@@ -398,16 +417,22 @@ test("Winnability covers pages 106–131 and quizzes 32–37 in order", () => {
       assert.equal(topic.orientation ?? "white", new Chess(question.fen).turn() === "w" ? "white" : "black");
     }
   }
-  assert.deepEqual([...pages], Array.from({ length: 26 }, (_, i) => i + 106));
-  const quiz = winnability.slice(-2).flatMap(doc => doc.visualTopics);
-  assert.deepEqual(quiz.map(t => t.title.split(" · ")[0]), ["32", "33", "34", "35", "36", "37"]);
-});
+  assert.deepEqual([...pages], Array.from({ length: end - start + 1 }, (_, i) => i + start));
+}
 
 test("Winnability historical moves match the corresponding game until analysis begins", () => {
+  checkHistory(winnability, 6);
+});
+
+test("Easier historical moves match the corresponding game until analysis begins", () => {
+  checkHistory(easier, 7);
+});
+
+function checkHistory(docs, chapter) {
   const syllabus = JSON.parse(readFileSync(new URL("../syllabus/book.json", import.meta.url), "utf8"));
   const seeds = readFileSync(new URL("../data/source/games.pgn", import.meta.url), "utf8").split(/(?=^\[Event )/m);
-  for (const [i, doc] of winnability.entries()) {
-    const spec = syllabus.chapters[5].sections[i].spec;
+  for (const [i, doc] of docs.entries()) {
+    const spec = syllabus.chapters[chapter - 1].sections[i].spec;
     const positions = new Map();
     for (const event of spec.seedGames) {
       const pgn = seeds.find(s => s.startsWith(`[Event "${event}"]`));
@@ -416,26 +441,31 @@ test("Winnability historical moves match the corresponding game until analysis b
       const moves = game.history();
       game.reset();
       for (const [ply, move] of moves.entries()) {
-        positions.set(game.fen(), moves.slice(ply));
+        positions.set(game.fen(), { moves, ply });
         game.move(move);
       }
     }
     for (const topic of compileTopics(doc, Chess)) {
+      if (topic.position === "Two bishops · illustrative study") {
+        assert.equal(doc, easier[3]);
+        assert.ok(new Chess(topic.frames.at(-1).fen).in_checkmate());
+        continue;
+      }
       if (topic.position.includes("reconstructed")) {
         assert.match(topic.position, /^Polovodin vs Tseitlin/);
         continue;
       }
-      const moves = positions.get(topic.fen);
-      assert.ok(moves, topic.title);
+      const position = positions.get(topic.fen);
+      assert.ok(position, topic.title);
       const path = [...topic.frames, ...(topic.frames.at(-1).choices?.[0].frames ?? [])];
-      let ply = 0;
+      let { moves, ply } = position;
       for (const frame of path) {
         if (frame.kind === "Analysis") break;
         if (frame.move && !frame.variation) assert.equal(frame.move.san, moves[ply++], topic.title);
       }
     }
   }
-});
+}
 
 function checkBookOrder(docs, headings, counts) {
   for (const [i, doc] of docs.entries()) {

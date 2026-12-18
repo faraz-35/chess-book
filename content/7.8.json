@@ -1,0 +1,998 @@
+{
+  "book": "What It Takes to Become a Chess Master",
+  "author": "Andrew Soltis",
+  "chapter": "Chapter 7 · Easier",
+  "section": "7.8 — Quiz · 38–41",
+  "visualTopics": [
+    {
+      "title": "38 · Deny the escape",
+      "start": "38 · Deny the escape",
+      "position": "Shirov vs Ivanchuk · Buenos Aires 1994",
+      "pages": "146",
+      "frames": [
+        {
+          "reading": "What would White welcome?",
+          "heading": "What would White welcome?",
+          "kind": "Theory"
+        },
+        {
+          "caption": "White wants a queen check on g3. A queen trade would take much of the danger away.",
+          "audio": "b64489c0a305",
+          "arrows": [
+            "e3g3",
+            "g3b8!"
+          ]
+        },
+        {
+          "caption": "Take away the check without moving either heavy piece.",
+          "audio": "48fbb258cc9e",
+          "ask": "Ka8",
+          "hint": "Step off the long diagonal into the corner.",
+          "guide": "b8a8",
+          "hintAudio": "c8b1aa99723c"
+        },
+        {
+          "caption": "A single king step leaves White with a difficult choice. The queen can no longer come to g3 with tempo.",
+          "audio": "e8d7571b5075",
+          "focus": [
+            "a8",
+            "g3"
+          ],
+          "move": "Ka8",
+          "lines": [
+            {
+              "title": "The best resistance",
+              "frames": [
+                {
+                  "caption": "Rook to g2.",
+                  "audio": "933b1e7f57fb",
+                  "move": "Rg2"
+                },
+                {
+                  "caption": "Queen to h1, check.",
+                  "audio": "a39a866a0294",
+                  "move": "Qh1+"
+                },
+                {
+                  "caption": "Rook to g1.",
+                  "audio": "ee4c471ef19f",
+                  "move": "Rg1"
+                },
+                {
+                  "caption": "The rook has had to retreat, but the checks have bought White a different position from the game.",
+                  "audio": "28aec8b2cb68",
+                  "focus": [
+                    "d8",
+                    "g1"
+                  ],
+                  "move": "Qh4"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Shirov chose a more active rook square.",
+          "audio": "353b6e68e1d0",
+          "move": "Rg3"
+        },
+        {
+          "caption": "Now the rook heads straight for the first rank.",
+          "audio": "69cc20a67055",
+          "arrows": [
+            "c8c1"
+          ],
+          "move": "Rc8",
+          "lines": [
+            {
+              "title": "Attack the queen",
+              "frames": [
+                {
+                  "caption": "Rook to h3.",
+                  "audio": "737d0e61252c",
+                  "move": "Rh3"
+                },
+                {
+                  "caption": "The check comes first. The rook on h3 has no time to take the queen.",
+                  "audio": "75ae1821c8f8",
+                  "move": "Rc1+"
+                }
+              ]
+            },
+            {
+              "title": "Try to run",
+              "frames": [
+                {
+                  "caption": "King to e1.",
+                  "audio": "0930573080e5",
+                  "move": "Ke1"
+                },
+                {
+                  "caption": "Queen to h1, check.",
+                  "audio": "a39a866a0294",
+                  "move": "Qh1+"
+                },
+                {
+                  "caption": "King to d2.",
+                  "audio": "7216392d5aeb",
+                  "move": "Kd2"
+                },
+                {
+                  "caption": "The rook guards the mating square.",
+                  "audio": "2a77e835695f",
+                  "arrows": [
+                    "c8c1"
+                  ],
+                  "move": "Qc1#"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "The rook retreats.",
+          "audio": "834d89749520",
+          "move": "Rg2"
+        },
+        {
+          "caption": "Check first.",
+          "audio": "62db73f956fb",
+          "move": "Qh1+"
+        },
+        {
+          "caption": "Rook to g1.",
+          "audio": "ee4c471ef19f",
+          "move": "Rg1"
+        },
+        {
+          "caption": "Back to h4. Compare this with the earlier defense. Black’s rook is already on c8.",
+          "audio": "f56164578571",
+          "move": "Qh4"
+        },
+        {
+          "caption": "Now the rook on the f-file can join in.",
+          "audio": "2be43126afd2",
+          "move": "Rg2"
+        },
+        {
+          "caption": "Invade on the third rank with a rook. Look at the queen on e3.",
+          "audio": "4d2fc572a3d6",
+          "ask": "Rf3",
+          "hint": "Place the f-rook on f3.",
+          "guide": "f8f3",
+          "hintAudio": "3e5ab66ba572"
+        },
+        {
+          "caption": "The rook hits the queen. Taking it would expose the king.",
+          "audio": "5e1ba6aa0569",
+          "move": "Rf3",
+          "lines": [
+            {
+              "title": "Grab the rook",
+              "frames": [
+                {
+                  "caption": "Queen takes on f3.",
+                  "audio": "9015be9ebbe1",
+                  "move": "Qxf3"
+                },
+                {
+                  "caption": "The queen enters with check. The rook on c8 controls c1.",
+                  "audio": "82a72105a381",
+                  "move": "Qh1+"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "White saves the queen.",
+          "audio": "cf938e6c508c",
+          "move": "Qd2"
+        },
+        {
+          "caption": "Force the rook back.",
+          "audio": "c66ed11489f4",
+          "move": "Qh1+"
+        },
+        {
+          "caption": "Rook to g1.",
+          "audio": "ee4c471ef19f",
+          "move": "Rg1"
+        },
+        {
+          "caption": "White resigned. The rook will take on d3.",
+          "audio": "289220b50e8d",
+          "arrows": [
+            "f3d3"
+          ],
+          "move": "Qh3+"
+        },
+        {
+          "caption": "The quiet king move changed the value of every check that followed. Compare the two positions with the queen on h4.",
+          "audio": "e0a6c23f5f09"
+        }
+      ],
+      "orientation": "black"
+    },
+    {
+      "title": "39 · Buy easy moves",
+      "start": "39 · Buy easy moves",
+      "position": "Spraggett vs Yusupov · Candidates match 1989",
+      "pages": "147",
+      "frames": [
+        {
+          "reading": "What does the exchange buy?",
+          "heading": "What does the exchange buy?",
+          "kind": "Theory"
+        },
+        {
+          "caption": "Remove the knight that holds the center together.",
+          "audio": "48ff99205f35",
+          "ask": "Rxc6",
+          "hint": "Sacrifice the forward rook on c6.",
+          "guide": "c2c6",
+          "hintAudio": "2c682d0b427b"
+        },
+        {
+          "caption": "The rook removes the knight.",
+          "audio": "497b6c952c9d",
+          "move": "Rxc6"
+        },
+        {
+          "caption": "Black’s b-pawn is pulled onto the c-file.",
+          "audio": "53a111e7bf79",
+          "move": "bxc6"
+        },
+        {
+          "caption": "Take the central pawn. The knight now attacks the bishop.",
+          "audio": "91775ed57b32",
+          "arrows": [
+            "d4f5"
+          ],
+          "move": "Nxd4",
+          "lines": [
+            {
+              "title": "Advance the damaged pawn",
+              "frames": [
+                {
+                  "caption": "Pawn to c5.",
+                  "audio": "28579a85d526",
+                  "move": "c5"
+                },
+                {
+                  "caption": "Knight takes on f5.",
+                  "audio": "55ac0fb318e3",
+                  "move": "Nxf5"
+                },
+                {
+                  "caption": "Queen takes on f5.",
+                  "audio": "5b34fa0ca34f",
+                  "move": "Qxf5"
+                },
+                {
+                  "caption": "The knight has a stable central post and White can play on the light squares.",
+                  "audio": "67e3b3216686",
+                  "focus": [
+                    "e4",
+                    "c5"
+                  ],
+                  "move": "Ne4"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Yusupov chose to regroup instead.",
+          "audio": "8469fc8e534d",
+          "move": "Nb8"
+        },
+        {
+          "caption": "Remove the light-squared bishop.",
+          "audio": "c5796c5b6482",
+          "move": "Nxf5"
+        },
+        {
+          "caption": "Queen takes on f5.",
+          "audio": "5b34fa0ca34f",
+          "move": "Qxf5"
+        },
+        {
+          "caption": "White’s moves almost picked themselves. Black must now decide how to cover c6.",
+          "audio": "cba264ca3562",
+          "arrows": [
+            "c1c6"
+          ],
+          "move": "Ne4",
+          "lines": [
+            {
+              "title": "Keep the queen central",
+              "frames": [
+                {
+                  "caption": "The queen can challenge White on the long diagonal.",
+                  "audio": "aa1fe3befb1f",
+                  "arrows": [
+                    "e5b2"
+                  ],
+                  "move": "Qe5"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "The knight heads for d7. The c-pawn is still loose.",
+          "audio": "08f4aba7b512",
+          "move": "Nd7"
+        },
+        {
+          "caption": "The second rook takes on the very same square.",
+          "audio": "2222a306fcdf",
+          "move": "Rxc6"
+        },
+        {
+          "caption": "Knight to e5.",
+          "audio": "57359feaccc3",
+          "move": "Ne5"
+        },
+        {
+          "caption": "The rook hits the knight. Behind it sits the queen.",
+          "audio": "8d9ae392ae0b",
+          "arrows": [
+            "c5e5",
+            "e5f5"
+          ],
+          "move": "Rc5",
+          "lines": [
+            {
+              "title": "Save the queen first",
+              "frames": [
+                {
+                  "caption": "The queen stays active and the knight remains centralized.",
+                  "audio": "cca6ca9e06df",
+                  "arrows": [
+                    "h5d1"
+                  ],
+                  "move": "Qh5"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "A check looks attractive but costs time.",
+          "audio": "2d70a945fb1d",
+          "move": "Nf3+"
+        },
+        {
+          "caption": "The king steps aside.",
+          "audio": "bc73d17fa86d",
+          "move": "Kh1"
+        },
+        {
+          "caption": "Queen to g6.",
+          "audio": "589f501c8007",
+          "move": "Qg6"
+        },
+        {
+          "caption": "Another pawn falls. White was winning and converted on move fifty-four.",
+          "audio": "da810a9de0ad",
+          "move": "Rxa5"
+        },
+        {
+          "caption": "Both rooks went to c6. The first broke the structure. The second collected what was left.",
+          "audio": "474290191cba",
+          "focus": [
+            "c6",
+            "a5"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "40 · Who gets the initiative?",
+      "start": "40 · Who gets the initiative?",
+      "position": "Novik vs Dvoiris · Moscow 1992",
+      "pages": "147",
+      "frames": [
+        {
+          "reading": "Price the next threat",
+          "heading": "Price the next threat",
+          "kind": "Theory"
+        },
+        {
+          "caption": "Compare the obvious pawn capture with removing the knight first. Watch the e-file as well as d5.",
+          "audio": "a6ab04e1a59e",
+          "focus": [
+            "c5",
+            "d5",
+            "e5",
+            "e8"
+          ],
+          "lines": [
+            {
+              "title": "Take the pawn",
+              "frames": [
+                {
+                  "caption": "Pawn takes on c5.",
+                  "audio": "ece55a35fc8e",
+                  "move": "dxc5"
+                },
+                {
+                  "caption": "Pawn to e5.",
+                  "audio": "995bf47b8feb",
+                  "move": "e5"
+                },
+                {
+                  "caption": "Knight to d7.",
+                  "audio": "7a582b151e15",
+                  "move": "Nd7"
+                },
+                {
+                  "caption": "The knight attacks the queen with tempo. White gets the initiative.",
+                  "audio": "11d76512b0a5",
+                  "arrows": [
+                    "d5e7"
+                  ],
+                  "move": "Nd5"
+                }
+              ]
+            },
+            {
+              "title": "Exchange the knight first",
+              "frames": [
+                {
+                  "caption": "Bishop takes on c3.",
+                  "audio": "768e4765fc01",
+                  "move": "Bxc3"
+                },
+                {
+                  "caption": "Bishop takes on c3.",
+                  "audio": "768e4765fc01",
+                  "move": "Bxc3"
+                },
+                {
+                  "caption": "Pawn takes on c5.",
+                  "audio": "ece55a35fc8e",
+                  "move": "dxc5"
+                },
+                {
+                  "caption": "Pawn to e5.",
+                  "audio": "995bf47b8feb",
+                  "move": "e5"
+                },
+                {
+                  "caption": "Knight to d7.",
+                  "audio": "7a582b151e15",
+                  "move": "Nd7"
+                },
+                {
+                  "caption": "White is safe and can push the f-pawn next.",
+                  "audio": "2bbab50f33d9",
+                  "arrows": [
+                    "f4f5"
+                  ],
+                  "move": "O-O"
+                }
+              ]
+            },
+            {
+              "title": "Recapture with the rook",
+              "frames": [
+                {
+                  "caption": "Bishop takes on c3.",
+                  "audio": "768e4765fc01",
+                  "move": "Bxc3"
+                },
+                {
+                  "caption": "Rook takes on c3.",
+                  "audio": "3c390735a830",
+                  "move": "Rxc3"
+                },
+                {
+                  "caption": "Pawn takes on c5.",
+                  "audio": "ece55a35fc8e",
+                  "move": "dxc5"
+                },
+                {
+                  "caption": "Pawn to e5.",
+                  "audio": "995bf47b8feb",
+                  "move": "e5"
+                },
+                {
+                  "caption": "Knight to d7.",
+                  "audio": "7a582b151e15",
+                  "move": "Nd7"
+                },
+                {
+                  "caption": "The king castles.",
+                  "audio": "ee5ea9f3691a",
+                  "move": "O-O"
+                },
+                {
+                  "caption": "The king castles.",
+                  "audio": "ee5ea9f3691a",
+                  "move": "O-O"
+                },
+                {
+                  "caption": "The rook reaches the king quickly.",
+                  "audio": "eef9a29a5d89",
+                  "arrows": [
+                    "g3g7"
+                  ],
+                  "move": "Rg3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Get the king out of the center and prepare a rook move with tempo.",
+          "audio": "1b338d2dcfde",
+          "ask": "O-O",
+          "hint": "Castle on the kingside.",
+          "guide": "e8g8",
+          "hintAudio": "675652281c88"
+        },
+        {
+          "caption": "Black offers a piece to change who is attacking.",
+          "audio": "743ea7d178f1",
+          "move": "O-O"
+        },
+        {
+          "caption": "Pawn takes on d6.",
+          "audio": "dc751ee7ac88",
+          "move": "cxd6"
+        },
+        {
+          "caption": "The queen takes back.",
+          "audio": "9a2aba77ce8b",
+          "move": "Qxd6"
+        },
+        {
+          "caption": "The pawn forks queen and knight. Where should the queen go?",
+          "audio": "8cc0d4efed13",
+          "arrows": [
+            "e5d6",
+            "e5f6"
+          ],
+          "move": "e5"
+        },
+        {
+          "caption": "Save the queen and leave the e-file open. Retreat to the back rank.",
+          "audio": "119d4855c5b8",
+          "ask": "Qd8",
+          "hint": "Return the queen to its starting square.",
+          "guide": "d6d8",
+          "hintAudio": "b03337f96b43"
+        },
+        {
+          "caption": "The e-file is clear.",
+          "audio": "a3dedb1cb481",
+          "move": "Qd8"
+        },
+        {
+          "caption": "White accepts the piece.",
+          "audio": "d8b9d2d9f0b8",
+          "move": "exf6"
+        },
+        {
+          "caption": "The rook pins the queen against the king. Black’s moves come with threats.",
+          "audio": "c9fadeaf0aac",
+          "arrows": [
+            "e8e2",
+            "e2e1"
+          ],
+          "move": "Re8",
+          "lines": [
+            {
+              "title": "Block with the bishop",
+              "frames": [
+                {
+                  "caption": "Bishop to e3.",
+                  "audio": "48d7b05692e0",
+                  "move": "Be3"
+                },
+                {
+                  "caption": "Queen takes on f6.",
+                  "audio": "8d7cbb8cc349",
+                  "move": "Qxf6"
+                },
+                {
+                  "caption": "The king castles.",
+                  "audio": "ee5ea9f3691a",
+                  "move": "O-O"
+                },
+                {
+                  "caption": "The pin made it hard to consolidate. The rook takes the bishop.",
+                  "audio": "573703c39f21",
+                  "move": "Rxe3"
+                }
+              ]
+            },
+            {
+              "title": "Walk the king away",
+              "frames": [
+                {
+                  "caption": "Bishop to e3.",
+                  "audio": "48d7b05692e0",
+                  "move": "Be3"
+                },
+                {
+                  "caption": "Queen takes on f6.",
+                  "audio": "8d7cbb8cc349",
+                  "move": "Qxf6"
+                },
+                {
+                  "caption": "King to f1.",
+                  "audio": "3f020f35d596",
+                  "move": "Kf1"
+                },
+                {
+                  "caption": "The bishop joins in against the queen.",
+                  "audio": "ee2d54299a40",
+                  "arrows": [
+                    "g4e2"
+                  ],
+                  "move": "Bg4"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "White blocks with the knight instead.",
+          "audio": "413b79e98cf6",
+          "move": "Ne4"
+        },
+        {
+          "caption": "The bishop immediately attacks it.",
+          "audio": "24f375e624d6",
+          "arrows": [
+            "f5e4"
+          ],
+          "move": "Bf5",
+          "lines": [
+            {
+              "title": "Add a defender",
+              "frames": [
+                {
+                  "caption": "Rook to c4.",
+                  "audio": "b5ca76b8a022",
+                  "move": "Rc4"
+                },
+                {
+                  "caption": "The rook is challenged. White still has an uncastled king.",
+                  "audio": "39f67bc7c8ac",
+                  "move": "Rc8"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "In the game White took another bishop.",
+          "audio": "41fb07b97e94",
+          "move": "Bxa5"
+        },
+        {
+          "caption": "Black recaptures with check.",
+          "audio": "c823ee84ebb9",
+          "move": "Qxa5+"
+        },
+        {
+          "caption": "King to f2.",
+          "audio": "ec6bc149aa49",
+          "move": "Kf2"
+        },
+        {
+          "caption": "Another check. The king has to keep walking.",
+          "audio": "40429d374901",
+          "move": "Qb6+"
+        },
+        {
+          "caption": "King to g3.",
+          "audio": "a89aefabfb7d",
+          "move": "Kg3"
+        },
+        {
+          "caption": "Black removes the advanced pawn.",
+          "audio": "6cd1e2bb13f9",
+          "move": "gxf6"
+        },
+        {
+          "caption": "Black gave up a piece to take over the initiative. White never got a quiet turn to organize the extra material. The game ended in a draw.",
+          "audio": "35a653244056"
+        }
+      ],
+      "orientation": "black"
+    },
+    {
+      "title": "41 · A safe retreat?",
+      "start": "41 · A safe retreat?",
+      "position": "Judit Polgar vs Leko · Dortmund 1996",
+      "pages": "147",
+      "frames": [
+        {
+          "reading": "Choose the outcomes",
+          "heading": "Choose the outcomes",
+          "kind": "Theory"
+        },
+        {
+          "caption": "The rook on e4 attacks the bishop. Trace the diagonal from a4 to d1.",
+          "audio": "8d3b07dabc04",
+          "arrows": [
+            "e4a4",
+            "a4d1"
+          ],
+          "lines": [
+            {
+              "title": "Retreat",
+              "frames": [
+                {
+                  "caption": "This keeps the bishop, but White still has active heavy pieces. Compare forcing play against c2.",
+                  "audio": "327ea190a29d",
+                  "move": "Bc6"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Give up the queen if necessary. Start by attacking the rook on d1.",
+          "audio": "894bb8529419",
+          "ask": "Bxc2",
+          "hint": "Take the pawn on c2 with the bishop.",
+          "guide": "a4c2",
+          "hintAudio": "3f4bd6f9b919"
+        },
+        {
+          "caption": "The bishop attacks the rook and White has to decide which rook to move.",
+          "audio": "7fe84cc2a4b6",
+          "arrows": [
+            "c2d1"
+          ],
+          "move": "Bxc2",
+          "lines": [
+            {
+              "title": "Challenge the queen",
+              "frames": [
+                {
+                  "caption": "Rook to c4.",
+                  "audio": "b5ca76b8a022",
+                  "move": "Rc4"
+                },
+                {
+                  "caption": "Queen takes on c4.",
+                  "audio": "08d86c1ac2e3",
+                  "move": "Qxc4"
+                },
+                {
+                  "caption": "Bishop takes on c4.",
+                  "audio": "974fd71ce777",
+                  "move": "Bxc4"
+                },
+                {
+                  "caption": "The queen has gone for two rooks. Black can press with very little risk.",
+                  "audio": "57059ad21e0e",
+                  "move": "Bxd1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Polgar instead brings the attacked rook to c1. Black has a forcing reply.",
+          "audio": "8e217eaee2f3",
+          "move": "Rc1"
+        },
+        {
+          "caption": "Offer the b-rook on the first rank.",
+          "audio": "0eb2f3355966",
+          "ask": "Rb1",
+          "hint": "Go all the way down to b1.",
+          "guide": "b8b1",
+          "hintAudio": "6a3b7b848a64"
+        },
+        {
+          "caption": "The rook attacks c1. Watch the bishop on c2 when the rook moves.",
+          "audio": "29617f11a3cd",
+          "move": "Rb1",
+          "lines": [
+            {
+              "title": "Accept the rook",
+              "frames": [
+                {
+                  "caption": "Rook takes on b1.",
+                  "audio": "3ef940e0e48f",
+                  "move": "Rxb1"
+                },
+                {
+                  "caption": "The bishop forks the rooks on e4 and b1.",
+                  "audio": "400ff22f5872",
+                  "arrows": [
+                    "d3b1",
+                    "d3e4"
+                  ],
+                  "move": "Bxd3"
+                }
+              ]
+            },
+            {
+              "title": "Attack the queen instead",
+              "frames": [
+                {
+                  "caption": "Rook to c4.",
+                  "audio": "b5ca76b8a022",
+                  "move": "Rc4"
+                },
+                {
+                  "caption": "Queen to d8.",
+                  "audio": "bf8dea2ecf82",
+                  "move": "Qd8"
+                },
+                {
+                  "caption": "Queen takes on d8.",
+                  "audio": "86dfe8b1573f",
+                  "move": "Qxd8"
+                },
+                {
+                  "caption": "Rook takes on d8.",
+                  "audio": "1bdd1604381b",
+                  "move": "Rxd8"
+                },
+                {
+                  "caption": "Rook takes on b1.",
+                  "audio": "3ef940e0e48f",
+                  "move": "Rxb1"
+                },
+                {
+                  "caption": "Bishop takes on b1.",
+                  "audio": "05de2a19c3b7",
+                  "move": "Bxb1"
+                },
+                {
+                  "caption": "Bishop takes on b1.",
+                  "audio": "05de2a19c3b7",
+                  "move": "Bxb1"
+                },
+                {
+                  "caption": "The last rook enters with check and attacks the bishop.",
+                  "audio": "a302eb1ff8aa",
+                  "arrows": [
+                    "d1b1"
+                  ],
+                  "move": "Rd1+"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "White saves the e-rook by putting it on e1. The queen on c7 is under attack.",
+          "audio": "04d42b2954b2",
+          "move": "Ree1"
+        },
+        {
+          "caption": "Ignore the queen. Remove the bishop that can join an attack on your king.",
+          "audio": "ed0e566634ea",
+          "ask": "Bxd3",
+          "hint": "Capture on d3 with the bishop.",
+          "guide": "c2d3",
+          "hintAudio": "01924b475886"
+        },
+        {
+          "caption": "The bishop takes on d3, leaving the rook on b1 ready to capture with check.",
+          "audio": "a580dfe2c6a6",
+          "move": "Bxd3"
+        },
+        {
+          "caption": "White takes the queen.",
+          "audio": "78f02c2fc8b3",
+          "move": "Rxc7"
+        },
+        {
+          "caption": "The rook takes with check. Black has a rook, bishop and extra pawn for the queen, with all the pawns on one wing.",
+          "audio": "5f6a0d7f9045",
+          "move": "Rxe1+"
+        },
+        {
+          "caption": "Black could play on for a win without much risk. Polgar held the draw fifteen moves later. That is the defensive value of narrowing the outcomes.",
+          "audio": "f62f953a4719"
+        }
+      ],
+      "orientation": "black"
+    }
+  ],
+  "baseFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "sections": [
+    {
+      "title": "What would White welcome?",
+      "steps": [
+        {
+          "title": "What would White welcome?",
+          "text": "Only Black has realistic winning chances, but White can still draw. Before looking for a check, identify the move that would make White’s next several decisions much easier.",
+          "slideAudio": [
+            "c286807f5f52"
+          ]
+        },
+        {
+          "title": "38 · Deny the escape",
+          "text": "Only Black has realistic winning chances, but White can still draw. Before looking for a check, identify the move that would make White’s next several decisions much easier.",
+          "quiz": {
+            "solution": "Ka8",
+            "hint": "Step off the long diagonal into the corner.",
+            "praise": "A single king step leaves White with a difficult choice. The queen can no longer come to g3 with tempo."
+          },
+          "fen": "1k1r1r2/1p4pp/p7/8/6P1/3PQ3/P3RP1q/5KR1 b - - 1 27"
+        }
+      ]
+    },
+    {
+      "title": "What does the exchange buy?",
+      "steps": [
+        {
+          "title": "What does the exchange buy?",
+          "text": "White could keep every piece and continue looking for a plan. Look instead for a small investment that damages the queenside and opens light squares. Which side would have to calculate more afterward?",
+          "slideAudio": [
+            "c491c0546a25"
+          ]
+        },
+        {
+          "title": "39 · Buy easy moves",
+          "text": "White could keep every piece and continue looking for a plan. Look instead for a small investment that damages the queenside and opens light squares. Which side would have to calculate more afterward?",
+          "quiz": {
+            "solution": "Rxc6",
+            "hint": "Sacrifice the forward rook on c6.",
+            "praise": "The rook removes the knight."
+          },
+          "fen": "5rk1/1ppqr1p1/n1n4p/p4b2/3p4/PP1P1NP1/1QRN1P1P/2R2BK1 w - - 4 31"
+        }
+      ]
+    },
+    {
+      "title": "Price the next threat",
+      "steps": [
+        {
+          "title": "Price the next threat",
+          "text": "White has just pushed to c5. Taking it gives White a strong central advance. Can you find a way to make White answer threats instead, even if it costs a piece?",
+          "slideAudio": [
+            "4ffcd5f925de"
+          ]
+        },
+        {
+          "title": "40 · Who gets the initiative?",
+          "text": "White has just pushed to c5. Taking it gives White a strong central advance. Can you find a way to make White answer threats instead, even if it costs a piece?",
+          "quiz": {
+            "solution": "O-O",
+            "hint": "Castle on the kingside.",
+            "praise": "Black offers a piece to change who is attacking."
+          },
+          "fen": "r1b1k2r/pp2qppp/3p1n2/b1P5/4PP2/2N5/PP1BQ1BP/2R1K2R b Kkq - 0 17"
+        }
+      ]
+    },
+    {
+      "title": "Choose the outcomes",
+      "steps": [
+        {
+          "title": "Choose the outcomes",
+          "text": "The bishop is attacked. A retreat to c6 looks playable. Before accepting that solution, see whether a capture can leave Black with winning chances and very little danger of losing.",
+          "slideAudio": [
+            "a5d9f2e68ed5"
+          ]
+        },
+        {
+          "title": "41 · A safe retreat?",
+          "text": "The bishop is attacked. A retreat to c6 looks playable. Before accepting that solution, see whether a capture can leave Black with winning chances and very little danger of losing.",
+          "quiz": {
+            "solution": "Bxc2",
+            "hint": "Take the pawn on c2 with the bishop.",
+            "praise": "The bishop attacks the rook and White has to decide which rook to move."
+          },
+          "fen": "1r2r1k1/2q2pp1/4p1p1/6Q1/b3R2P/3B4/2P2PP1/3R2K1 b - - 1 32"
+        }
+      ]
+    }
+  ]
+}

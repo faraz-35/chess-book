@@ -386,6 +386,78 @@
       "note": "6 steps · 3 quizzes",
       "status": "done",
       "updated": "2026-12-18"
+    },
+    {
+      "id": "7.1",
+      "chapter": "Easier",
+      "title": "Easier",
+      "attempts": 0,
+      "note": "8 steps · 4 quizzes",
+      "status": "done",
+      "updated": "2026-12-18"
+    },
+    {
+      "id": "7.2",
+      "chapter": "Easier",
+      "title": "Work Load",
+      "attempts": 0,
+      "note": "6 steps · 3 quizzes",
+      "status": "done",
+      "updated": "2026-12-18"
+    },
+    {
+      "id": "7.3",
+      "chapter": "Easier",
+      "title": "Work Load · The Championship Clock",
+      "attempts": 0,
+      "note": "6 steps · 3 quizzes",
+      "status": "done",
+      "updated": "2026-12-18"
+    },
+    {
+      "id": "7.4",
+      "chapter": "Easier",
+      "title": "Easiness Equation",
+      "attempts": 0,
+      "note": "6 steps · 3 quizzes",
+      "status": "done",
+      "updated": "2026-12-18"
+    },
+    {
+      "id": "7.5",
+      "chapter": "Easier",
+      "title": "Easiness Equation · The Endgame",
+      "attempts": 0,
+      "note": "6 steps · 3 quizzes",
+      "status": "done",
+      "updated": "2026-12-18"
+    },
+    {
+      "id": "7.6",
+      "chapter": "Easier",
+      "title": "Reducing Three Results to Two",
+      "attempts": 0,
+      "note": "6 steps · 3 quizzes",
+      "status": "done",
+      "updated": "2026-12-18"
+    },
+    {
+      "id": "7.7",
+      "chapter": "Easier",
+      "title": "Reducing Three Results to Two · Defense",
+      "attempts": 0,
+      "note": "5 steps · 2 quizzes",
+      "status": "done",
+      "updated": "2026-12-18"
+    },
+    {
+      "id": "7.8",
+      "chapter": "Easier",
+      "title": "Quiz · 38–41",
+      "attempts": 0,
+      "note": "8 steps · 4 quizzes",
+      "status": "done",
+      "updated": "2026-12-18"
     }
   ]
 }

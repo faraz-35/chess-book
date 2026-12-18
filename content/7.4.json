@@ -1,0 +1,821 @@
+{
+  "book": "What It Takes to Become a Chess Master",
+  "author": "Andrew Soltis",
+  "chapter": "Chapter 7 · Easier",
+  "section": "7.4 — Easiness Equation",
+  "visualTopics": [
+    {
+      "title": "Many ways to win",
+      "start": "Many ways to win",
+      "position": "Two bishops · illustrative study",
+      "pages": "138–139",
+      "frames": [
+        {
+          "reading": "Easiness Equation",
+          "heading": "Easiness Equation",
+          "kind": "Theory"
+        },
+        {
+          "caption": "Here White has twenty-seven legal moves. Try a short mating route first.",
+          "audio": "0e7396315691",
+          "focus": [
+            "e3",
+            "g2",
+            "h8"
+          ],
+          "lines": [
+            {
+              "title": "A quicker finish",
+              "frames": [
+                {
+                  "caption": "Bishop to e4.",
+                  "audio": "52c9a8f73b54",
+                  "move": "Be4"
+                },
+                {
+                  "caption": "King to g8.",
+                  "audio": "f63e06399ca1",
+                  "move": "Kg8"
+                },
+                {
+                  "caption": "Bishop to c5.",
+                  "audio": "d9c22c513c3d",
+                  "move": "Bc5"
+                },
+                {
+                  "caption": "King to h8.",
+                  "audio": "bea2382beea1",
+                  "move": "Kh8"
+                },
+                {
+                  "caption": "King to g6.",
+                  "audio": "df4842d3eed5",
+                  "move": "Kg6"
+                },
+                {
+                  "caption": "King to g8.",
+                  "audio": "f63e06399ca1",
+                  "move": "Kg8"
+                },
+                {
+                  "caption": "Bishop to d5, check.",
+                  "audio": "237e9ce6206d",
+                  "move": "Bd5+"
+                },
+                {
+                  "caption": "King to h8.",
+                  "audio": "bea2382beea1",
+                  "move": "Kh8"
+                },
+                {
+                  "caption": "The king seals the seventh rank and the bishops cover the two diagonals.",
+                  "audio": "6cc14c173598",
+                  "arrows": [
+                    "d4h8",
+                    "d5g8"
+                  ],
+                  "move": "Bd4#"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Now try the book’s bishop move in this practice position.",
+          "audio": "510361bafe23",
+          "ask": "Bh3",
+          "hint": "Move the bishop from g2 to h3.",
+          "guide": "g2h3",
+          "hintAudio": "3e816a0fb367"
+        },
+        {
+          "caption": "This also wins. We can afford an extra turn.",
+          "audio": "288ef213b9bc",
+          "move": "Bh3",
+          "kind": "Analysis"
+        },
+        {
+          "caption": "King to g8.",
+          "audio": "f63e06399ca1",
+          "move": "Kg8",
+          "kind": "Analysis"
+        },
+        {
+          "caption": "The bishop takes away g7.",
+          "audio": "ddffef9260b7",
+          "move": "Bh6",
+          "kind": "Analysis"
+        },
+        {
+          "caption": "King to h7.",
+          "audio": "43cd96192d1b",
+          "move": "Kh7",
+          "kind": "Analysis"
+        },
+        {
+          "caption": "The king makes room for the next approach.",
+          "audio": "1463691b29fd",
+          "move": "Kg5",
+          "kind": "Analysis"
+        },
+        {
+          "caption": "King to g8.",
+          "audio": "f63e06399ca1",
+          "move": "Kg8",
+          "kind": "Analysis"
+        },
+        {
+          "caption": "Now the king covers the escape squares.",
+          "audio": "9defe09718c7",
+          "arrows": [
+            "g6h7",
+            "g6f7"
+          ],
+          "move": "Kg6",
+          "kind": "Analysis"
+        },
+        {
+          "caption": "The king is back in the corner.",
+          "audio": "c449eb5121f2",
+          "move": "Kh8",
+          "kind": "Analysis"
+        },
+        {
+          "caption": "Now be precise. Give check with the bishop on h6.",
+          "audio": "05fb538553e0",
+          "ask": "Bg7+",
+          "hint": "Play to g7 with check.",
+          "guide": "h6g7",
+          "hintAudio": "53c8422ecb77"
+        },
+        {
+          "caption": "The king has only one move.",
+          "audio": "82f0679fb641",
+          "move": "Bg7+",
+          "kind": "Analysis"
+        },
+        {
+          "caption": "King to g8.",
+          "audio": "f63e06399ca1",
+          "move": "Kg8",
+          "kind": "Analysis"
+        },
+        {
+          "caption": "The other bishop takes the last diagonal.",
+          "audio": "adc492ba8937",
+          "arrows": [
+            "e6g8",
+            "g7h8"
+          ],
+          "move": "Be6#",
+          "kind": "Analysis"
+        },
+        {
+          "caption": "A large number of good moves can make the choice easy. When several moves look good, the computer’s favorite may lead into complications you cannot handle in the time left. That is when ease of play matters most.",
+          "audio": "4bbc22598bbd"
+        }
+      ]
+    },
+    {
+      "title": "Postpone the recapture",
+      "start": "Postpone the recapture",
+      "position": "Cao Sang vs Almasi · Hévíz 2003",
+      "pages": "139–140",
+      "frames": [
+        {
+          "reading": "The human cost of a winning line",
+          "heading": "The human cost of a winning line",
+          "kind": "Theory"
+        },
+        {
+          "caption": "One route takes on b3 immediately. Look what White can do with the bishop.",
+          "audio": "6da0a9045b1a",
+          "arrows": [
+            "c4b3",
+            "b4f8"
+          ],
+          "lines": [
+            {
+              "title": "Recapture the bishop",
+              "frames": [
+                {
+                  "caption": "Pawn takes on b3.",
+                  "audio": "3e7b883857eb",
+                  "move": "cxb3"
+                },
+                {
+                  "caption": "Bishop takes on f8.",
+                  "audio": "75e7e94bf57f",
+                  "move": "Bxf8"
+                },
+                {
+                  "caption": "Rook takes on f8.",
+                  "audio": "75b1e693926d",
+                  "move": "Rxf8"
+                },
+                {
+                  "caption": "The queen joins the fight and the outcome is still hard to judge.",
+                  "audio": "df605b93314c",
+                  "arrows": [
+                    "b4b5"
+                  ],
+                  "move": "Qb4"
+                }
+              ]
+            },
+            {
+              "title": "Keep taking pawns",
+              "frames": [
+                {
+                  "caption": "Pawn takes on b3.",
+                  "audio": "3e7b883857eb",
+                  "move": "cxb3"
+                },
+                {
+                  "caption": "Bishop takes on f8.",
+                  "audio": "75e7e94bf57f",
+                  "move": "Bxf8"
+                },
+                {
+                  "caption": "Pawn takes on c2.",
+                  "audio": "ea94f2e149b0",
+                  "move": "bxc2"
+                },
+                {
+                  "caption": "The bishop comes all the way back to b4. The bishop has escaped and White can still fight.",
+                  "audio": "0fb88770870f",
+                  "focus": [
+                    "b4",
+                    "c2"
+                  ],
+                  "move": "Bb4"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Push the c-pawn with check instead of taking.",
+          "audio": "fe8b2386831e",
+          "ask": "c3+",
+          "hint": "Advance to c3.",
+          "guide": "c4c3",
+          "hintAudio": "c919ad306528"
+        },
+        {
+          "caption": "The bishop can be given up. What happens if the king runs instead?",
+          "audio": "d81a005bc3a2",
+          "move": "c3+",
+          "lines": [
+            {
+              "title": "Run toward a3",
+              "frames": [
+                {
+                  "caption": "King to a3.",
+                  "audio": "5f723b298206",
+                  "move": "Ka3"
+                },
+                {
+                  "caption": "The rook comes down the open file with mate.",
+                  "audio": "fefeb58e1c8f",
+                  "arrows": [
+                    "a5a3"
+                  ],
+                  "move": "Rxa5#"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "White planned this sacrifice. Look at the result of accepting.",
+          "audio": "99209e051c92",
+          "move": "Bxc3",
+          "lines": [
+            {
+              "title": "Take the piece",
+              "frames": [
+                {
+                  "caption": "Pawn takes on c3, check.",
+                  "audio": "bf538381bcf6",
+                  "move": "dxc3+"
+                },
+                {
+                  "caption": "An extra piece for three pawns favors Black. The queens are still on and conversion will take work.",
+                  "audio": "571a790c5d2a",
+                  "move": "Qxc3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Keep the pawn on d4. Bring a rook behind the bishop instead.",
+          "audio": "7d49fe5d3531",
+          "ask": "Rc8",
+          "hint": "Move the b8 rook to c8.",
+          "guide": "b8c8",
+          "hintAudio": "a84ff46d4287"
+        },
+        {
+          "caption": "If the bishop moves, the rook can smash through on c2.",
+          "audio": "144c6f5c4cca",
+          "arrows": [
+            "c8c2"
+          ],
+          "move": "Rc8",
+          "lines": [
+            {
+              "title": "Retreat to d2",
+              "frames": [
+                {
+                  "caption": "Bishop to d2.",
+                  "audio": "8af21031116b",
+                  "move": "Bd2"
+                },
+                {
+                  "caption": "Rook takes on c2, check.",
+                  "audio": "d88cf467167b",
+                  "move": "Rxc2+"
+                },
+                {
+                  "caption": "King takes on c2.",
+                  "audio": "115198d9904a",
+                  "move": "Kxc2"
+                },
+                {
+                  "caption": "Queen takes on b3, check.",
+                  "audio": "5ba17cd2e109",
+                  "move": "Qxb3+"
+                },
+                {
+                  "caption": "King to c1.",
+                  "audio": "4bc0b82a082f",
+                  "move": "Kc1"
+                },
+                {
+                  "caption": "The second rook lands on the open file with check.",
+                  "audio": "03c284592157",
+                  "move": "Rc8+"
+                }
+              ]
+            },
+            {
+              "title": "Retreat to b4",
+              "frames": [
+                {
+                  "caption": "Bishop to b4.",
+                  "audio": "ee68c6dedd88",
+                  "move": "Bb4"
+                },
+                {
+                  "caption": "Rook takes on c2, check.",
+                  "audio": "d88cf467167b",
+                  "move": "Rxc2+"
+                },
+                {
+                  "caption": "King takes on c2.",
+                  "audio": "115198d9904a",
+                  "move": "Kxc2"
+                },
+                {
+                  "caption": "Queen takes on b3, check.",
+                  "audio": "5ba17cd2e109",
+                  "move": "Qxb3+"
+                },
+                {
+                  "caption": "King to d2.",
+                  "audio": "7216392d5aeb",
+                  "move": "Kd2"
+                },
+                {
+                  "caption": "The bishop falls with check. The king is still exposed.",
+                  "audio": "f812633a35c0",
+                  "move": "Bxb4+"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Cao takes on d4 instead. Black can now take with the e-pawn or play a rook check.",
+          "audio": "1d773a324a76",
+          "move": "Bxd4"
+        },
+        {
+          "caption": "The rook on c8 offers a tempting queen win. Before you take it, count what White gets in return.",
+          "audio": "374235af41aa",
+          "focus": [
+            "c2",
+            "b3",
+            "e1"
+          ]
+        }
+      ],
+      "orientation": "black"
+    },
+    {
+      "title": "Turn down a queen",
+      "start": "Turn down a queen",
+      "position": "Cao Sang vs Almasi · Hévíz 2003",
+      "pages": "140–141",
+      "frames": [
+        {
+          "reading": "Calculate the one reply that matters",
+          "heading": "Calculate the one reply that matters",
+          "kind": "Theory"
+        },
+        {
+          "caption": "The bishop took on d4. Black can hunt the queen or recapture with a pawn.",
+          "audio": "d106c99e9e04",
+          "focus": [
+            "c2",
+            "d4"
+          ]
+        },
+        {
+          "caption": "Which continuation would you rather play with little time left?",
+          "audio": "706fb10d2e4a",
+          "hint": "Capture from e5 toward the center.",
+          "hintAudio": "ecb426d84dd5",
+          "arrows": [
+            "e5d4",
+            "c8c2+"
+          ],
+          "guide": "e5d4 c8c2+",
+          "choices": [
+            {
+              "label": "Keep attacking",
+              "compare": {
+                "caption": "Now recapture on d4, keeping both rooks.",
+                "audio": "e00165868f02"
+              },
+              "frames": [
+                {
+                  "caption": "Now only one immediate capture needs close inspection. The knight can take on d4.",
+                  "audio": "ffbb4f6a354a",
+                  "move": "exd4",
+                  "lines": [
+                    {
+                      "title": "The knight captures",
+                      "frames": [
+                        {
+                          "caption": "Knight takes on d4.",
+                          "audio": "b6abfc9ee238",
+                          "move": "Nxd4"
+                        },
+                        {
+                          "caption": "Queen to e5.",
+                          "audio": "951520f02fc6",
+                          "move": "Qe5"
+                        },
+                        {
+                          "caption": "Queen to e3.",
+                          "audio": "6da9b5f701ed",
+                          "move": "Qe3"
+                        },
+                        {
+                          "caption": "Bishop to c5.",
+                          "audio": "d9c22c513c3d",
+                          "move": "Bc5"
+                        },
+                        {
+                          "caption": "Pawn to c3.",
+                          "audio": "38a7ae21e8c9",
+                          "move": "c3"
+                        },
+                        {
+                          "caption": "The pawn tears at the defense of d4. The diagonal leads to the king.",
+                          "audio": "c7888ad458e1",
+                          "arrows": [
+                            "b4c3",
+                            "e5b2"
+                          ],
+                          "move": "b4"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "caption": "The queen steps aside instead.",
+                  "audio": "211a58be41ce",
+                  "move": "Qd2"
+                },
+                {
+                  "caption": "The queen joins the attack.",
+                  "audio": "28fba79bd1e7",
+                  "move": "Qe5"
+                },
+                {
+                  "caption": "Pawn to b4.",
+                  "audio": "45d83dcaa1b5",
+                  "move": "b4"
+                },
+                {
+                  "caption": "The rook invades beside the king.",
+                  "audio": "49e301c1a743",
+                  "arrows": [
+                    "c3b3"
+                  ],
+                  "move": "Rc3"
+                },
+                {
+                  "caption": "Pawn to f4.",
+                  "audio": "f8650bafc8bd",
+                  "move": "f4"
+                },
+                {
+                  "caption": "The queen supports the rook on the open file.",
+                  "audio": "387dd07af419",
+                  "move": "Qc7"
+                },
+                {
+                  "caption": "The second rook has a clear route to c8.",
+                  "audio": "4b9256177333",
+                  "move": "Qf2",
+                  "lines": [
+                    {
+                      "title": "The direct finish",
+                      "frames": [
+                        {
+                          "caption": "Doubling immediately keeps all the pressure on c2.",
+                          "audio": "dca715040eac",
+                          "arrows": [
+                            "c8c3",
+                            "c3c2"
+                          ],
+                          "move": "Rc8"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "caption": "In the recorded game the king stepped away first.",
+                  "audio": "e3d2c8d092c7",
+                  "move": "Ke8"
+                },
+                {
+                  "caption": "Rook to c1.",
+                  "audio": "4d5c3b1c3fe8",
+                  "move": "Rhc1"
+                },
+                {
+                  "caption": "Now the second rook arrives.",
+                  "audio": "dbf39c1833bd",
+                  "move": "Rc8"
+                },
+                {
+                  "caption": "Pawn to e5.",
+                  "audio": "995bf47b8feb",
+                  "move": "e5"
+                },
+                {
+                  "caption": "Black opens another line.",
+                  "audio": "b78aafe967b3",
+                  "move": "Bxb4"
+                },
+                {
+                  "caption": "Pawn takes on f6.",
+                  "audio": "9ac7894c2996",
+                  "move": "exf6"
+                },
+                {
+                  "caption": "Pawn takes on f6.",
+                  "audio": "9ac7894c2996",
+                  "move": "gxf6"
+                },
+                {
+                  "caption": "Knight takes on d4.",
+                  "audio": "b6abfc9ee238",
+                  "move": "Nxd4"
+                },
+                {
+                  "caption": "Queen to c5.",
+                  "audio": "60f008d12ee6",
+                  "move": "Qc5"
+                },
+                {
+                  "caption": "King to b1.",
+                  "audio": "c6707611ae07",
+                  "move": "Kb1"
+                },
+                {
+                  "caption": "The final rook check ended the game.",
+                  "audio": "81bc9d732883",
+                  "move": "Rb3+"
+                },
+                {
+                  "caption": "Twice Black refused a tempting capture. First he added a rook to the attack. Then he kept it there.",
+                  "audio": "fd10749a936c"
+                }
+              ]
+            },
+            {
+              "label": "Win the queen",
+              "compare": {
+                "caption": "Try the rook sacrifice and count the defenders after the queen falls.",
+                "audio": "fae1989293e8"
+              },
+              "frames": [
+                {
+                  "caption": "Rook takes on c2, check.",
+                  "audio": "d88cf467167b",
+                  "move": "Rxc2+"
+                },
+                {
+                  "caption": "King takes on c2.",
+                  "audio": "115198d9904a",
+                  "move": "Kxc2"
+                },
+                {
+                  "caption": "Queen takes on b3, check.",
+                  "audio": "5ba17cd2e109",
+                  "move": "Qxb3+"
+                },
+                {
+                  "caption": "King to d2.",
+                  "audio": "7216392d5aeb",
+                  "move": "Kd2"
+                },
+                {
+                  "caption": "Bishop to b4, check.",
+                  "audio": "f17b9af16dcd",
+                  "move": "Bb4+"
+                },
+                {
+                  "caption": "King to e3.",
+                  "audio": "ba9880352435",
+                  "move": "Ke3"
+                },
+                {
+                  "caption": "Bishop takes on e1.",
+                  "audio": "aeb328cc1420",
+                  "move": "Bxe1"
+                },
+                {
+                  "caption": "Rook takes on e1.",
+                  "audio": "01b3ca0c162b",
+                  "move": "Rhxe1"
+                },
+                {
+                  "caption": "Pawn takes on d4, check.",
+                  "audio": "c0f8c740dfc0",
+                  "move": "exd4+"
+                },
+                {
+                  "caption": "Knight takes on d4.",
+                  "audio": "b6abfc9ee238",
+                  "move": "Nxd4"
+                },
+                {
+                  "caption": "Queen to b4.",
+                  "audio": "384b506c9bfa",
+                  "move": "Qb4"
+                },
+                {
+                  "caption": "Rook to b1.",
+                  "audio": "e55712d6496d",
+                  "move": "Reb1"
+                },
+                {
+                  "caption": "Queen to c5.",
+                  "audio": "60f008d12ee6",
+                  "move": "Qc5"
+                },
+                {
+                  "caption": "Rook takes on b5.",
+                  "audio": "cf5442bc2b93",
+                  "move": "Rxb5"
+                },
+                {
+                  "caption": "White has active pieces and the king has survived. Black must still find a way through.",
+                  "audio": "5085788a619e",
+                  "move": "Qc3"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "orientation": "black"
+    }
+  ],
+  "baseFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "sections": [
+    {
+      "title": "Easiness Equation",
+      "steps": [
+        {
+          "title": "Easiness Equation",
+          "text": "A king running from check may have just one legal move and still be lost. At the other extreme, the book gives a position with at least eighteen good moves. Its database favored the bishop move to h3. Finding the fastest win mattered very little.\n\nThe original diagram was missing from the available text. This two-bishop study illustrates the same choice. Compare two winning routes, then notice when precision starts to matter.",
+          "slideAudio": [
+            "bae214266cd5",
+            "aecc47c7f89a"
+          ]
+        },
+        {
+          "title": "Many ways to win",
+          "text": "A king running from check may have just one legal move and still be lost. At the other extreme, the book gives a position with at least eighteen good moves. Its database favored the bishop move to h3. Finding the fastest win mattered very little.",
+          "fen": "7k/8/5K2/8/8/4B3/6B1/8 w - - 0 1",
+          "quiz": {
+            "solution": "Bh3",
+            "hint": "Move the bishop from g2 to h3.",
+            "praise": "This also wins. We can afford an extra turn."
+          }
+        }
+      ]
+    },
+    {
+      "title": "The human cost of a winning line",
+      "steps": [
+        {
+          "title": "The human cost of a winning line",
+          "text": "Black gave up a pawn to get at the king. Winning a piece back sounds ideal. Before you settle for that, imagine playing the resulting position against three pawns.",
+          "slideAudio": [
+            "b26d09054d74"
+          ]
+        },
+        {
+          "title": "Postpone the recapture",
+          "text": "Black gave up a pawn to get at the king. Winning a piece back sounds ideal. Before you settle for that, imagine playing the resulting position against three pawns.",
+          "quiz": {
+            "solution": "c3+",
+            "hint": "Advance to c3.",
+            "praise": "The bishop can be given up. What happens if the king runs instead?"
+          },
+          "fen": "rr3b2/3k1bp1/4qp1p/Pp2pN1P/1BppP1P1/1P1P4/1KP2P2/R3Q2R b - - 1 30"
+        }
+      ]
+    },
+    {
+      "title": "Calculate the one reply that matters",
+      "steps": [
+        {
+          "title": "Calculate the one reply that matters",
+          "text": "A forcing sequence can end in a position that still needs careful handling. Compare the capture that wins a queen with the one that keeps the attack going.",
+          "slideAudio": [
+            "8d124a27659c"
+          ]
+        },
+        {
+          "title": "Turn down a queen",
+          "text": "A forcing sequence can end in a position that still needs careful handling. Compare the capture that wins a queen with the one that keeps the attack going.",
+          "quiz": {
+            "solution": "exd4",
+            "hint": "Capture from e5 toward the center.",
+            "praise": "Twice Black refused a tempting capture. First he added a rook to the attack. Then he kept it there.",
+            "variations": [
+              {
+                "moves": [
+                  "exd4",
+                  "Qd2",
+                  "Qe5",
+                  "b4",
+                  "Rc3",
+                  "f4",
+                  "Qc7",
+                  "Qf2",
+                  "Ke8",
+                  "Rhc1",
+                  "Rc8",
+                  "e5",
+                  "Bxb4",
+                  "exf6",
+                  "gxf6",
+                  "Nxd4",
+                  "Qc5",
+                  "Kb1",
+                  "Rb3+"
+                ],
+                "feedback": "Twice Black refused a tempting capture. First he added a rook to the attack. Then he kept it there."
+              },
+              {
+                "moves": [
+                  "Rxc2+",
+                  "Kxc2",
+                  "Qxb3+",
+                  "Kd2",
+                  "Bb4+",
+                  "Ke3",
+                  "Bxe1",
+                  "Rhxe1",
+                  "exd4+",
+                  "Nxd4",
+                  "Qb4",
+                  "Reb1",
+                  "Qc5",
+                  "Rxb5",
+                  "Qc3"
+                ],
+                "feedback": "White has active pieces and the king has survived. Black must still find a way through."
+              }
+            ]
+          },
+          "fen": "r1r2b2/3k1bp1/4qp1p/Pp2pN1P/3BP1P1/1P1P4/1KP2P2/R3Q2R b - - 0 32"
+        }
+      ]
+    }
+  ]
+}

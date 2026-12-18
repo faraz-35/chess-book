@@ -572,6 +572,111 @@
         "37 · Before you collect"
       ],
       "pages": "130–131"
+    },
+    {
+      "id": "7.1",
+      "chapter": "Chapter 7 · Easier",
+      "section": "7.1 — Easier",
+      "file": "content/7.1.json",
+      "steps": 8,
+      "topics": [
+        "A pawn for room",
+        "Defend d7 or get active?",
+        "Let the rook go?",
+        "Clear the g-file"
+      ],
+      "pages": "132–134"
+    },
+    {
+      "id": "7.2",
+      "chapter": "Chapter 7 · Easier",
+      "section": "7.2 — Work Load",
+      "file": "content/7.2.json",
+      "steps": 6,
+      "topics": [
+        "Fix a square for the knight",
+        "Keep the pair or give check?",
+        "A file with two entrances"
+      ],
+      "pages": "134–137"
+    },
+    {
+      "id": "7.3",
+      "chapter": "Chapter 7 · Easier",
+      "section": "7.3 — Work Load · The Championship Clock",
+      "file": "content/7.3.json",
+      "steps": 6,
+      "topics": [
+        "Thirty-four minutes well spent",
+        "Put the hard choices on Black",
+        "The four-minute retreat"
+      ],
+      "pages": "137–138"
+    },
+    {
+      "id": "7.4",
+      "chapter": "Chapter 7 · Easier",
+      "section": "7.4 — Easiness Equation",
+      "file": "content/7.4.json",
+      "steps": 6,
+      "topics": [
+        "Many ways to win",
+        "Postpone the recapture",
+        "Turn down a queen"
+      ],
+      "pages": "138–141"
+    },
+    {
+      "id": "7.5",
+      "chapter": "Chapter 7 · Easier",
+      "section": "7.5 — Easiness Equation · The Endgame",
+      "file": "content/7.5.json",
+      "steps": 6,
+      "topics": [
+        "The deterrent fails",
+        "Which advantage travels better?",
+        "Activate both rooks"
+      ],
+      "pages": "141–142"
+    },
+    {
+      "id": "7.6",
+      "chapter": "Chapter 7 · Easier",
+      "section": "7.6 — Reducing Three Results to Two",
+      "file": "content/7.6.json",
+      "steps": 6,
+      "topics": [
+        "Whose two results?",
+        "Give up the queen to remove danger",
+        "Fork the rooks or force a trade?"
+      ],
+      "pages": "142–145"
+    },
+    {
+      "id": "7.7",
+      "chapter": "Chapter 7 · Easier",
+      "section": "7.7 — Reducing Three Results to Two · Defense",
+      "file": "content/7.7.json",
+      "steps": 5,
+      "topics": [
+        "How dangerous is the check?",
+        "Turn attackers into targets"
+      ],
+      "pages": "145–146"
+    },
+    {
+      "id": "7.8",
+      "chapter": "Chapter 7 · Easier",
+      "section": "7.8 — Quiz · 38–41",
+      "file": "content/7.8.json",
+      "steps": 8,
+      "topics": [
+        "38 · Deny the escape",
+        "39 · Buy easy moves",
+        "40 · Who gets the initiative?",
+        "41 · A safe retreat?"
+      ],
+      "pages": "146–147"
     }
   ]
 }

@@ -22,7 +22,7 @@ it in chess.js before it ships.
   choice plays first, then the board resets to show the other line.
 - Tap a square name in a caption to locate it. The timeline and arrow keys
   let you revisit individual positions. Muting switches to timed captions.
-- All 43 sections in chapters 1–6 open the same player.
+- All 51 sections in chapters 1–7 open the same player.
   The original step data still supplies positions, quizzes and memory questions.
   Sections without visual topics retain the basic reader fallback.
 
@@ -129,12 +129,28 @@ including the six quizzes. Four comparisons let you try either move first.
 | 6.6 When the Plan Outweighs the Ranking | 127–129 | Can the king win in an opposite-colored bishop ending? |
 | 6.7–6.8 Quiz | 129–131 | Apply the ideas in positions 32–37 |
 
+## Chapter 7 · Easier
+
+The [chapter guide](docs/chapter-7.md) lists 39 decisions and 69 variations
+across 25 narrated lessons. An original study illustrates the missing page 139 diagram.
+
+| Section | Pages | Decision |
+| --- | --- | --- |
+| 7.1 Easier | 132–134 | Attack now or regroup the knight? |
+| 7.2 Work Load | 134–137 | Who has to find more precise moves? |
+| 7.3 Work Load · The Championship Clock | 137–138 | What can you calculate in the time left? |
+| 7.4 Easiness Equation | 138–141 | How many moves keep the advantage? |
+| 7.5 Easiness Equation · The Endgame | 141–142 | Whose task gets easier after the exchange? |
+| 7.6 Reducing Three Results to Two | 142–145 | Can you keep winning chances without risking a loss? |
+| 7.7 Reducing Three Results to Two · Defense | 145–146 | Can the defender force a draw? |
+| 7.8 Quiz · 38–41 | 146–147 | Apply the ideas to four game positions |
+
 ## Author and rebuild lessons
 
 Read [How the interactive chapters are made](docs/authoring.md) for the
 Chapter 6 workflow, from checking historical games to recording narration.
 
-All 43 sections are authored in `syllabus/book.json`. With `"hand-made": true`
+All 51 sections are authored in `syllabus/book.json`. With `"hand-made": true`
 and `spec.fixedSteps`, the builder compiles the section locally and refreshes
 the contents index. The [old OpenCode drafting pipeline](pipeline/README.md)
 and [draft and repair prompts](prompts/README.md) are obsolete.

@@ -2,12 +2,12 @@
 
 Build original, narrated chess lessons based on Andrew Soltis’s *What It Takes
 to Become a Chess Master* (Batsford, 2012). Read the [authoring guide](docs/authoring.md)
-and the [Chapter 6 coverage guide](docs/chapter-6.md) before adding a chapter.
+and the [Chapter 7 coverage guide](docs/chapter-7.md) before adding a chapter.
 
 ## Current workflow
 
 Author the chapter directly in `syllabus/book.json`. All sections in Chapters
-1–6 use `"hand-made": true` with `spec.fixedSteps` and `spec.visualTopics`.
+1–7 use `"hand-made": true` with `spec.fixedSteps` and `spec.visualTopics`.
 The active part of `pipeline/generate.mjs` compiles and validates these specs
 without calling a model.
 

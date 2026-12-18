@@ -1,0 +1,508 @@
+{
+  "book": "What It Takes to Become a Chess Master",
+  "author": "Andrew Soltis",
+  "chapter": "Chapter 7 · Easier",
+  "section": "7.5 — Easiness Equation · The Endgame",
+  "visualTopics": [
+    {
+      "title": "The deterrent fails",
+      "start": "The deterrent fails",
+      "position": "Belikov vs Saulin · Russian Championship 1995",
+      "pages": "141",
+      "frames": [
+        {
+          "reading": "Count the forks",
+          "heading": "Count the forks",
+          "kind": "Theory"
+        },
+        {
+          "caption": "Attack the queen with the bishop even though b6 is guarded.",
+          "audio": "db2583d8215e",
+          "ask": "Bb6",
+          "hint": "Move the bishop from e3 to b6.",
+          "guide": "e3b6",
+          "hintAudio": "69e56edb5e58"
+        },
+        {
+          "caption": "The bishop attacks the queen.",
+          "audio": "1d56d4c8c3cb",
+          "arrows": [
+            "b6a5"
+          ],
+          "move": "Bb6"
+        },
+        {
+          "caption": "Black captures. Now the knight on b6 is a target.",
+          "audio": "605cb3b74936",
+          "move": "Nxb6"
+        },
+        {
+          "caption": "Attack the queen again, this time with the knight on d2.",
+          "audio": "e3de8f7053b0",
+          "ask": "Nb3",
+          "hint": "The knight needs b3.",
+          "guide": "d2b3",
+          "hintAudio": "3e18f0c9fc7a"
+        },
+        {
+          "caption": "The queen has a way out. Watch the other knight if she takes it.",
+          "audio": "0877a0919e6d",
+          "arrows": [
+            "b3a5",
+            "d5b6"
+          ],
+          "move": "Nb3",
+          "lines": [
+            {
+              "title": "Save the queen",
+              "frames": [
+                {
+                  "caption": "Queen to a4.",
+                  "audio": "7d07b683292b",
+                  "move": "Qa4"
+                },
+                {
+                  "caption": "The knight hits the queen and both rooks. White will win the exchange.",
+                  "audio": "17e067dec7ca",
+                  "arrows": [
+                    "b6a4",
+                    "b6a8",
+                    "b6c8"
+                  ],
+                  "move": "Nxb6"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Black accepts the loss of the queen to remove the dangerous knight.",
+          "audio": "127d4ed96b30",
+          "move": "Nxd5"
+        },
+        {
+          "caption": "White takes the queen.",
+          "audio": "78f02c2fc8b3",
+          "move": "Nxa5"
+        },
+        {
+          "caption": "The knight forks queen and bishop. The easy capture would damage White’s pawns.",
+          "audio": "6a3e7ea898a6",
+          "arrows": [
+            "c3d1",
+            "c3e2"
+          ],
+          "move": "Nc3"
+        },
+        {
+          "caption": "Black preferred to give up a queen for two pieces if that made White’s remaining work harder. White gets a say in the bargain too.",
+          "audio": "628ab2276fa4"
+        }
+      ]
+    },
+    {
+      "title": "Which advantage travels better?",
+      "start": "Which advantage travels better?",
+      "position": "Belikov vs Saulin · Russian Championship 1995",
+      "pages": "141–142",
+      "frames": [
+        {
+          "reading": "The defender’s bargain",
+          "heading": "The defender’s bargain",
+          "kind": "Theory"
+        },
+        {
+          "caption": "The knight on c3 attacks the queen. Choose the structure you want to play.",
+          "audio": "0bcf9d021b54",
+          "focus": [
+            "a5",
+            "c6",
+            "b2",
+            "c3"
+          ]
+        },
+        {
+          "caption": "Would you take with the knight on c6 or the pawn on c3?",
+          "audio": "a9f2e3e23be7",
+          "hint": "Jump from a5 to c6.",
+          "hintAudio": "a44a475e56c2",
+          "arrows": [
+            "a5c6",
+            "b2c3+"
+          ],
+          "guide": "a5c6 b2c3+",
+          "choices": [
+            {
+              "label": "Give the queen back",
+              "compare": {
+                "caption": "Let the knight take the queen and try forcing moves instead.",
+                "audio": "0cde5a1b8dd2"
+              },
+              "frames": [
+                {
+                  "caption": "The knight hits e7.",
+                  "audio": "5047d1ed8604",
+                  "move": "Nxc6"
+                },
+                {
+                  "caption": "Black collects the queen.",
+                  "audio": "0c0d6a96aa22",
+                  "move": "Nxd1"
+                },
+                {
+                  "caption": "Force the king to move before taking the rook.",
+                  "audio": "aae48a273c73",
+                  "ask": "Nxe7+",
+                  "hint": "Check from e7.",
+                  "guide": "c6e7",
+                  "hintAudio": "ad0e0855a478"
+                },
+                {
+                  "caption": "The knight attacks king and rook.",
+                  "audio": "c48ec5e891dc",
+                  "arrows": [
+                    "e7g8",
+                    "e7c8"
+                  ],
+                  "move": "Nxe7+"
+                },
+                {
+                  "caption": "King to f8.",
+                  "audio": "e260c3fdf676",
+                  "move": "Kf8"
+                },
+                {
+                  "caption": "The rook falls. White has the more manageable advantage.",
+                  "audio": "69e41f6d8756",
+                  "move": "Nxc8"
+                },
+                {
+                  "caption": "The forcing path avoided two weak pawns. Now the rooks have open routes into play.",
+                  "audio": "03c6b4860956"
+                }
+              ]
+            },
+            {
+              "label": "Keep the queen",
+              "compare": {
+                "caption": "Keep the queen and look at the new pawn targets.",
+                "audio": "1bc7038b3298"
+              },
+              "frames": [
+                {
+                  "caption": "Pawn takes on c3.",
+                  "audio": "875557f771bd",
+                  "move": "bxc3"
+                },
+                {
+                  "caption": "The queen is powerful, but the doubled pawns on c3 and c4 give Black lasting targets.",
+                  "audio": "5266f22419df",
+                  "focus": [
+                    "c3",
+                    "c4"
+                  ],
+                  "move": "Nxa5"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Activate both rooks",
+      "start": "Activate both rooks",
+      "position": "Belikov vs Saulin · Russian Championship 1995",
+      "pages": "142",
+      "frames": [
+        {
+          "reading": "Check the remaining defenses",
+          "heading": "Check the remaining defenses",
+          "kind": "Theory"
+        },
+        {
+          "caption": "First try taking back on c8. White will use the f-rook to recover the knight on d1.",
+          "audio": "17dc941cac56",
+          "arrows": [
+            "a8c8",
+            "f1d1"
+          ],
+          "lines": [
+            {
+              "title": "Take on c4",
+              "frames": [
+                {
+                  "caption": "Rook takes on c8.",
+                  "audio": "48516cf1a8d0",
+                  "move": "Rxc8"
+                },
+                {
+                  "caption": "Rook takes on d1.",
+                  "audio": "a6f4c341db59",
+                  "move": "Rfxd1"
+                },
+                {
+                  "caption": "Bishop takes on c4.",
+                  "audio": "974fd71ce777",
+                  "move": "Bxc4"
+                },
+                {
+                  "caption": "The rook pins the bishop to the rook on c8.",
+                  "audio": "c6069cde2054",
+                  "arrows": [
+                    "c1c4",
+                    "c4c8"
+                  ],
+                  "move": "Rac1"
+                }
+              ]
+            },
+            {
+              "title": "Take on b2",
+              "frames": [
+                {
+                  "caption": "Rook takes on c8.",
+                  "audio": "48516cf1a8d0",
+                  "move": "Rxc8"
+                },
+                {
+                  "caption": "Rook takes on d1.",
+                  "audio": "a6f4c341db59",
+                  "move": "Rfxd1"
+                },
+                {
+                  "caption": "Bishop takes on b2.",
+                  "audio": "1581e8a03a06",
+                  "move": "Bxb2"
+                },
+                {
+                  "caption": "Rook to b1.",
+                  "audio": "e55712d6496d",
+                  "move": "Rab1"
+                },
+                {
+                  "caption": "Bishop to e5.",
+                  "audio": "d2dc81ac2c76",
+                  "move": "Be5"
+                },
+                {
+                  "caption": "White reaches the seventh rank with the rook.",
+                  "audio": "bd35028ee78f",
+                  "move": "Rxb7"
+                }
+              ]
+            },
+            {
+              "title": "Bring the king",
+              "frames": [
+                {
+                  "caption": "Rook takes on c8.",
+                  "audio": "48516cf1a8d0",
+                  "move": "Rxc8"
+                },
+                {
+                  "caption": "Rook takes on d1.",
+                  "audio": "a6f4c341db59",
+                  "move": "Rfxd1"
+                },
+                {
+                  "caption": "King to e7.",
+                  "audio": "57cca87345c8",
+                  "move": "Ke7"
+                },
+                {
+                  "caption": "Rook to b1.",
+                  "audio": "e55712d6496d",
+                  "move": "Rab1"
+                },
+                {
+                  "caption": "Bishop takes on c4.",
+                  "audio": "974fd71ce777",
+                  "move": "Bxc4"
+                },
+                {
+                  "caption": "Rook to c1.",
+                  "audio": "4d5c3b1c3fe8",
+                  "move": "Rdc1"
+                },
+                {
+                  "caption": "Bishop to e6.",
+                  "audio": "26d2ddd73744",
+                  "move": "Be6"
+                },
+                {
+                  "caption": "Rook takes on c8.",
+                  "audio": "48516cf1a8d0",
+                  "move": "Rxc8"
+                },
+                {
+                  "caption": "Bishop takes on c8.",
+                  "audio": "30d817ef10e1",
+                  "move": "Bxc8"
+                },
+                {
+                  "caption": "The bishop attacks c8 while the rook presses down the b-file.",
+                  "audio": "ad53330e2a56",
+                  "arrows": [
+                    "g4c8"
+                  ],
+                  "move": "Bg4"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Black tries to reduce the deficit immediately by taking b2.",
+          "audio": "1d4ce9b60d9e",
+          "move": "Nxb2"
+        },
+        {
+          "caption": "Save the knight and attack the rook on a8.",
+          "audio": "ac9ef6afe54f",
+          "ask": "Nb6",
+          "hint": "Jump back to the square the bishop first invaded.",
+          "guide": "c8b6",
+          "hintAudio": "25984496e097"
+        },
+        {
+          "caption": "The fork square is useful yet again.",
+          "audio": "68c8c3ea29da",
+          "arrows": [
+            "b6a8"
+          ],
+          "move": "Nb6"
+        },
+        {
+          "caption": "Rook to a7.",
+          "audio": "ac4b6e747da1",
+          "move": "Ra7"
+        },
+        {
+          "caption": "The first rook takes the b-file.",
+          "audio": "2a25deff560a",
+          "move": "Rab1"
+        },
+        {
+          "caption": "Pawn to a5.",
+          "audio": "07e541536c92",
+          "move": "a5"
+        },
+        {
+          "caption": "The second rook comes to c1.",
+          "audio": "e0db036a5e56",
+          "move": "Rfc1"
+        },
+        {
+          "caption": "Bishop to d4.",
+          "audio": "80bb3880a8e1",
+          "move": "Bd4"
+        },
+        {
+          "caption": "The knight on b2 is attacked twice. Black resigned.",
+          "audio": "54019539364b",
+          "arrows": [
+            "c2b2",
+            "b1b2"
+          ],
+          "move": "Rc2"
+        },
+        {
+          "caption": "Black’s alternatives all gave White a natural rook move. The larger material advantage would have left White defending pawns instead.",
+          "audio": "cba409196b38"
+        }
+      ]
+    }
+  ],
+  "baseFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "sections": [
+    {
+      "title": "Count the forks",
+      "steps": [
+        {
+          "title": "Count the forks",
+          "text": "Black has just placed a knight on d7 to guard b6 against a knight or bishop invasion. A guarded square can still be useful if the recapture puts another piece in the path of a fork.",
+          "slideAudio": [
+            "8224e61a6f8e"
+          ]
+        },
+        {
+          "title": "The deterrent fails",
+          "text": "Black has just placed a knight on d7 to guard b6 against a knight or bishop invasion. A guarded square can still be useful if the recapture puts another piece in the path of a fork.",
+          "quiz": {
+            "solution": "Bb6",
+            "hint": "Move the bishop from e3 to b6.",
+            "praise": "The bishop attacks the queen."
+          },
+          "fen": "r1r3k1/1p1nppbp/p1npb1p1/q2N4/2P1P3/4B2P/PP1NBPP1/R2Q1RK1 w - - 11 14"
+        }
+      ]
+    },
+    {
+      "title": "The defender’s bargain",
+      "steps": [
+        {
+          "title": "The defender’s bargain",
+          "text": "Down the exchange, Black expected White to win by routine moves. Giving up more material might buy time against weak pawns. Look for a way to refuse that bargain.",
+          "slideAudio": [
+            "b474296934cf"
+          ]
+        },
+        {
+          "title": "Which advantage travels better?",
+          "text": "Down the exchange, Black expected White to win by routine moves. Giving up more material might buy time against weak pawns. Look for a way to refuse that bargain.",
+          "quiz": {
+            "solution": "Nxc6",
+            "hint": "Jump from a5 to c6.",
+            "praise": "The forcing path avoided two weak pawns. Now the rooks have open routes into play.",
+            "variations": [
+              {
+                "moves": [
+                  "Nxc6",
+                  "Nxd1",
+                  "Nxe7+",
+                  "Kf8",
+                  "Nxc8"
+                ],
+                "feedback": "The forcing path avoided two weak pawns. Now the rooks have open routes into play."
+              },
+              {
+                "moves": [
+                  "bxc3",
+                  "Nxa5"
+                ],
+                "feedback": "The queen is powerful, but the doubled pawns on c3 and c4 give Black lasting targets."
+              }
+            ]
+          },
+          "fen": "r1r3k1/1p2ppbp/p1npb1p1/N7/2P1P3/2n4P/PP2BPP1/R2Q1RK1 w - - 1 17"
+        }
+      ]
+    },
+    {
+      "title": "Check the remaining defenses",
+      "steps": [
+        {
+          "title": "Check the remaining defenses",
+          "text": "White has just taken the rook. Compare the immediate recapture with a counterattack. For each defense, identify which file White can use before trying to calculate the finish.",
+          "slideAudio": [
+            "d137eb0a051d"
+          ]
+        },
+        {
+          "title": "Activate both rooks",
+          "text": "White has just taken the rook. Compare the immediate recapture with a counterattack. For each defense, identify which file White can use before trying to calculate the finish.",
+          "quiz": {
+            "solution": "Nb6",
+            "hint": "Jump back to the square the bishop first invaded.",
+            "praise": "The fork square is useful yet again."
+          },
+          "moves": [
+            "Nxb2"
+          ],
+          "fen": "r1N2k2/1p3pbp/p2pb1p1/8/2P1P3/7P/PP2BPP1/R2n1RK1 b - - 0 19"
+        }
+      ]
+    }
+  ]
+}

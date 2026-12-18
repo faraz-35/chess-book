@@ -166,3 +166,14 @@
 2026-12-18T19:13:34.588Z  Pushed Chapter 6 and verified the production reader, contents index, eight section files and eight sampled voice clips
 2026-12-18T19:13:34.592Z  Marked the model drafting pipeline and prompts obsolete and documented the direct authoring workflow
 2026-12-18T19:13:34.592Z  Passed 33 tests and compared all eight Chapter 6 authored previews with the generated JSON
+2026-12-18T19:22:54.012Z  built authored section 7.1 — 8 steps, 4 quizzes
+2026-12-18T19:22:54.181Z  built authored section 7.2 — 6 steps, 3 quizzes
+2026-12-18T19:22:54.329Z  built authored section 7.3 — 6 steps, 3 quizzes
+2026-12-18T19:22:54.527Z  built authored section 7.4 — 6 steps, 3 quizzes
+2026-12-18T19:22:54.701Z  built authored section 7.5 — 6 steps, 3 quizzes
+2026-12-18T19:22:54.895Z  built authored section 7.6 — 6 steps, 3 quizzes
+2026-12-18T19:22:55.047Z  built authored section 7.7 — 5 steps, 2 quizzes
+2026-12-18T19:22:55.305Z  built authored section 7.8 — 8 steps, 4 quizzes
+2026-12-18T19:25:41.591Z  Mapped Easier pages 132–147 and quizzes 38–41 to 25 narrated lessons and 39 board decisions
+2026-12-18T19:25:41.594Z  Added 14 game scores and labeled a supplementary two-bishop study for the missing page 139 diagram
+2026-12-18T19:25:41.594Z  Checked reader controls, decoded 604 voice clips and passed 35 tests and validation for 51 sections and the seed games
