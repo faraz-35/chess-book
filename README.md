@@ -22,7 +22,7 @@ it in chess.js before it ships.
   choice plays first, then the board resets to show the other line.
 - Tap a square name in a caption to locate it. The timeline and arrow keys
   let you revisit individual positions. Muting switches to timed captions.
-- All sixteen sections in chapters 1–4 open the same player, including older bookmarks.
+- All twenty-one sections in chapters 1–5 open the same player, including older bookmarks.
   The original step data still supplies positions, quizzes and memory questions.
   Sections without visual topics retain the basic reader fallback.
 
@@ -108,6 +108,26 @@ on d2. In the recorded game that bishop started the maneuver on d7. Both
 positions converge after the bishop goes to c6. Variations and continuations
 after resignation in historical lessons are marked as analysis.
 
+## Chapter 5 · Sense
+
+Give the opponent two useful moves in your head, then decide whether to
+force play, prevent counterplay or take time to improve a piece.
+
+| Section | Board task | Examples |
+| --- | --- | --- |
+| 5.1 Who Needs to Hurry? | Remove checks, race development and save an attacking bishop from exchange. | Topalov–Gashimov, Anand–Nikolić, Malaniuk–Alexandrov study |
+| 5.2 Buy Time for the Attack | Lock one wing, change targets and identify when to start calculating. | Hennings–McCurdy study, Smyslov–Filip |
+| 5.3 Critical Positions | Trade an outpost, prevent a blockade and compare the same sacrifice one move apart. | Hug–Spassky, Polgár–Kasparov, Euwe–Carls |
+| 5.4 Trends and the Rooks | Count useful moves, interrupt an unfavorable trend and trace rook routes. | Christiansen–Short, Short–Kasparov, Hasangatin–Yakovich study, Nijboer–Rublevsky |
+| 5.5 The Sense Test | Play review problems 26–31. | Nevostrujev–Volzhin study, Carlsen–Nakamura, Foisor–Hoang Thanh Trang, Seirawan–van der Wiel, Atalik–Negelescu study, Karpov–Yusupov |
+
+The five studies adapt the ideas in original positions. The two lessons on
+the locked wing share one study. For historical examples, the game scores
+come from [PGN Mentor](https://www.pgnmentor.com/files.html) and the
+[2010 Women’s Olympiad archive](https://theweekinchess.com/assets/files/pgn/olymw10.pgn).
+Problem 29 shows the pawn-first analysis. The recorded queen-first order
+reaches the same ending, where Seirawan developed his bishop to b2.
+
 ## Generate
 
 Content is produced by a resumable pipeline (the same shape as Parhako's):
@@ -119,7 +139,7 @@ Content is produced by a resumable pipeline (the same shape as Parhako's):
 
 The model workflow drafts and validates a section, runs up to one repair,
 then rebuilds the manifest and commits the result. The authored sections
-in chapters 1–4 use the same generate command to build directly from their
+in chapters 1–5 use the same generate command to build directly from their
 syllabus specs. Their `visualTopics` reference starting steps by title.
 Set `"orientation": "black"` on a topic to show Black at the bottom.
 `reader/story.js` replays the same frames in the browser and validator.

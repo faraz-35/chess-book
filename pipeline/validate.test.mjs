@@ -22,7 +22,11 @@ const [threats, further, progress, tacticsTest] = tactics;
 const more = [1, 2, 3, 4].map(n =>
   JSON.parse(readFileSync(new URL(`../content/4.${n}.json`, import.meta.url), "utf8")));
 const [pressure, candidates, loyalty, moreTest] = more;
-const chaptersAfterOne = [...habits, ...tactics, ...more];
+const sense = [1, 2, 3, 4, 5].map(n =>
+  JSON.parse(readFileSync(new URL(`../content/5.${n}.json`, import.meta.url), "utf8")));
+const [urgency, prevention, critical, trends, senseTest] = sense;
+const chaptersAfterOne = [...habits, ...tactics, ...more, ...sense];
+const topicCount = doc => doc === moreTest || doc === senseTest ? 6 : 4;
 
 test("the lesson presents each text slide once, using all paragraphs from the written step", () => {
   for (const [doc, count] of [
@@ -30,6 +34,7 @@ test("the lesson presents each text slide once, using all paragraphs from the wr
     [targets, 3], [pieces, 4], [calculation, 4], [practice, 4],
     [threats, 3], [further, 3], [progress, 3], [tacticsTest, 4],
     [pressure, 2], [candidates, 3], [loyalty, 4], [moreTest, 2],
+    [urgency, 3], [prevention, 3], [critical, 3], [trends, 3], [senseTest, 2],
   ]) {
     const topics = compileTopics(doc, Chess);
     const slides = topics.flatMap(t => t.frames).filter(frame => frame.reading);
@@ -48,7 +53,7 @@ test("both choices run exactly once, starting with the student's move and resett
   const topics = compileTopics(pilot, Chess);
   const comparisons = [pilot, steering, ...chaptersAfterOne].flatMap(doc =>
     compileTopics(doc, Chess).filter(topic => topic.frames.at(-1).choices));
-  assert.equal(comparisons.length, 17);
+  assert.equal(comparisons.length, 22);
   for (const topic of comparisons) {
     const question = topic.frames.at(-1);
     for (const choice of question.choices) {
@@ -85,10 +90,10 @@ test("each original quiz is playable in the lesson from its actual position", ()
   }
 });
 
-test("move exercises face the player to move, including all six More review games", () => {
-  for (const [doc, count] of [[improve, 2], [steering, 3], ...chaptersAfterOne.map(doc => [doc, doc === moreTest ? 6 : 4])]) {
+test("move exercises face the player to move, including both six-position reviews", () => {
+  for (const [doc, count] of [[improve, 2], [steering, 3], ...chaptersAfterOne.map(doc => [doc, topicCount(doc)])]) {
     const topics = compileTopics(doc, Chess);
-    assert.equal(topics.length, doc === moreTest ? 6 : 4);
+    assert.equal(topics.length, topicCount(doc));
     const questions = topics.flatMap(topic => topic.frames.filter(f => f.ask || f.choices).map(f => {
       assert.equal(new Chess(f.fen).turn(), topic.orientation === "black" ? "b" : "w");
       return f;
@@ -104,6 +109,7 @@ test("square selections have hints and leave the displayed position unchanged", 
     [threats, ["d5"]], [further, ["g8"]], [progress, ["f7", "a6"]],
     [tacticsTest, ["b5", "e6", "c4", "h7"]],
     [pressure, ["c1"]], [candidates, ["h3"]], [loyalty, ["d6"]], [moreTest, ["b7", "f1", "g2"]],
+    [urgency, ["h3"]], [prevention, ["h1"]], [critical, ["d3"]], [trends, ["g7"]], [senseTest, []],
   ]) {
     const topics = compileTopics(doc, Chess);
     const taps = topics.flatMap(topic => topic.frames.filter(f => f.target));
@@ -125,7 +131,8 @@ test("historical examples follow the seed games up to the start of any analysis"
   const [find, work, think, quiz] = habits.map(doc => compileTopics(doc, Chess));
   const [force, justify, convert, test] = tactics.map(doc => compileTopics(doc, Chess));
   const [press, compare, persist, reviewMore] = more.map(doc => compileTopics(doc, Chess));
-  for (const [topic, event, ply, white] of [
+  const [rush, slow, turn, forecast, reviewSense] = sense.map(doc => compileTopics(doc, Chess));
+  for (const [topic, event, ply, white, black] of [
     [strategy[0], "Hoogovens", 88], [strategy[3], "Linares", 39],
     [review[0], "Caro-Kann catastrophe", 16], [review[2], "Novgorod", 35], [review[3], "Novgorod", 49],
     [find[0], "Opera Game", 12], [find[1], "39th Olympiad Men", 51, "Kamsky"],
@@ -150,9 +157,18 @@ test("historical examples follow the seed games up to the start of any analysis"
     [reviewMore[0], "73rd Tata Steel GMA", 65], [reviewMore[1], "Groningen", 54],
     [reviewMore[2], "ch-Europe Women", 43], [reviewMore[3], "GM", 29],
     [reviewMore[4], "Wch U20", 57], [reviewMore[5], "Gori", 27],
+    [rush[0], "XXVII SuperGM", 72], [rush[1], "FIDE-Wch k.o.", 30], [rush[2], "FIDE-Wch k.o.", 39],
+    [slow[2], "EU-chT", 24, "Smyslov"], [slow[3], "EU-chT", 37, "Smyslov"],
+    [turn[0], "EU-chT", 35, "Hug"], [turn[1], "Eurotel Trophy", 41],
+    [turn[2], "Eurotel Trophy", 45], [turn[3], "Haag olm", 38],
+    [forecast[0], "Hastings7980", 19], [forecast[1], "Corus", 36], [forecast[3], "Olympiad", 32],
+    [reviewSense[1], "73rd Tata Steel GMA", 34, "Carlsen", "Nakamura"],
+    [reviewSense[2], "39th Olympiad Women", 59], [reviewSense[3], "Hoogovens", 22, "Seirawan"],
+    [reviewSense[5], "Candidats sf1", 42],
   ]) {
     const pgn = seeds.split(/(?=^\[Event )/m).find(s =>
-      s.startsWith(`[Event "${event}"]`) && (!white || s.includes(`[White "${white}`)));
+      s.startsWith(`[Event "${event}"]`) && (!white || s.includes(`[White "${white}`)) &&
+      (!black || s.includes(`[Black "${black}`)));
     assert.ok(pgn, event);
     const game = new Chess();
     assert.ok(game.load_pgn(pgn.trim()), event);

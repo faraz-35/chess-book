@@ -1,0 +1,973 @@
+{
+  "book": "What It Takes to Become a Chess Master",
+  "author": "Andrew Soltis",
+  "chapter": "Chapter 5 · Sense",
+  "section": "5.2 — Buy Time for the Attack",
+  "visualTopics": [
+    {
+      "title": "Close the other wing",
+      "position": "Study · Hennings–McCurdy idea",
+      "start": "Close the other wing",
+      "frames": [
+        {
+          "reading": "How long can you take?",
+          "heading": "How long can you take?",
+          "kind": "Theory"
+        },
+        {
+          "caption": "Two rooks bear down on c2. Defending with the rook on d2 would let the bishop pin it from g5.",
+          "audio": "fa39f7280768",
+          "focus": [
+            "c1",
+            "c2"
+          ],
+          "arrows": [
+            "c5c2!",
+            "d1d2+",
+            "e7g5!"
+          ]
+        },
+        {
+          "caption": "The pawn is protected by b2. If Black pushes to b4, White can close the file with c4 once the rook moves away.",
+          "audio": "3b290b2e89cb",
+          "arrows": [
+            "b2c3",
+            "b5b4+",
+            "c3c4"
+          ],
+          "move": "c3"
+        },
+        {
+          "caption": "The rooks stay doubled but have no easy entry.",
+          "audio": "1b72f8cc17d6",
+          "focus": [
+            "b2"
+          ],
+          "arrows": [
+            "c7c3+"
+          ],
+          "move": "R5c7"
+        },
+        {
+          "caption": "White starts on the other wing.",
+          "audio": "f13864bb93ce",
+          "arrows": [
+            "h4h5"
+          ],
+          "move": "h4"
+        },
+        {
+          "caption": "Black wants to pry open a file.",
+          "audio": "5c99ffbba036",
+          "arrows": [
+            "a5a4!"
+          ],
+          "move": "a5"
+        },
+        {
+          "caption": "First take the king off the c-file.",
+          "audio": "0117a467fdad",
+          "focus": [
+            "c1",
+            "b1"
+          ],
+          "move": "Kb1"
+        },
+        {
+          "caption": "Black advances once more. This gives White the chance to lock the wing.",
+          "audio": "898e0dc32b1e",
+          "arrows": [
+            "a4a3!"
+          ],
+          "move": "a4"
+        },
+        {
+          "caption": "Stop the a-pawn without giving Black a capture. Preserve the option to close with c4.",
+          "audio": "c64484010b80",
+          "focus": [
+            "a2",
+            "b2",
+            "c3"
+          ],
+          "hintAudio": "94d4a29226ee",
+          "ask": "a3",
+          "hint": "Meet the pawn on a4 head on. Leave b2 guarding c3.",
+          "guide": "a2a3 b2c3"
+        },
+        {
+          "caption": "A push to b4 now allows c4. Breaking through on c3 would cost a rook. White has time.",
+          "audio": "33980b33cc14",
+          "arrows": [
+            "b5b4+",
+            "c3c4",
+            "b2c3"
+          ],
+          "move": "a3"
+        },
+        {
+          "caption": "Black pulls the bishop back to defend.",
+          "audio": "ba9840e540c5",
+          "arrows": [
+            "f8g7"
+          ],
+          "move": "Bf8"
+        },
+        {
+          "caption": "White can safely begin a slow pawn advance.",
+          "audio": "d984f8c6d872",
+          "arrows": [
+            "g4g5"
+          ],
+          "move": "g4"
+        },
+        {
+          "caption": "The king retreats. White takes another step.",
+          "audio": "45adb6681601",
+          "arrows": [
+            "g4g5"
+          ],
+          "move": "Kh8"
+        },
+        {
+          "caption": "White could push the f-pawn next.",
+          "audio": "4db2acab880c",
+          "arrows": [
+            "f5f6"
+          ],
+          "move": "g5"
+        },
+        {
+          "caption": "That stops the push but gives White a capture on f6. The options have changed. The time available has barely changed.",
+          "audio": "a845ad6e3982",
+          "focus": [
+            "a3",
+            "c3"
+          ],
+          "arrows": [
+            "g5f6"
+          ],
+          "move": "f6"
+        }
+      ]
+    },
+    {
+      "title": "Try a second plan",
+      "position": "Study · The same locked wing",
+      "start": "Try a second plan",
+      "frames": [
+        {
+          "caption": "Try doubling on the g-file. Keep an eye on d6 and b5 as possible second targets.",
+          "audio": "5ddac14428b5",
+          "focus": [
+            "d6",
+            "b5"
+          ],
+          "arrows": [
+            "h1g1",
+            "g1g3",
+            "d1g1"
+          ]
+        },
+        {
+          "caption": "The first rook heads for the third rank.",
+          "audio": "ad0902423e0d",
+          "arrows": [
+            "g1g3"
+          ],
+          "move": "Rhg1"
+        },
+        {
+          "caption": "The bishop can take back on f6.",
+          "audio": "123bbff80a74",
+          "arrows": [
+            "e7f6"
+          ],
+          "move": "Be7"
+        },
+        {
+          "caption": "Make space for the other rook.",
+          "audio": "75b688156ade",
+          "arrows": [
+            "d1g1"
+          ],
+          "move": "Rg3"
+        },
+        {
+          "caption": "Black adds another guard to f6.",
+          "audio": "98069e902c83",
+          "arrows": [
+            "f8f6"
+          ],
+          "move": "Rf8"
+        },
+        {
+          "caption": "Both rooks are ready. But if the pawn takes on f6, the bishop recaptures and guards g7.",
+          "audio": "db9713464e21",
+          "arrows": [
+            "g5f6+",
+            "e7f6",
+            "f6g7"
+          ],
+          "move": "Rdg1"
+        },
+        {
+          "caption": "The king also guards g7. White can switch plans without worrying about the other wing.",
+          "audio": "9079c7551ff8",
+          "focus": [
+            "a3",
+            "c3"
+          ],
+          "arrows": [
+            "h8g7"
+          ],
+          "move": "Qb8"
+        },
+        {
+          "caption": "The queen turns toward the d-pawn.",
+          "audio": "cba740ba7936",
+          "arrows": [
+            "d2d6!"
+          ],
+          "move": "Qd2"
+        },
+        {
+          "caption": "Black prepares to meet the capture on f6 with the bishop.",
+          "audio": "228d8eb15a05",
+          "arrows": [
+            "d8f6"
+          ],
+          "move": "Bd8"
+        },
+        {
+          "caption": "White has time even for this small adjustment.",
+          "audio": "43ece9dc7191",
+          "focus": [
+            "a1",
+            "b1"
+          ],
+          "move": "Ka1"
+        },
+        {
+          "caption": "The queen looks down the diagonal. White can cover the entry squares.",
+          "audio": "2db396414f1b",
+          "arrows": [
+            "a7g1!"
+          ],
+          "move": "Qa7"
+        },
+        {
+          "caption": "The bishop guards d5 and looks toward g8.",
+          "audio": "ebab3322ad08",
+          "arrows": [
+            "e6d5",
+            "e6g8"
+          ],
+          "move": "Be6"
+        },
+        {
+          "caption": "Black watches d6. White can send a rook back to d1.",
+          "audio": "64c8def2af66",
+          "arrows": [
+            "b6d6"
+          ],
+          "move": "Qb6"
+        },
+        {
+          "caption": "Return the rook on the first rank to the file where it can pressure the backward pawn.",
+          "audio": "685e236318b9",
+          "focus": [
+            "d6",
+            "g1"
+          ],
+          "hintAudio": "030e09fa5cc9",
+          "ask": "Rd1",
+          "hint": "Slide from g1 to d1. The queen can move aside later.",
+          "guide": "g1d1 d1d6"
+        },
+        {
+          "caption": "White can use d5 to attack b5 once the queen moves aside.",
+          "audio": "cf75dd73a978",
+          "arrows": [
+            "d1d5",
+            "d5b5!"
+          ],
+          "move": "Rd1"
+        },
+        {
+          "caption": "The bishop adds support to d6. It cannot take on f6 without giving that up.",
+          "audio": "7f47be667371",
+          "arrows": [
+            "e7d6",
+            "e7f6+"
+          ],
+          "move": "Be7"
+        },
+        {
+          "caption": "The rook from g3 lines up with the pawn.",
+          "audio": "79b90c86dfb2",
+          "arrows": [
+            "d3d6!"
+          ],
+          "move": "Rd3"
+        },
+        {
+          "caption": "The queen can still reach e8 to help defend the king.",
+          "audio": "2fdd63d64b98",
+          "arrows": [
+            "c6e8"
+          ],
+          "move": "Qc6"
+        },
+        {
+          "caption": "White prepares a queen swing.",
+          "audio": "a8184967a1f2",
+          "arrows": [
+            "e2h5"
+          ],
+          "move": "Qe2"
+        },
+        {
+          "caption": "Now the queen has lost the quick route to e8. Time to change targets again.",
+          "audio": "6263f11183ad",
+          "focus": [
+            "e8"
+          ],
+          "arrows": [
+            "b6e6+"
+          ],
+          "move": "Qb6"
+        },
+        {
+          "caption": "The queen eyes f7. The bishop on e6 will matter on the back rank.",
+          "audio": "c79c29f89d09",
+          "arrows": [
+            "h5f7",
+            "e6g8"
+          ],
+          "move": "Qh5"
+        },
+        {
+          "caption": "Black pulls the queen back. White gets there first.",
+          "audio": "2faa704baf85",
+          "arrows": [
+            "h5f7"
+          ],
+          "move": "Qb8"
+        },
+        {
+          "caption": "The queen can enter on g6.",
+          "audio": "d483320428cb",
+          "arrows": [
+            "f7g6"
+          ],
+          "move": "Qf7"
+        },
+        {
+          "caption": "Resist the automatic recapture. Bring the queen in first.",
+          "audio": "7b9a97ea60be",
+          "arrows": [
+            "f7g6"
+          ],
+          "move": "fxg5"
+        },
+        {
+          "caption": "White has a queen next to the king and two rooks ready to swing over.",
+          "audio": "673c149eef3b",
+          "arrows": [
+            "g6h7!",
+            "d3h3"
+          ],
+          "move": "Qg6"
+        },
+        {
+          "caption": "Black moves the target. Open the h-file.",
+          "audio": "b2ced722f5e8",
+          "arrows": [
+            "h4g5"
+          ],
+          "move": "h6"
+        },
+        {
+          "caption": "The pawn vacates the file.",
+          "audio": "2f7228259057",
+          "arrows": [
+            "e7g5+"
+          ],
+          "move": "hxg5"
+        },
+        {
+          "caption": "The bishop takes. White can offer the queen.",
+          "audio": "f1c0af020194",
+          "arrows": [
+            "g6g5"
+          ],
+          "move": "Bxg5"
+        },
+        {
+          "caption": "If the h-pawn accepts, the last shield disappears.",
+          "audio": "d3549113332c",
+          "arrows": [
+            "h6g5+",
+            "d3h3"
+          ],
+          "move": "Qxg5"
+        },
+        {
+          "caption": "Follow the rook from d3. The bishop already guards g8.",
+          "audio": "ee5032ac82d0",
+          "arrows": [
+            "d3h3",
+            "e6g8"
+          ],
+          "move": "hxg5"
+        },
+        {
+          "caption": "The king has no flight square. The locked queenside gave White time to switch plans twice.",
+          "audio": "4eb478eb1e20",
+          "arrows": [
+            "h3h8!",
+            "e6g8"
+          ],
+          "move": "Rh3#"
+        }
+      ]
+    },
+    {
+      "title": "Four moves that save time",
+      "position": "Smyslov vs Filip · Vienna 1957",
+      "start": "Four moves that save time",
+      "frames": [
+        {
+          "reading": "Prophylaxis",
+          "heading": "Prophylaxis",
+          "kind": "Theory"
+        },
+        {
+          "caption": "Black wants to expand with b5 or push to c4 and follow up with a knight on c5.",
+          "audio": "a891cc79fa07",
+          "focus": [
+            "b7",
+            "c5"
+          ],
+          "arrows": [
+            "b7b5!",
+            "c5c4!",
+            "b8d7",
+            "d7c5"
+          ]
+        },
+        {
+          "caption": "Move the a-pawn two squares to discourage Black’s first break.",
+          "audio": "21845cd0ce5c",
+          "focus": [
+            "a2",
+            "b5"
+          ],
+          "hintAudio": "77d321a16f2c",
+          "ask": "a4",
+          "hint": "From a4 the pawn will control b5.",
+          "guide": "a2a4 a4b5"
+        },
+        {
+          "caption": "One break is harder to arrange.",
+          "audio": "6230d75f8364",
+          "arrows": [
+            "a4b5"
+          ],
+          "move": "a4"
+        },
+        {
+          "caption": "The knight gets ready for c5 if the pawn advances.",
+          "audio": "ce042737a92f",
+          "arrows": [
+            "c5c4+",
+            "d7c5"
+          ],
+          "move": "Nd7"
+        },
+        {
+          "caption": "A backward move puts the bishop in touch with both c4 and b5.",
+          "audio": "48de33732151",
+          "arrows": [
+            "e2c4",
+            "e2b5"
+          ],
+          "move": "Be2"
+        },
+        {
+          "caption": "The queen backs up the c-pawn.",
+          "audio": "84f82b6121e9",
+          "arrows": [
+            "c7c5"
+          ],
+          "move": "Qc7"
+        },
+        {
+          "caption": "The rook supports the knight on c3 and prepares for the c-file to open.",
+          "audio": "9b08da006432",
+          "focus": [
+            "c4"
+          ],
+          "arrows": [
+            "c1c3"
+          ],
+          "move": "Rc1"
+        },
+        {
+          "caption": "Black brings a rook behind the b-pawn.",
+          "audio": "69479ca71a9e",
+          "arrows": [
+            "b8b5+"
+          ],
+          "move": "Rb8"
+        },
+        {
+          "caption": "Another pawn controls c4. Look at how little either black pawn can achieve now.",
+          "audio": "3057021baf7b",
+          "arrows": [
+            "b3c4",
+            "a4b5"
+          ],
+          "move": "b3"
+        },
+        {
+          "caption": "The knight changes targets. Now it is e4.",
+          "audio": "da5a45fd3fa5",
+          "arrows": [
+            "f6e4!"
+          ],
+          "move": "Nef6"
+        },
+        {
+          "caption": "The queen supports e4.",
+          "audio": "fdfedeec3cef",
+          "arrows": [
+            "c2e4"
+          ],
+          "move": "Qc2"
+        },
+        {
+          "caption": "The rook joins the pressure down the file.",
+          "audio": "db7875a7a1fa",
+          "arrows": [
+            "e8e4!"
+          ],
+          "move": "Rfe8"
+        },
+        {
+          "caption": "The bishop clears f4 for the pawn while keeping an eye on d6.",
+          "audio": "f20dea0c0269",
+          "focus": [
+            "h2",
+            "f4"
+          ],
+          "move": "Bh2"
+        },
+        {
+          "caption": "Black pauses. White could start the attack, but there is one check worth removing first.",
+          "audio": "1715e5957ce4",
+          "arrows": [
+            "g7d4",
+            "d4g1!"
+          ],
+          "move": "h6"
+        },
+        {
+          "caption": "Where can the king step off the diagonal from d4 while staying behind the h-pawn?",
+          "audio": "a7d240225e90",
+          "focus": [
+            "g1",
+            "d4"
+          ],
+          "hintAudio": "8845f86f6f19",
+          "target": "h1",
+          "hint": "Choose the corner square next to g1.",
+          "guide": "g1h1"
+        },
+        {
+          "caption": "Now a bishop reaching d4 comes without check. That may give White the move needed to continue an attack.",
+          "audio": "999a337400fc",
+          "focus": [
+            "h1",
+            "f2"
+          ],
+          "arrows": [
+            "g7d4"
+          ],
+          "move": "Kh1"
+        }
+      ]
+    },
+    {
+      "title": "The moment to calculate",
+      "position": "Smyslov vs Filip · Move 19",
+      "start": "The moment to calculate",
+      "frames": [
+        {
+          "reading": "Train your timing",
+          "heading": "Train your timing",
+          "kind": "Practice"
+        },
+        {
+          "caption": "White would like to push the f-pawn, improve a rook and bishop, then break with e5. Black must interrupt that sequence.",
+          "audio": "a7ea20aacfa0",
+          "focus": [
+            "e4"
+          ],
+          "arrows": [
+            "f2f4",
+            "f1e1",
+            "e4e5"
+          ]
+        },
+        {
+          "caption": "The knight clears the bishop’s path to c3. After an exchange the rook could take e4. Pushing to f3 would slow White down. A bishop on d3 would invite a knight on e5.",
+          "audio": "56daaa3fa4ad",
+          "focus": [
+            "f2"
+          ],
+          "arrows": [
+            "g7c3!",
+            "e8e4!",
+            "d7e5+"
+          ],
+          "move": "Nh7"
+        },
+        {
+          "caption": "Play the two-square pawn advance anyway. Count the activity White will get for the e-pawn.",
+          "audio": "96ad8a8d81f9",
+          "focus": [
+            "f2",
+            "e4"
+          ],
+          "hintAudio": "c557ab3131d5",
+          "ask": "f4",
+          "hint": "Move the f-pawn to f4. After a capture on c3, the queen takes back on the long diagonal.",
+          "guide": "f2f4 c2c3"
+        },
+        {
+          "caption": "If Black trades on c3 and takes e4, a bishop on d3 can chase the rook. White has active pieces for the pawn.",
+          "audio": "6dd8cade0e46",
+          "arrows": [
+            "g7c3+",
+            "e8e4+",
+            "e2d3",
+            "d3e4!"
+          ],
+          "move": "f4"
+        },
+        {
+          "caption": "Black attacks the center another way.",
+          "audio": "4b6274515a0c",
+          "arrows": [
+            "f5e4!"
+          ],
+          "move": "f5"
+        },
+        {
+          "caption": "The bishop joins the defense and can come to g4.",
+          "audio": "29def59a1d2f",
+          "arrows": [
+            "f3g4"
+          ],
+          "move": "Bf3"
+        },
+        {
+          "caption": "The knight disappears.",
+          "audio": "cf6e5eb25c19",
+          "arrows": [
+            "c2c3"
+          ],
+          "move": "Bxc3"
+        },
+        {
+          "caption": "White gets a queen on the long diagonal.",
+          "audio": "64d836d802c5",
+          "arrows": [
+            "c3h8"
+          ],
+          "move": "Qxc3"
+        },
+        {
+          "caption": "The pawn attacks the bishop. White uses it to gain time.",
+          "audio": "1dca45a89ea7",
+          "arrows": [
+            "e4f3!"
+          ],
+          "move": "fxe4"
+        },
+        {
+          "caption": "The bishop heads for e6.",
+          "audio": "738714b2bb1d",
+          "arrows": [
+            "g4e6"
+          ],
+          "move": "Bg4"
+        },
+        {
+          "caption": "Black attacks the bishop again.",
+          "audio": "beb3a4a620a4",
+          "arrows": [
+            "f6g4!"
+          ],
+          "move": "Nhf6"
+        },
+        {
+          "caption": "The bishop reaches its post with check.",
+          "audio": "4eb97b25b8a4",
+          "arrows": [
+            "e6g8!"
+          ],
+          "move": "Be6+"
+        },
+        {
+          "caption": "Now see how many pawn moves White can afford.",
+          "audio": "c6e22e537839",
+          "focus": [
+            "a4",
+            "b3",
+            "c4"
+          ],
+          "move": "Kh7"
+        },
+        {
+          "caption": "First the h-pawn.",
+          "audio": "b55bdef01e00",
+          "arrows": [
+            "h4h5"
+          ],
+          "move": "h4"
+        },
+        {
+          "caption": "The rook comes across to defend.",
+          "audio": "564fba853602",
+          "arrows": [
+            "g8g6"
+          ],
+          "move": "Rg8"
+        },
+        {
+          "caption": "Now the g-pawn.",
+          "audio": "170f05782dd1",
+          "arrows": [
+            "g4g5"
+          ],
+          "move": "g4"
+        },
+        {
+          "caption": "Black tries to stop the advance.",
+          "audio": "3bf14c76deb9",
+          "arrows": [
+            "h5g4!"
+          ],
+          "move": "h5"
+        },
+        {
+          "caption": "White bypasses the pawn and attacks the knight.",
+          "audio": "76cf5339ceb0",
+          "arrows": [
+            "g5f6!"
+          ],
+          "move": "g5"
+        },
+        {
+          "caption": "The knight jumps forward. White can open a path to the king.",
+          "audio": "34ef4a033cb5",
+          "arrows": [
+            "f4f5"
+          ],
+          "move": "Ng4"
+        },
+        {
+          "caption": "The third pawn joins the attack.",
+          "audio": "cb4d8cb63699",
+          "arrows": [
+            "f5g6!"
+          ],
+          "move": "f5"
+        },
+        {
+          "caption": "Black contests the file.",
+          "audio": "43ce95e205d1",
+          "arrows": [
+            "f8f5"
+          ],
+          "move": "Rgf8"
+        },
+        {
+          "caption": "The king must respond.",
+          "audio": "21556639ba69",
+          "arrows": [
+            "g6h7!"
+          ],
+          "move": "fxg6+"
+        },
+        {
+          "caption": "Now remove the knight.",
+          "audio": "d49206224820",
+          "arrows": [
+            "e6g4"
+          ],
+          "move": "Kxg6"
+        },
+        {
+          "caption": "White takes the knight. The h-pawn will be drawn away.",
+          "audio": "4f2cdc4fef76",
+          "arrows": [
+            "h5g4+"
+          ],
+          "move": "Bxg4"
+        },
+        {
+          "caption": "White can lure the king even farther out.",
+          "audio": "39d619316580",
+          "arrows": [
+            "h4h5"
+          ],
+          "move": "hxg4"
+        },
+        {
+          "caption": "Another pawn goes with check.",
+          "audio": "b46e38c21516",
+          "arrows": [
+            "h5g6!"
+          ],
+          "move": "h5+"
+        },
+        {
+          "caption": "Follow the line from the queen on c3.",
+          "audio": "941ee62b9fe9",
+          "arrows": [
+            "c3g7"
+          ],
+          "move": "Kxh5"
+        },
+        {
+          "caption": "The queen cuts the king off. Smyslov won a few moves later. The pawn storm took time that Black never got to use on the queenside.",
+          "audio": "60b4254be5de",
+          "focus": [
+            "a4",
+            "b3",
+            "h5"
+          ],
+          "arrows": [
+            "g7g5!"
+          ],
+          "move": "Qg7"
+        }
+      ]
+    }
+  ],
+  "baseFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "sections": [
+    {
+      "title": "How long can you take?",
+      "steps": [
+        {
+          "title": "How long can you take?",
+          "text": "Compare the last bishop race with this position. Black’s rooks are already working together. The question is whether they can get at anything.\n\nIf a small pawn move leaves them without a target, you may have time to try several plans. Check the immediate tactics at each step. Save deeper calculation for a real change.",
+          "slideAudio": [
+            "103c764c79bf",
+            "0615cbaaa7f2"
+          ]
+        },
+        {
+          "title": "Close the other wing",
+          "fen": "2r3k1/4bppp/pq1p4/1prBpP2/4P3/8/PPP1Q1PP/2KR3R w - - 0 1",
+          "text": "Remove the target on c2 and prevent a pawn break before advancing on the opposite wing.",
+          "quiz": {
+            "solution": "a3",
+            "hint": "Meet the pawn on a4 head on. Leave b2 guarding c3.",
+            "praise": "A push to b4 now allows c4. Breaking through on c3 would cost a rook. White has time."
+          },
+          "moves": [
+            "c3",
+            "R5c7",
+            "h4",
+            "a5",
+            "Kb1",
+            "a4"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Try a second plan",
+      "steps": [
+        {
+          "title": "Try a second plan",
+          "fen": "2r2b1k/2r3pp/1q1p1p2/1p1BpPP1/p3P2P/P1P5/1P2Q3/1K1R3R w - - 0 7",
+          "text": "Compare a blocked g-file with pressure on d6, then spot a tactical change in the defense.",
+          "quiz": {
+            "solution": "Rd1",
+            "hint": "Slide from g1 to d1. The queen can move aside later.",
+            "praise": "White can use d5 to attack b5 once the queen moves aside."
+          },
+          "moves": [
+            "Rhg1",
+            "Be7",
+            "Rg3",
+            "Rf8",
+            "Rdg1",
+            "Qb8",
+            "Qd2",
+            "Bd8",
+            "Ka1",
+            "Qa7",
+            "Be6",
+            "Qb6"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Prophylaxis",
+      "steps": [
+        {
+          "title": "Prophylaxis",
+          "text": "In a sharp Sicilian you may see a king tuck into the corner or move from c1 to b1. That single tempo can prevent several future interruptions.\n\nSmyslov’s game is remembered for a spectacular attack. Watch how much of his preparation takes place on the opposite wing.",
+          "slideAudio": [
+            "4c51f31350b5",
+            "f91587e26a97"
+          ]
+        },
+        {
+          "title": "Four moves that save time",
+          "text": "Anticipate queenside counterplay and remove a check before opening the kingside.",
+          "quiz": {
+            "solution": "a4",
+            "hint": "From a4 the pawn will control b5.",
+            "praise": "One break is harder to arrange."
+          },
+          "fen": "rn1qnrk1/1p3pbp/p2p2p1/2pP4/4PB2/2N2B1P/PP3PP1/R2Q1RK1 w - - 2 13"
+        }
+      ]
+    },
+    {
+      "title": "Train your timing",
+      "steps": [
+        {
+          "title": "Train your timing",
+          "text": "Take an unfamiliar tournament game and stop after move fifteen or twenty. Hide the notes. Which side improves if both players make ordinary moves?\n\nPredict who must act and how. Play on, then compare the timing with your prediction. You are training a judgment that a familiar tactical pattern alone cannot supply.",
+          "slideAudio": [
+            "bd0ffa1223eb",
+            "5b079d8a23b1"
+          ]
+        },
+        {
+          "title": "The moment to calculate",
+          "text": "Test the pawn sacrifice when a new threat changes the pace. See why the slow attack arrives in time.",
+          "quiz": {
+            "solution": "f4",
+            "hint": "Move the f-pawn to f4. After a capture on c3, the queen takes back on the long diagonal.",
+            "praise": "If Black trades on c3 and takes e4, a bishop on d3 can chase the rook. White has active pieces for the pawn."
+          },
+          "moves": [
+            "Nh7"
+          ],
+          "fen": "1r2r1k1/1pqn1pb1/p2p1npp/2pP4/P3P3/1PN4P/2Q1BPPB/2R2R1K b - - 1 19"
+        }
+      ]
+    }
+  ]
+}

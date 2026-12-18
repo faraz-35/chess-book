@@ -143,6 +143,51 @@
       "note": "8 steps · 6 quizzes",
       "status": "done",
       "updated": "2026-12-18"
+    },
+    {
+      "id": "5.1",
+      "chapter": "Sense",
+      "title": "Who Needs to Hurry?",
+      "attempts": 0,
+      "note": "7 steps · 4 quizzes",
+      "status": "done",
+      "updated": "2026-12-18"
+    },
+    {
+      "id": "5.2",
+      "chapter": "Sense",
+      "title": "Buy Time for the Attack",
+      "attempts": 0,
+      "note": "7 steps · 4 quizzes",
+      "status": "done",
+      "updated": "2026-12-18"
+    },
+    {
+      "id": "5.3",
+      "chapter": "Sense",
+      "title": "Critical Positions",
+      "attempts": 0,
+      "note": "7 steps · 4 quizzes",
+      "status": "done",
+      "updated": "2026-12-18"
+    },
+    {
+      "id": "5.4",
+      "chapter": "Sense",
+      "title": "Trends and the Rooks",
+      "attempts": 0,
+      "note": "7 steps · 4 quizzes",
+      "status": "done",
+      "updated": "2026-12-18"
+    },
+    {
+      "id": "5.5",
+      "chapter": "Sense",
+      "title": "The Sense Test",
+      "attempts": 0,
+      "note": "8 steps · 6 quizzes",
+      "status": "done",
+      "updated": "2026-12-18"
     }
   ]
 }
