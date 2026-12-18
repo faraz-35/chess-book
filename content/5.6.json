@@ -1,0 +1,601 @@
+{
+  "book": "What It Takes to Become a Chess Master",
+  "author": "Andrew Soltis",
+  "chapter": "Chapter 5 · Sense",
+  "section": "5.6 — Visualize the Rooks",
+  "visualTopics": [
+    {
+      "title": "No open file needed",
+      "position": "Nijboer vs Rublevsky · Bled 2002",
+      "start": "No open file needed",
+      "frames": [
+        {
+          "reading": "Visualize the Rooks",
+          "heading": "Visualize the Rooks",
+          "kind": "Theory"
+        },
+        {
+          "caption": "Black wants the queen on g5, threatening mate on g2 and forcing a queen trade. First eliminate Black’s best piece.",
+          "audio": "55d8d86b9fe9",
+          "focus": [
+            "b7"
+          ],
+          "arrows": [
+            "d8g5!",
+            "g5g2!"
+          ],
+          "lines": [
+            {
+              "title": "Allow the queen sortie",
+              "frames": [
+                {
+                  "caption": "Give Black a free move.",
+                  "audio": "349cb883d879",
+                  "move": "h3"
+                },
+                {
+                  "caption": "The queen threatens mate on g2.",
+                  "audio": "47cdeb8242a3",
+                  "move": "Qg5"
+                },
+                {
+                  "caption": "White must deal with the threat.",
+                  "audio": "7567e57e105a",
+                  "move": "Qxg5"
+                },
+                {
+                  "caption": "Black has exchanged a dangerous attacker. That is why the bishop exchange is urgent.",
+                  "audio": "1fc132ec8bc3",
+                  "arrows": [
+                    "b7g2!"
+                  ],
+                  "move": "hxg5"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Offer a bishop exchange that brings your queen to the center.",
+          "audio": "1ce6ca476d66",
+          "focus": [
+            "f4"
+          ],
+          "hintAudio": "0d1635f9ffe1",
+          "ask": "Be4",
+          "hint": "Block the long diagonal where your queen can recapture.",
+          "guide": "d3e4 b7e4"
+        },
+        {
+          "caption": "The bishops face each other.",
+          "audio": "ffdfa6a3c6d7",
+          "arrows": [
+            "e4b7"
+          ],
+          "move": "Be4"
+        },
+        {
+          "caption": "Black takes.",
+          "audio": "468c4e33d6dd",
+          "arrows": [
+            "f4e4"
+          ],
+          "move": "Bxe4"
+        },
+        {
+          "caption": "White keeps the queens on. The b-pawn could advance.",
+          "audio": "98543a063382",
+          "arrows": [
+            "b3b4"
+          ],
+          "move": "Qxe4"
+        },
+        {
+          "caption": "Black stops that. Without a knight trade the a-pawn has trouble going farther.",
+          "audio": "14dca964a5cc",
+          "focus": [
+            "a4",
+            "a5"
+          ],
+          "move": "a5"
+        },
+        {
+          "caption": "If Black castles, picture the queen on g4 and a knight coming all the way from a4. The knight on a4 also prevents the a-pawn from advancing.",
+          "audio": "6807db14207a",
+          "focus": [
+            "g7"
+          ],
+          "arrows": [
+            "a4b2",
+            "b2d3",
+            "d3f4",
+            "f4h5"
+          ]
+        },
+        {
+          "caption": "Which pawn near the king could a rook attack from the third rank after a lift through d3?",
+          "audio": "3af394c29226",
+          "focus": [
+            "d3",
+            "g3"
+          ],
+          "hintAudio": "4d9a986715f1",
+          "target": "g7",
+          "hint": "Look along the g-file from g3.",
+          "guide": "g3g7"
+        },
+        {
+          "caption": "No open file is needed. Picture the rook turning twice.",
+          "audio": "585ec962550a",
+          "arrows": [
+            "d1d3",
+            "d3g3",
+            "g3g7"
+          ],
+          "move": "Rad1"
+        },
+        {
+          "caption": "The target moves one step closer.",
+          "audio": "e29664b61bbe",
+          "arrows": [
+            "g3g6"
+          ],
+          "move": "g6"
+        },
+        {
+          "caption": "The rook turns. If Black castles, the queen could join on g4.",
+          "audio": "6586215926c8",
+          "arrows": [
+            "d3g3",
+            "e4g4"
+          ],
+          "move": "Rd3"
+        },
+        {
+          "caption": "The king walks instead.",
+          "audio": "785e1d0e838d",
+          "focus": [
+            "f8"
+          ],
+          "move": "Kf8"
+        },
+        {
+          "caption": "The rook has arrived. The other rook can follow.",
+          "audio": "03a41ecc8e1a",
+          "arrows": [
+            "e1d1",
+            "d1d3"
+          ],
+          "move": "Rg3"
+        },
+        {
+          "caption": "Black defends g6.",
+          "audio": "d2e99f11c86f",
+          "arrows": [
+            "g7g6+"
+          ],
+          "move": "Kg7"
+        },
+        {
+          "caption": "White creates a lever.",
+          "audio": "2dc1f7b15290",
+          "arrows": [
+            "h4h5"
+          ],
+          "move": "h4"
+        },
+        {
+          "caption": "Black blocks it.",
+          "audio": "95fc851f85a2",
+          "focus": [
+            "h5"
+          ],
+          "move": "h5"
+        }
+      ],
+      "pages": "101–102"
+    },
+    {
+      "title": "Bring the second rook",
+      "position": "Nijboer vs Rublevsky · Move 23",
+      "start": "Bring the second rook",
+      "frames": [
+        {
+          "reading": "One rank, two routes",
+          "heading": "One rank, two routes",
+          "kind": "Practice"
+        },
+        {
+          "caption": "Move the front rook two squares up its file onto a square protected by the h-pawn.",
+          "audio": "510a40907bc8",
+          "focus": [
+            "h4"
+          ],
+          "hintAudio": "1ed3f55a9b14",
+          "ask": "Rg5",
+          "hint": "Look at the square attacked by h4.",
+          "guide": "g3g5 h4g5"
+        },
+        {
+          "caption": "The rook takes a protected square and frees g3.",
+          "audio": "98cf998b7490",
+          "arrows": [
+            "h4g5"
+          ],
+          "move": "Rg5"
+        },
+        {
+          "caption": "Black struggles to find an active file.",
+          "audio": "071b18c7fe38",
+          "focus": [
+            "a7"
+          ],
+          "move": "Ra7"
+        },
+        {
+          "caption": "Here comes the second rook.",
+          "audio": "37d1ac32f777",
+          "arrows": [
+            "d1d3",
+            "d3f3"
+          ],
+          "move": "Rd1"
+        },
+        {
+          "caption": "Black tries to exchange queens on the diagonal.",
+          "audio": "b9ac27947b93",
+          "arrows": [
+            "a8e4!"
+          ],
+          "move": "Qa8"
+        },
+        {
+          "caption": "The queen steps out of the way.",
+          "audio": "1de12d1ce279",
+          "arrows": [
+            "f4f7"
+          ],
+          "move": "Qf4"
+        },
+        {
+          "caption": "Black watches the center.",
+          "audio": "cef3b8dda1f7",
+          "focus": [
+            "c6"
+          ],
+          "move": "Qc6"
+        },
+        {
+          "caption": "The second rook turns the corner.",
+          "audio": "def924eca562",
+          "arrows": [
+            "d3f3"
+          ],
+          "move": "Rd3"
+        },
+        {
+          "caption": "Black has spent two moves returning to the same square.",
+          "audio": "7a2d5cd5652d",
+          "focus": [
+            "a8"
+          ],
+          "move": "Raa8"
+        },
+        {
+          "caption": "Even the knight can improve via d3, f4 and h5.",
+          "audio": "c3bda5b6edce",
+          "arrows": [
+            "b2d3",
+            "d3f4",
+            "f4h5"
+          ],
+          "move": "Nb2"
+        },
+        {
+          "caption": "Black prepares to defend.",
+          "audio": "ffa31ab17548",
+          "focus": [
+            "h6"
+          ],
+          "move": "Rh6"
+        },
+        {
+          "caption": "Both white rooks bear on the king’s shelter.",
+          "audio": "bdd10bdb62f8",
+          "arrows": [
+            "f3f7",
+            "g5g6"
+          ],
+          "move": "Rf3"
+        },
+        {
+          "caption": "The rook must cover f7.",
+          "audio": "d4fa3855ee5b",
+          "arrows": [
+            "f8f7+"
+          ],
+          "move": "Rf8"
+        },
+        {
+          "caption": "White clears f4.",
+          "audio": "1077d2df71c2",
+          "arrows": [
+            "f3f4"
+          ],
+          "move": "Qd2"
+        },
+        {
+          "caption": "The queen eyes h4.",
+          "audio": "318a634b8f05",
+          "arrows": [
+            "e4h4!"
+          ],
+          "move": "Qe4"
+        },
+        {
+          "caption": "Taking h4 would allow the rook to f4 and a breakthrough on f7.",
+          "audio": "1b0b4bf6c3ff",
+          "arrows": [
+            "f3f4",
+            "f4f7"
+          ],
+          "move": "Nd3",
+          "lines": [
+            {
+              "title": "Take the h-pawn",
+              "frames": [
+                {
+                  "caption": "The pawn looks free.",
+                  "audio": "0e66e602dec9",
+                  "move": "Qxh4"
+                },
+                {
+                  "caption": "The rook attacks the queen.",
+                  "audio": "0837b5d4da8a",
+                  "move": "Rf4"
+                },
+                {
+                  "caption": "Black grabs a rook.",
+                  "audio": "e116d2021c1f",
+                  "move": "Qxg5"
+                },
+                {
+                  "caption": "White checks before recapturing the queen on g5.",
+                  "audio": "3620a1996bb3",
+                  "arrows": [
+                    "d2g5!"
+                  ],
+                  "move": "Rxf7+"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Black waits again.",
+          "audio": "a75ae38bb0ad",
+          "focus": [
+            "a8"
+          ],
+          "move": "Ra8"
+        },
+        {
+          "caption": "If the knight takes e5, a rook can attack the queen from f4.",
+          "audio": "44e5f1844eaf",
+          "arrows": [
+            "f3f4"
+          ],
+          "move": "Rgg3",
+          "lines": [
+            {
+              "title": "Take the e-pawn",
+              "frames": [
+                {
+                  "caption": "The knight attacks the rook.",
+                  "audio": "a541e6d6bd11",
+                  "move": "Nxe5"
+                },
+                {
+                  "caption": "The rook attacks the queen. Once she leaves, the knight on e5 is vulnerable to capture.",
+                  "audio": "0151e587d38c",
+                  "arrows": [
+                    "f4e4",
+                    "d3e5"
+                  ],
+                  "move": "Rf4"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Back to the defense of f7.",
+          "audio": "1f52fce8659f",
+          "arrows": [
+            "f8f7"
+          ],
+          "move": "Rf8"
+        },
+        {
+          "caption": "The queen enters.",
+          "audio": "dd7eb438ae90",
+          "arrows": [
+            "g5e7"
+          ],
+          "move": "Qg5"
+        },
+        {
+          "caption": "The rook leaves the sixth rank.",
+          "audio": "bba819d1f9ad",
+          "focus": [
+            "h7"
+          ],
+          "move": "Rh7"
+        },
+        {
+          "caption": "Another attacker hits f7.",
+          "audio": "916499b34f0d",
+          "arrows": [
+            "e7f7"
+          ],
+          "move": "Qe7"
+        },
+        {
+          "caption": "The defense is stretched.",
+          "audio": "5b521075c5af",
+          "focus": [
+            "f7",
+            "g6"
+          ],
+          "move": "Qc6"
+        },
+        {
+          "caption": "Taking the rook would allow the queen to mate on g5.",
+          "audio": "0540336079d5",
+          "arrows": [
+            "g7g6+",
+            "e7g5!"
+          ],
+          "move": "Rxg6+",
+          "lines": [
+            {
+              "title": "Accept the rook",
+              "frames": [
+                {
+                  "caption": "The king is drawn out.",
+                  "audio": "407df1459384",
+                  "move": "Kxg6"
+                },
+                {
+                  "caption": "The pawn on h4 protects the queen. The two rooks made this possible.",
+                  "audio": "370edea5b6d9",
+                  "arrows": [
+                    "h4g5",
+                    "g5g6!"
+                  ],
+                  "move": "Qg5#"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Black declines.",
+          "audio": "bcbaf63b2d83",
+          "focus": [
+            "h8"
+          ],
+          "move": "Kh8"
+        },
+        {
+          "caption": "The first rook now attacks f7.",
+          "audio": "bf82c87cb94b",
+          "arrows": [
+            "f6f7!"
+          ],
+          "move": "Rgf6"
+        },
+        {
+          "caption": "Black shifts again.",
+          "audio": "4e112eb2dd3b",
+          "arrows": [
+            "g7g6+"
+          ],
+          "move": "Rg7"
+        },
+        {
+          "caption": "The rook drives the king back.",
+          "audio": "988c715f9a73",
+          "arrows": [
+            "h6h8!"
+          ],
+          "move": "Rh6+"
+        },
+        {
+          "caption": "There is one last turn for the other rook.",
+          "audio": "0daa0f209997",
+          "arrows": [
+            "f3g3"
+          ],
+          "move": "Kg8"
+        },
+        {
+          "caption": "Black resigned. Both rooks have crossed the third rank to reach the king.",
+          "audio": "d2b1fc67b033",
+          "arrows": [
+            "g3g7",
+            "h6h8!"
+          ],
+          "move": "Rg3"
+        },
+        {
+          "reading": "A quick forecast",
+          "heading": "A quick forecast",
+          "kind": "Takeaway"
+        }
+      ],
+      "pages": "102–103"
+    }
+  ],
+  "baseFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "sections": [
+    {
+      "title": "Visualize the Rooks",
+      "steps": [
+        {
+          "title": "Visualize the Rooks",
+          "text": "Start with the most powerful pieces after the queen. Rooks often have the most room to improve after move ten. Picture a destination for each of the four rooks and look for an obstacle on each route.\n\nRemember Short’s potential doubled rooks on the f-file, the pair that could attack a7, and the three heavy pieces facing the white king on the c-file. In each case the difference between the two sides told you where the game was going.",
+          "slideAudio": [
+            "95d6e4cee48f",
+            "c95d17789f81"
+          ]
+        },
+        {
+          "title": "No open file needed",
+          "text": "Remove the best defender and use the third rank twice.",
+          "quiz": {
+            "solution": "Be4",
+            "hint": "Block the long diagonal where your queen can recapture.",
+            "praise": "The bishops face each other."
+          },
+          "fen": "r2qk2r/1b1n1pp1/p3p2p/2p1P3/N1Pp1Q2/1P1B4/P4PPP/R3R1K1 w kq - 0 17"
+        }
+      ]
+    },
+    {
+      "title": "One rank, two routes",
+      "steps": [
+        {
+          "title": "One rank, two routes",
+          "text": "The first rook has reached g3. Where should it move to let the other one through? Check that the square is protected and leaves either f3 or g3 free for its partner.",
+          "slideAudio": [
+            "d5788464b869"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A quick forecast",
+      "steps": [
+        {
+          "title": "A quick forecast",
+          "text": "After the first ten moves, rooks often have more room for improvement than any other piece. Their power makes even one good route worth noticing.\n\nPicture the doubled rooks on the f-file, the pressure against a7, the three heavy pieces on the c-file and the two lifts across the third rank. Ask which route the opponent can actually prevent.",
+          "slideAudio": [
+            "c8e1be961014",
+            "4154333cfe35"
+          ]
+        },
+        {
+          "title": "Bring the second rook",
+          "text": "Trace the second rook lift and the knight maneuver, then test both tactical defenses.",
+          "quiz": {
+            "solution": "Rg5",
+            "hint": "Look at the square attacked by h4.",
+            "praise": "The rook takes a protected square and frees g3."
+          },
+          "fen": "r2q3r/3n1pk1/4p1p1/p1p1P2p/N1PpQ2P/1P4R1/P4PP1/4R1K1 w - - 0 23"
+        }
+      ]
+    }
+  ]
+}

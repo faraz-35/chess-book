@@ -225,6 +225,7 @@ class VisualPlayer {
       if (this.playing || this.voice.enabled) this.play();
     };
     document.addEventListener("keydown", (event) => {
+      if (event.target instanceof HTMLSelectElement) return;
       if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || this.testing) return;
       if (event.key === "ArrowLeft") this.show(this.index - 1);
       if (event.key === "ArrowRight") this.forward();
@@ -256,7 +257,9 @@ class VisualPlayer {
     this.frames = this.topic.frames;
     this.branch = null;
     $("#opening").textContent = this.topic.position;
-    $("#topic-number").textContent = `Lesson ${index + 1} of ${this.topics.length}`;
+    const pages = this.topic.pages;
+    const reference = pages ? `${pages.includes("–") ? "pp." : "p."} ${pages} · ` : "";
+    $("#topic-number").textContent = `${reference}Lesson ${index + 1} of ${this.topics.length}`;
     [...$("#topics").children].forEach((tile, i) => {
       if (index === i) tile.setAttribute("aria-current", "step");
       else tile.removeAttribute("aria-current");
@@ -495,13 +498,13 @@ class VisualPlayer {
 
   render() {
     const frame = this.frame;
-    $("h1").textContent = frame.heading ?? this.topic.title;
+    $("h1").textContent = frame.variation ?? frame.heading ?? this.topic.title;
     $("#opening").textContent = frame.illustration === "shuffle" ? "Shuffled illustration" : this.topic.position;
     this.caption(frame.caption);
     const game = this.game();
     const side = game.turn() === "w" ? "White" : "Black";
-    $("#turn").textContent = frame.kind ?? (frame.target ? "Find the target" : game.in_checkmate() ? "Checkmate" : this.question && !frame.memory
-      ? side + " to play" : frame.move ? this.notation(frame) : "Watch");
+    $("#turn").textContent = (frame.resume ? "Back · " : "") + (frame.kind ?? (frame.target ? "Find the target" : game.in_checkmate() ? "Checkmate" : this.question && !frame.memory
+      ? side + " to play" : frame.move ? this.notation(frame) : "Watch"));
     $("#turn").classList.toggle("context", !!frame.kind);
     const actions = $("#actions");
     const assist = $("#assist");
@@ -527,9 +530,9 @@ class VisualPlayer {
       }
     } else if (frame.move) {
       const moves = this.frames.slice(0, this.index + 1);
-      const reset = moves.findLastIndex(f => f.reset);
+      const reset = moves.findLastIndex(f => f.reset && (!f.variation || frame.variation));
       moves.forEach((f, i) => {
-        if (!f.move || i < reset) return;
+        if (!f.move || i < reset || (f.variation && !frame.variation)) return;
         const step = button(this.notation(f), () => this.show(i), "played");
         if (i === this.index) step.setAttribute("aria-current", "step");
         actions.append(step);
@@ -540,6 +543,25 @@ class VisualPlayer {
     if (frame.hint) {
       assist.append(button(`${icon("hint")} Hint`, () => this.hint()));
       if (!frame.choices || frame.blind) assist.append(button("Show me", () => this.reveal()));
+    }
+    if (frame.kind === "Opening") {
+      const start = this.frames.findIndex((f, i) => i > this.index && f.kind !== "Opening");
+      if (start >= 0) assist.append(button("Jump to position", () => this.show(start, this.playing)));
+    } else if (frame.variation || frame.lines) {
+      const back = this.frames.findIndex((f, i) => i > this.index && !f.variation);
+      let anchor = this.index;
+      while (this.frames[anchor].variation) anchor--;
+      const menu = document.createElement("select");
+      menu.ariaLabel = "Explore variations";
+      menu.add(new Option("Explore variations", anchor));
+      this.frames.slice(anchor + 1, back).forEach((f, i) => {
+        if (f.reset) menu.add(new Option(f.variation, anchor + i + 1));
+      });
+      menu.value = frame.variation ? this.frames.slice(0, this.index + 1).findLastIndex(f => f.reset) : anchor;
+      menu.onfocus = () => { if (this.playing) this.stop(); };
+      menu.onchange = () => this.show(Number(menu.value), true);
+      assist.append(menu, button(frame.variation ? "Return to game" : "Skip variations",
+        () => this.show(back, this.playing)));
     }
     this.updateControls();
   }
@@ -591,7 +613,8 @@ class VisualPlayer {
     this.frames.forEach((frame, i) => {
       const segment = button("", () => this.show(i), i <= this.index ? "past" : "");
       segment.ariaLabel = frame.reading ? `Text slide · ${frame.heading}` : `Frame ${i + 1}`;
-      segment.title = frame.heading ?? (frame.move ? this.notation(frame) : frame.caption);
+      segment.title = (frame.variation ? frame.variation + " · " : "") +
+        (frame.heading ?? (frame.move ? this.notation(frame) : frame.caption));
       if (frame.kind) segment.classList.add("context");
       if (frame.reading) segment.classList.add("page-mark");
       if (i === this.index) segment.setAttribute("aria-current", "step");

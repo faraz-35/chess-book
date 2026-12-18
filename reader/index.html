@@ -83,7 +83,7 @@
     const title = s.section.replace(/^[\d.]+ — /, "");
     const count = s.topics ? `${s.topics.length} lessons` : `${s.steps} steps`;
     row.innerHTML = `<span class="id">${s.id}</span><span class="name">${title}
-      <small>${count}</small></span><span class="arrow" aria-hidden="true">→</span>`;
+      <small>${count}${s.pages ? " · pp. " + s.pages : ""}</small></span><span class="arrow" aria-hidden="true">→</span>`;
     toc.appendChild(row);
   }
 })();

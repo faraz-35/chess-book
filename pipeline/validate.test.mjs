@@ -22,11 +22,12 @@ const [threats, further, progress, tacticsTest] = tactics;
 const more = [1, 2, 3, 4].map(n =>
   JSON.parse(readFileSync(new URL(`../content/4.${n}.json`, import.meta.url), "utf8")));
 const [pressure, candidates, loyalty, moreTest] = more;
-const sense = [1, 2, 3, 4, 5].map(n =>
+const sense = [1, 2, 3, 4, 5, 6, 7].map(n =>
   JSON.parse(readFileSync(new URL(`../content/5.${n}.json`, import.meta.url), "utf8")));
-const [urgency, prevention, critical, trends, senseTest] = sense;
+const [urgency, counterplay, prevention, critical, trends, rooks, senseTest] = sense;
 const chaptersAfterOne = [...habits, ...tactics, ...more, ...sense];
-const topicCount = doc => doc === moreTest || doc === senseTest ? 6 : 4;
+const senseCounts = [3, 3, 2, 4, 3, 2, 6];
+const topicCount = doc => senseCounts[sense.indexOf(doc)] ?? (doc === moreTest ? 6 : 4);
 
 test("the lesson presents each text slide once, using all paragraphs from the written step", () => {
   for (const [doc, count] of [
@@ -34,7 +35,7 @@ test("the lesson presents each text slide once, using all paragraphs from the wr
     [targets, 3], [pieces, 4], [calculation, 4], [practice, 4],
     [threats, 3], [further, 3], [progress, 3], [tacticsTest, 4],
     [pressure, 2], [candidates, 3], [loyalty, 4], [moreTest, 2],
-    [urgency, 3], [prevention, 3], [critical, 3], [trends, 3], [senseTest, 2],
+    [urgency, 5], [counterplay, 3], [prevention, 3], [critical, 4], [trends, 4], [rooks, 3], [senseTest, 2],
   ]) {
     const topics = compileTopics(doc, Chess);
     const slides = topics.flatMap(t => t.frames).filter(frame => frame.reading);
@@ -60,7 +61,7 @@ test("both choices run exactly once, starting with the student's move and resett
       const sequence = compareLines(topic, choice);
       assert.equal(sequence.length, topic.frameCount);
       const frames = sequence.slice(topic.frames.length);
-      const reset = frames.findIndex(frame => frame.reset);
+      const reset = frames.findIndex(frame => frame.reset && !frame.variation);
       const other = question.choices.find(candidate => candidate !== choice);
       assert.deepEqual(frames.slice(0, reset), choice.frames);
       assert.equal(frames[reset].fen, question.fen);
@@ -109,7 +110,7 @@ test("square selections have hints and leave the displayed position unchanged", 
     [threats, ["d5"]], [further, ["g8"]], [progress, ["f7", "a6"]],
     [tacticsTest, ["b5", "e6", "c4", "h7"]],
     [pressure, ["c1"]], [candidates, ["h3"]], [loyalty, ["d6"]], [moreTest, ["b7", "f1", "g2"]],
-    [urgency, ["h3"]], [prevention, ["h1"]], [critical, ["d3"]], [trends, ["g7"]], [senseTest, []],
+    [urgency, ["h3"]], [prevention, ["h1"]], [critical, ["d3"]], [rooks, ["g7"]], [senseTest, []],
   ]) {
     const topics = compileTopics(doc, Chess);
     const taps = topics.flatMap(topic => topic.frames.filter(f => f.target));
@@ -131,7 +132,7 @@ test("historical examples follow the seed games up to the start of any analysis"
   const [find, work, think, quiz] = habits.map(doc => compileTopics(doc, Chess));
   const [force, justify, convert, test] = tactics.map(doc => compileTopics(doc, Chess));
   const [press, compare, persist, reviewMore] = more.map(doc => compileTopics(doc, Chess));
-  const [rush, slow, turn, forecast, reviewSense] = sense.map(doc => compileTopics(doc, Chess));
+  const [rush, race, slow, turn, forecast, lift, reviewSense] = sense.map(doc => compileTopics(doc, Chess));
   for (const [topic, event, ply, white, black] of [
     [strategy[0], "Hoogovens", 88], [strategy[3], "Linares", 39],
     [review[0], "Caro-Kann catastrophe", 16], [review[2], "Novgorod", 35], [review[3], "Novgorod", 49],
@@ -158,10 +159,13 @@ test("historical examples follow the seed games up to the start of any analysis"
     [reviewMore[2], "ch-Europe Women", 43], [reviewMore[3], "GM", 29],
     [reviewMore[4], "Wch U20", 57], [reviewMore[5], "Gori", 27],
     [rush[0], "XXVII SuperGM", 72], [rush[1], "FIDE-Wch k.o.", 30], [rush[2], "FIDE-Wch k.o.", 39],
-    [slow[2], "EU-chT", 24, "Smyslov"], [slow[3], "EU-chT", 37, "Smyslov"],
+    [race[0], "Minsk", 0], [race[1], "Harrachov", 38], [race[2], "Harrachov", 50],
+    [slow[0], "EU-chT", 24, "Smyslov"], [slow[1], "EU-chT", 37, "Smyslov"],
     [turn[0], "EU-chT", 35, "Hug"], [turn[1], "Eurotel Trophy", 41],
     [turn[2], "Eurotel Trophy", 45], [turn[3], "Haag olm", 38],
-    [forecast[0], "Hastings7980", 19], [forecast[1], "Corus", 36], [forecast[3], "Olympiad", 32],
+    [forecast[0], "Hastings7980", 0], [forecast[1], "Corus", 36], [forecast[2], "ch-RUS", 27],
+    [lift[0], "Olympiad", 32], [lift[1], "Olympiad", 44],
+    [reviewSense[0], "RUS-ch team", 40], [reviewSense[4], "Romania", 20],
     [reviewSense[1], "73rd Tata Steel GMA", 34, "Carlsen", "Nakamura"],
     [reviewSense[2], "39th Olympiad Women", 59], [reviewSense[3], "Hoogovens", 22, "Seirawan"],
     [reviewSense[5], "Candidats sf1", 42],
@@ -180,7 +184,7 @@ test("historical examples follow the seed games up to the start of any analysis"
     const frames = [...topic.frames, ...played];
     for (const frame of frames) {
       if (frame.kind === "Analysis") break;
-      if (!frame.move) continue;
+      if (!frame.move || frame.variation) continue;
       assert.ok(game.move(moves[game.history().length]));
       assert.equal(frame.fen, game.fen(), event);
     }
@@ -266,4 +270,46 @@ test("PGN validation reads moves after a blank line and checks later games", (t)
   assert.equal(rest.length, 0);
   assert.ok(error.path.endsWith("#games[1]"));
   assert.match(error.message, /Qh8#.*illegal/);
+});
+
+test("Sense keeps the book order, page references and each returning variation", () => {
+  const headings = ["Sense", "Counterplay", "Prophylaxis = Time Saved", "Critical Positions",
+    "Plus-moves", "Visualize the Rooks", "Quiz"];
+  const counts = [[2, 1, 5], [6, 2, 2], [0, 4], [5, 6, 0, 7], [5, 1, 7], [1, 3], [4, 1, 2, 2, 3, 2]];
+  for (const [i, doc] of sense.entries()) {
+    assert.equal(doc.section, `5.${i + 1} — ${headings[i]}`);
+    for (const [j, topic] of compileTopics(doc, Chess).entries()) {
+      assert.match(topic.pages, /^\d+(–\d+)?$/);
+      const choices = topic.frames.at(-1).choices;
+      const paths = choices ? choices.map(c => compareLines(topic, c)) : [topic.frames];
+      for (const path of paths) {
+        const starts = path.filter(f => f.variation && f.reset);
+        assert.equal(starts.length, counts[i][j], topic.title);
+        let anchor;
+        for (const [index, frame] of path.entries()) {
+          if (!frame.variation) {
+            if (anchor) {
+              assert.ok(frame.resume);
+              assert.equal(frame.before, anchor);
+              anchor = null;
+            }
+          } else {
+            anchor ??= path[index - 1].fen;
+            assert.equal(frame.before, frame.reset ? anchor : path[index - 1].fen);
+            assert.ok(frame.move);
+          }
+        }
+        assert.ok(!anchor);
+      }
+    }
+  }
+});
+
+test("a bad move or recording inside a variation fails validation", () => {
+  for (const change of [{ move: "Ke8" }, { audio: "0123456789ab" }]) {
+    const doc = structuredClone(urgency);
+    const nested = doc.visualTopics[0].frames.at(-1).choices[0].frames[0].lines[0];
+    Object.assign(nested.frames[0], change);
+    assert.ok(validateSection(doc).some(error => error.path === "visualTopics"));
+  }
 });

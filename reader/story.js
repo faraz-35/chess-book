@@ -23,7 +23,7 @@ export function compileTopics(doc, Chess) {
   function sequence(frames, fen, main = false) {
     if (!Array.isArray(frames) || !frames.length) throw Error("Missing frames");
     const line = new Chess(fen);
-    return frames.map((frame, index) => {
+    const path = frames.map((frame, index) => {
       const before = line.fen();
       if (frame.reading) {
         const paragraphs = readings.get(frame.reading);
@@ -67,6 +67,27 @@ export function compileTopics(doc, Chess) {
       if (choices && choices[0].move.san === choices[1].move.san) throw Error("Duplicate candidate");
       return { ...frame, move, before, fen: line.fen(), choices };
     });
+    // Replay each detour from its own copy of the anchor. The next game
+    // frame already has the correct before-position, even after a capture.
+    const expanded = [];
+    for (const [index, frame] of path.entries()) {
+      expanded.push(frame);
+      if (frame.lines === undefined) continue;
+      if (!Array.isArray(frame.lines) || !frame.lines.length || frame.ask || frame.choices ||
+          frame.target || frame === path.at(-1)) throw Error("Variation needs a return to the lesson");
+      for (const { title, frames: moves } of frame.lines) {
+        if (!title?.trim() || !Array.isArray(moves) || moves.some(f =>
+          !f.move || f.lines || f.ask || f.target || f.memory || f.choices || f.reading)) {
+          throw Error("Invalid variation");
+        }
+        const branch = sequence(moves, frame.fen);
+        branch.forEach((step, i) => expanded.push({
+          ...step, variation: title, kind: "Variation", reset: i === 0,
+        }));
+      }
+      path[index + 1].resume = true;
+    }
+    return expanded;
   }
 
   const topics = (doc.visualTopics ?? []).map((topic) => {

@@ -215,60 +215,85 @@
     {
       "id": "5.1",
       "chapter": "Chapter 5 · Sense",
-      "section": "5.1 — Who Needs to Hurry?",
+      "section": "5.1 — Sense",
       "file": "content/5.1.json",
-      "steps": 7,
+      "steps": 8,
       "topics": [
         "One useful step",
         "Spend a second pawn",
-        "Keep the king in the center",
-        "The race to trade"
-      ]
+        "Keep the king in the center"
+      ],
+      "pages": "84–87"
     },
     {
       "id": "5.2",
       "chapter": "Chapter 5 · Sense",
-      "section": "5.2 — Buy Time for the Attack",
+      "section": "5.2 — Counterplay",
       "file": "content/5.2.json",
-      "steps": 7,
+      "steps": 6,
       "topics": [
+        "The race to trade",
         "Close the other wing",
-        "Try a second plan",
-        "Four moves that save time",
-        "The moment to calculate"
-      ]
+        "Try a second plan"
+      ],
+      "pages": "87–90"
     },
     {
       "id": "5.3",
       "chapter": "Chapter 5 · Sense",
-      "section": "5.3 — Critical Positions",
+      "section": "5.3 — Prophylaxis = Time Saved",
       "file": "content/5.3.json",
-      "steps": 7,
+      "steps": 5,
+      "topics": [
+        "Four moves that save time",
+        "The moment to calculate"
+      ],
+      "pages": "90–92"
+    },
+    {
+      "id": "5.4",
+      "chapter": "Chapter 5 · Sense",
+      "section": "5.4 — Critical Positions",
+      "file": "content/5.4.json",
+      "steps": 8,
       "topics": [
         "Trade the outpost",
         "Four against one",
         "Two ways to threaten mate",
         "Can the sacrifice wait?"
-      ]
-    },
-    {
-      "id": "5.4",
-      "chapter": "Chapter 5 · Sense",
-      "section": "5.4 — Trends and the Rooks",
-      "file": "content/5.4.json",
-      "steps": 7,
-      "topics": [
-        "A knight worth two pawns",
-        "Interrupt the trend",
-        "An impressive outpost",
-        "No open file needed"
-      ]
+      ],
+      "pages": "92–96"
     },
     {
       "id": "5.5",
       "chapter": "Chapter 5 · Sense",
-      "section": "5.5 — The Sense Test",
+      "section": "5.5 — Plus-moves",
       "file": "content/5.5.json",
+      "steps": 7,
+      "topics": [
+        "A knight worth two pawns",
+        "Interrupt the trend",
+        "An impressive outpost"
+      ],
+      "pages": "96–101"
+    },
+    {
+      "id": "5.6",
+      "chapter": "Chapter 5 · Sense",
+      "section": "5.6 — Visualize the Rooks",
+      "file": "content/5.6.json",
+      "steps": 5,
+      "topics": [
+        "No open file needed",
+        "Bring the second rook"
+      ],
+      "pages": "101–103"
+    },
+    {
+      "id": "5.7",
+      "chapter": "Chapter 5 · Sense",
+      "section": "5.7 — Quiz",
+      "file": "content/5.7.json",
       "steps": 8,
       "topics": [
         "26 · Who benefits from trades?",
@@ -277,7 +302,8 @@
         "29 · Spend the development lead",
         "30 · Before Black castles",
         "31 · Read the last two moves"
-      ]
+      ],
+      "pages": "103–105"
     }
   ]
 }

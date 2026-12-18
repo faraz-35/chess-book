@@ -106,7 +106,12 @@ export function buildIndex() {
       const steps = (doc.sections ?? []).reduce((n, s) => n + (s.steps?.length ?? 0), 0);
       const entry = { id: doc.id ?? file.replace(".json", ""), chapter: doc.chapter, section: doc.section, file: `content/${file}`, steps };
       if (doc.guided) entry.guided = true;
-      if (doc.visualTopics) entry.topics = doc.visualTopics.map(({ title }) => title);
+      if (doc.visualTopics) {
+        entry.topics = doc.visualTopics.map(({ title }) => title);
+        const first = doc.visualTopics[0]?.pages?.split("–")[0];
+        const last = doc.visualTopics.at(-1)?.pages?.split("–").at(-1);
+        if (first && last) entry.pages = first === last ? first : `${first}–${last}`;
+      }
       sections.push(entry);
     } catch {
       // a section mid-generation is not manifest material yet

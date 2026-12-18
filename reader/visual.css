@@ -413,3 +413,18 @@
 @media (max-width: 359px) {
   .cinema #next-frame.to-board svg { display: none; }
 }
+
+.cinema #assist select {
+  max-width: min(100%, 25ch);
+  padding: 6px 9px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--warm);
+  font: inherit;
+}
+.cinema #timeline:has(:nth-child(40)) { gap: 2px; }
+.cinema #timeline:has(:nth-child(70)) { gap: 1px; }
+@media (min-width: 901px) {
+  .cinema #topics:not(:has(> :nth-child(4))) { grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); }
+}

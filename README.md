@@ -22,7 +22,7 @@ it in chess.js before it ships.
   choice plays first, then the board resets to show the other line.
 - Tap a square name in a caption to locate it. The timeline and arrow keys
   let you revisit individual positions. Muting switches to timed captions.
-- All twenty-one sections in chapters 1–5 open the same player, including older bookmarks.
+- All twenty-three sections in chapters 1–5 open the same player, including older bookmarks.
   The original step data still supplies positions, quizzes and memory questions.
   Sections without visual topics retain the basic reader fallback.
 
@@ -110,23 +110,27 @@ after resignation in historical lessons are marked as analysis.
 
 ## Chapter 5 · Sense
 
-Give the opponent two useful moves in your head, then decide whether to
-force play, prevent counterplay or take time to improve a piece.
+The [chapter coverage audit](docs/chapter-5.md) maps 23 lessons to the
+printed pages, game scores, quiz answers and side lines. The section list
+follows the book. Each lesson shows the corresponding page range.
 
-| Section | Board task | Examples |
+| Section | Pages | Focus |
 | --- | --- | --- |
-| 5.1 Who Needs to Hurry? | Remove checks, race development and save an attacking bishop from exchange. | Topalov–Gashimov, Anand–Nikolić, Malaniuk–Alexandrov study |
-| 5.2 Buy Time for the Attack | Lock one wing, change targets and identify when to start calculating. | Hennings–McCurdy study, Smyslov–Filip |
-| 5.3 Critical Positions | Trade an outpost, prevent a blockade and compare the same sacrifice one move apart. | Hug–Spassky, Polgár–Kasparov, Euwe–Carls |
-| 5.4 Trends and the Rooks | Count useful moves, interrupt an unfavorable trend and trace rook routes. | Christiansen–Short, Short–Kasparov, Hasangatin–Yakovich study, Nijboer–Rublevsky |
-| 5.5 The Sense Test | Play review problems 26–31. | Nevostrujev–Volzhin study, Carlsen–Nakamura, Foisor–Hoang Thanh Trang, Seirawan–van der Wiel, Atalik–Negelescu study, Karpov–Yusupov |
+| 5.1 Sense | 84–87 | Danger, human risk, timing and development |
+| 5.2 Counterplay | 87–90 | Trading an attacker, locking a wing and switching plans |
+| 5.3 Prophylaxis = Time Saved | 90–92 | Five preventive moves and the decision to offer a pawn |
+| 5.4 Critical Positions | 92–96 | Structural changes, impossible-looking moves and delayed sacrifices |
+| 5.5 Plus-moves | 96–101 | Compare improvements and interrupt an unfavorable trend |
+| 5.6 Visualize the Rooks | 101–103 | Compare future rook routes and use the third rank twice |
+| 5.7 Quiz | 103–105 | All six problems, 26–31 |
 
-The five studies adapt the ideas in original positions. The two lessons on
-the locked wing share one study. For historical examples, the game scores
-come from [PGN Mentor](https://www.pgnmentor.com/files.html) and the
-[2010 Women’s Olympiad archive](https://theweekinchess.com/assets/files/pgn/olymw10.pgn).
-Problem 29 shows the pawn-first analysis. The recorded queen-first order
-reaches the same ending, where Seirawan developed his bishop to b2.
+Side lines play automatically. **Explore variations** selects one directly.
+**Return to game** resumes at the next lesson frame from the original position.
+**Jump to position** skips an opening replay. A board frame can supply
+`lines`, each with a title and an array of narrated move frames. The compiler
+replays each line from the position after its parent frame. Leave a following
+frame for the return. Each topic's optional `pages` field supplies its print
+reference and the section range on the contents page.
 
 ## Generate
 
