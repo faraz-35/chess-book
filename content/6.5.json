@@ -1,0 +1,839 @@
+{
+  "book": "What It Takes to Become a Chess Master",
+  "author": "Andrew Soltis",
+  "chapter": "Chapter 6 · Winnability",
+  "section": "6.5 — The Winning Hierarchy",
+  "visualTopics": [
+    {
+      "title": "Which pair stays?",
+      "start": "Which pair stays?",
+      "position": "Gelfand vs Gurevich · Linares 1991",
+      "pages": "124–126",
+      "frames": [
+        {
+          "reading": "The Winning Hierarchy",
+          "heading": "The Winning Hierarchy",
+          "kind": "Theory"
+        },
+        {
+          "reading": "An outside extra pawn",
+          "heading": "An outside extra pawn",
+          "kind": "Theory"
+        },
+        {
+          "caption": "You have the extra pawn. Remove the piece that could blockade your center.",
+          "audio": "a757ac8cb292",
+          "focus": [
+            "d4",
+            "e6",
+            "d5"
+          ],
+          "ask": "Bxd4",
+          "hint": "Give up the bishop for the knight.",
+          "guide": "f6d4",
+          "hintAudio": "47db564ccb62"
+        },
+        {
+          "caption": "The queen recapture lets Black force a second exchange. Try both defenses.",
+          "audio": "dc9c4ef5fae9",
+          "move": "Bxd4",
+          "lines": [
+            {
+              "title": "Force a pawn ending",
+              "frames": [
+                {
+                  "caption": "Queen takes on d4.",
+                  "audio": "5fe4d0df7de2",
+                  "move": "Qxd4"
+                },
+                {
+                  "caption": "Queen to b1, check.",
+                  "audio": "b018fcb24e1c",
+                  "move": "Qb1+"
+                },
+                {
+                  "caption": "King to g2.",
+                  "audio": "b0def0093918",
+                  "move": "Kg2"
+                },
+                {
+                  "caption": "Queen to e4, check.",
+                  "audio": "ed68f210e030",
+                  "move": "Qe4+"
+                },
+                {
+                  "caption": "Queen takes on e4.",
+                  "audio": "96598fa74325",
+                  "move": "Qxe4"
+                },
+                {
+                  "caption": "The connected central pawns give the king a winning task.",
+                  "audio": "685956140f87",
+                  "focus": [
+                    "d5",
+                    "e4"
+                  ],
+                  "move": "fxe4"
+                }
+              ]
+            },
+            {
+              "title": "Block the check",
+              "frames": [
+                {
+                  "caption": "Queen takes on d4.",
+                  "audio": "5fe4d0df7de2",
+                  "move": "Qxd4"
+                },
+                {
+                  "caption": "Queen to b1, check.",
+                  "audio": "b018fcb24e1c",
+                  "move": "Qb1+"
+                },
+                {
+                  "caption": "King to g2.",
+                  "audio": "b0def0093918",
+                  "move": "Kg2"
+                },
+                {
+                  "caption": "Queen to e4, check.",
+                  "audio": "ed68f210e030",
+                  "move": "Qe4+"
+                },
+                {
+                  "caption": "Pawn to f3.",
+                  "audio": "1b8df7ae50f0",
+                  "move": "f3"
+                },
+                {
+                  "caption": "Queen takes on d4.",
+                  "audio": "5fe4d0df7de2",
+                  "move": "Qxd4"
+                },
+                {
+                  "caption": "Pawn takes on d4.",
+                  "audio": "57dcc7d058b4",
+                  "move": "exd4"
+                },
+                {
+                  "caption": "King to g5.",
+                  "audio": "967742318613",
+                  "move": "Kg5"
+                },
+                {
+                  "caption": "Pawn to f4, check.",
+                  "audio": "c79f9cddfc3a",
+                  "move": "f4+"
+                },
+                {
+                  "caption": "The king can turn toward the center. White has no counterplay on the far wing.",
+                  "audio": "36ace1602ac1",
+                  "move": "Kf6"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Gelfand keeps the queens.",
+          "audio": "b43233920461",
+          "move": "exd4"
+        },
+        {
+          "caption": "The queen occupies the second rank.",
+          "audio": "424a122dc002",
+          "move": "Qb2"
+        },
+        {
+          "caption": "How can Black create a passer away from the kingside?",
+          "audio": "90d1d6d8bd3c",
+          "move": "Kg2"
+        },
+        {
+          "caption": "Offer the e-pawn to clear the neighboring file.",
+          "audio": "e3885fbdecf3",
+          "ask": "e5",
+          "hint": "Push it one square.",
+          "guide": "e6e5",
+          "hintAudio": "3092989be128"
+        },
+        {
+          "caption": "The e-pawn dislodges the blockader.",
+          "audio": "9763b7ee98d3",
+          "move": "e5"
+        },
+        {
+          "caption": "Pawn takes on e5.",
+          "audio": "c20813f205bb",
+          "move": "dxe5"
+        },
+        {
+          "caption": "Now the d-pawn is passed.",
+          "audio": "af0afd43ba85",
+          "move": "Qxe5"
+        },
+        {
+          "caption": "Queen to d2, check.",
+          "audio": "9f68a57255da",
+          "move": "Qd2+"
+        },
+        {
+          "caption": "King to g7.",
+          "audio": "f0eade89c361",
+          "move": "Kg7"
+        },
+        {
+          "caption": "Pawn to f3.",
+          "audio": "1b8df7ae50f0",
+          "move": "f3"
+        },
+        {
+          "caption": "Push until White has to watch the pawn.",
+          "audio": "b87ca0790816",
+          "move": "d4"
+        },
+        {
+          "caption": "King to f2.",
+          "audio": "ec6bc149aa49",
+          "move": "Kf2"
+        },
+        {
+          "caption": "The queen supports the pawn from the side.",
+          "audio": "22285bfe115f",
+          "arrows": [
+            "c5d4"
+          ],
+          "move": "Qc5"
+        },
+        {
+          "caption": "Queen to b2.",
+          "audio": "366817c3aec2",
+          "move": "Qb2"
+        },
+        {
+          "caption": "Phase two. Bring the king to the kingside pawns.",
+          "audio": "41e0394f6605",
+          "move": "Kf6"
+        },
+        {
+          "caption": "King to e2.",
+          "audio": "503c77e6be07",
+          "move": "Ke2"
+        },
+        {
+          "caption": "Queen to c4, check.",
+          "audio": "80ad29fb2c57",
+          "move": "Qc4+"
+        },
+        {
+          "caption": "King to d2.",
+          "audio": "7216392d5aeb",
+          "move": "Kd2"
+        },
+        {
+          "caption": "The king is through the first barrier.",
+          "audio": "a2661eb609dc",
+          "move": "Kg5"
+        },
+        {
+          "caption": "Queen to a3.",
+          "audio": "9342ebf924e2",
+          "move": "Qa3"
+        },
+        {
+          "caption": "The queen heads to e3.",
+          "audio": "cb2ab0158351",
+          "move": "Qe6"
+        },
+        {
+          "caption": "Queen to b4.",
+          "audio": "384b506c9bfa",
+          "move": "Qb4"
+        },
+        {
+          "caption": "Checks force the king farther away.",
+          "audio": "d629417f80ac",
+          "move": "Qe3+"
+        },
+        {
+          "caption": "King to c2.",
+          "audio": "3a5a5ee2c428",
+          "move": "Kc2"
+        },
+        {
+          "caption": "Queen to f2, check.",
+          "audio": "745f1bfef118",
+          "move": "Qf2+"
+        },
+        {
+          "caption": "King to c1.",
+          "audio": "4bc0b82a082f",
+          "move": "Kc1"
+        },
+        {
+          "caption": "Queen to g1, check.",
+          "audio": "88b9e09e7f0a",
+          "move": "Qg1+"
+        },
+        {
+          "caption": "King to c2.",
+          "audio": "3a5a5ee2c428",
+          "move": "Kc2"
+        },
+        {
+          "caption": "The first pawn falls.",
+          "audio": "cb13dc082d64",
+          "move": "Qxh2+"
+        },
+        {
+          "caption": "King to d3.",
+          "audio": "99609c1767f8",
+          "move": "Kd3"
+        },
+        {
+          "caption": "The second follows.",
+          "audio": "a10b11f09a98",
+          "move": "Qxg3"
+        },
+        {
+          "caption": "Queen to e7, check.",
+          "audio": "076eb5ca4ebe",
+          "move": "Qe7+"
+        },
+        {
+          "caption": "Black is safe. The passer did its job without ever reaching the last rank.",
+          "audio": "d1c5ad1c0200",
+          "move": "Kh6"
+        },
+        {
+          "caption": "Would a single extra pawn usually win this matchup, or would you want two? Averbakh rated queen endings even higher than knight endings. Before exchanging queens out of fear of checks, look for a way to shelter the king.",
+          "audio": "7cfbf25fa4fa"
+        }
+      ],
+      "orientation": "black"
+    },
+    {
+      "title": "Choose the bishop ending",
+      "start": "Choose the bishop ending",
+      "position": "Portisch vs Karpov · Tilburg 1986",
+      "pages": "125–127",
+      "frames": [
+        {
+          "reading": "Four against three",
+          "heading": "Four against three",
+          "kind": "Theory"
+        },
+        {
+          "reading": "Compare your prediction",
+          "heading": "Compare your prediction",
+          "kind": "Theory"
+        },
+        {
+          "caption": "White threatens to take on b6. You can arrange either a rook ending or a bishop ending.",
+          "audio": "1f00c7303886",
+          "arrows": [
+            "a5b6"
+          ]
+        },
+        {
+          "caption": "Take on a5 or offer a bishop trade on d4. Which ending gives Black more to play for?",
+          "audio": "7155d698df04",
+          "hint": "Take the pawn on a5.",
+          "hintAudio": "04876561518b",
+          "arrows": [
+            "b6a5",
+            "f6d4+"
+          ],
+          "guide": "b6a5 f6d4+",
+          "choices": [
+            {
+              "label": "Keep bishops",
+              "compare": {
+                "caption": "Take on a5 first and try to exchange rooks.",
+                "audio": "04dfc6579c6a"
+              },
+              "frames": [
+                {
+                  "caption": "Pawn takes on a5.",
+                  "audio": "dba58950d1ca",
+                  "move": "bxa5"
+                },
+                {
+                  "caption": "White removes a7.",
+                  "audio": "1d86e750de74",
+                  "move": "Bxa7"
+                },
+                {
+                  "caption": "Offer the rook trade now.",
+                  "audio": "518e0bfa06e8",
+                  "move": "Rb4"
+                },
+                {
+                  "caption": "Rook takes on b4.",
+                  "audio": "1575fd13cd15",
+                  "move": "Rxb4"
+                },
+                {
+                  "caption": "Two passers, far apart. White’s doubled pawns obstruct the bishop.",
+                  "audio": "b13d0417dfd1",
+                  "focus": [
+                    "b4",
+                    "h6",
+                    "f2",
+                    "f4"
+                  ],
+                  "move": "axb4",
+                  "lines": [
+                    {
+                      "title": "Race too soon",
+                      "frames": [
+                        {
+                          "caption": "Pawn to b6.",
+                          "audio": "b3b62ca10c7b",
+                          "move": "b6"
+                        },
+                        {
+                          "caption": "The bishop holds the b-pawn on the long diagonal.",
+                          "audio": "2473d33cd203",
+                          "arrows": [
+                            "d4b6"
+                          ],
+                          "move": "Bd4"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "caption": "King to e3.",
+                  "audio": "ba9880352435",
+                  "move": "Ke3"
+                },
+                {
+                  "caption": "Prepare to watch b8.",
+                  "audio": "66814efd5035",
+                  "move": "Be7"
+                },
+                {
+                  "caption": "King to d4.",
+                  "audio": "05cda054113d",
+                  "move": "Kd4"
+                },
+                {
+                  "caption": "The second passer sets off.",
+                  "audio": "f65842567a32",
+                  "move": "h5"
+                },
+                {
+                  "caption": "Pawn to b6.",
+                  "audio": "b3b62ca10c7b",
+                  "move": "b6"
+                },
+                {
+                  "caption": "Both passers on the b-file are two moves from promotion.",
+                  "audio": "7e8ac15f6bbf",
+                  "move": "b3"
+                },
+                {
+                  "caption": "Pawn to b7.",
+                  "audio": "361285d6f0e1",
+                  "move": "b7"
+                },
+                {
+                  "caption": "The bishop guards the promotion square.",
+                  "audio": "4fcaede4f6df",
+                  "arrows": [
+                    "d6b8"
+                  ],
+                  "move": "Bd6",
+                  "lines": [
+                    {
+                      "title": "Promote immediately",
+                      "frames": [
+                        {
+                          "caption": "Pawn to b8.",
+                          "audio": "a3ce42b948af",
+                          "move": "b8=Q"
+                        },
+                        {
+                          "caption": "Bishop takes on b8.",
+                          "audio": "563f421f5658",
+                          "move": "Bxb8"
+                        },
+                        {
+                          "caption": "Bishop takes on b8.",
+                          "audio": "563f421f5658",
+                          "move": "Bxb8"
+                        },
+                        {
+                          "caption": "The new passer on b2 is unstoppable.",
+                          "audio": "307bcee66b10",
+                          "move": "b2"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "caption": "King to c3.",
+                  "audio": "7bf0cc836eb1",
+                  "move": "Kc3"
+                },
+                {
+                  "caption": "Keep the two threats alive.",
+                  "audio": "91d596b3b2c0",
+                  "move": "h4"
+                },
+                {
+                  "caption": "The bishop tries to lure its opponent away.",
+                  "audio": "31d599e6a582",
+                  "move": "Bd4",
+                  "lines": [
+                    {
+                      "title": "Run too quickly",
+                      "frames": [
+                        {
+                          "caption": "Pawn to h3.",
+                          "audio": "3befbb315602",
+                          "move": "h3"
+                        },
+                        {
+                          "caption": "The bishop challenges the guard of b8.",
+                          "audio": "725fda0a9187",
+                          "arrows": [
+                            "e5d6"
+                          ],
+                          "move": "Be5"
+                        }
+                      ]
+                    },
+                    {
+                      "title": "Steal a pawn",
+                      "frames": [
+                        {
+                          "caption": "Bishop takes on f4.",
+                          "audio": "98a930e15c6e",
+                          "move": "Bxf4"
+                        },
+                        {
+                          "caption": "Bishop to e5.",
+                          "audio": "d2dc81ac2c76",
+                          "move": "Be5"
+                        },
+                        {
+                          "caption": "Pawn to h3.",
+                          "audio": "3befbb315602",
+                          "move": "h3"
+                        },
+                        {
+                          "caption": "Pawn to b8.",
+                          "audio": "a3ce42b948af",
+                          "move": "b8=Q"
+                        },
+                        {
+                          "caption": "Bishop takes on e5, check.",
+                          "audio": "c8e03e7e58c7",
+                          "move": "Bxe5+"
+                        },
+                        {
+                          "caption": "The queen can stop the h-pawn.",
+                          "audio": "bdb2c49e04cd",
+                          "move": "Qxe5"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "caption": "Keep control of the promotion square. Occupy it yourself.",
+                  "audio": "e1cf192a93a3",
+                  "ask": "Bb8",
+                  "hint": "Retreat along the diagonal to b8.",
+                  "guide": "d6b8",
+                  "hintAudio": "164f46131692"
+                },
+                {
+                  "caption": "The bishop cannot be deflected easily now.",
+                  "audio": "c11ee8a7e8aa",
+                  "move": "Bb8"
+                },
+                {
+                  "caption": "Bishop to e5.",
+                  "audio": "d2dc81ac2c76",
+                  "move": "Be5"
+                },
+                {
+                  "caption": "Bishop to a7.",
+                  "audio": "96ce5b394a19",
+                  "move": "Ba7"
+                },
+                {
+                  "caption": "Bishop to d4.",
+                  "audio": "80bb3880a8e1",
+                  "move": "Bd4"
+                },
+                {
+                  "caption": "Advance the other pawn at just the right moment.",
+                  "audio": "9dc72c21bc2f",
+                  "move": "b2"
+                },
+                {
+                  "caption": "King to c2.",
+                  "audio": "3a5a5ee2c428",
+                  "move": "Kc2"
+                },
+                {
+                  "caption": "Back to b8. Portisch resigned.",
+                  "audio": "88e63c2faa77",
+                  "move": "Bb8"
+                },
+                {
+                  "caption": "Try to eliminate the guard.",
+                  "audio": "85177466a84a",
+                  "move": "Be5",
+                  "kind": "Analysis"
+                },
+                {
+                  "caption": "The h-pawn runs.",
+                  "audio": "deeee02ab4b3",
+                  "move": "h3",
+                  "kind": "Analysis"
+                },
+                {
+                  "caption": "Bishop takes on b8.",
+                  "audio": "563f421f5658",
+                  "move": "Bxb8",
+                  "kind": "Analysis"
+                },
+                {
+                  "caption": "One square left.",
+                  "audio": "663e56a0f505",
+                  "move": "h2",
+                  "kind": "Analysis"
+                },
+                {
+                  "caption": "Bishop to e5.",
+                  "audio": "d2dc81ac2c76",
+                  "move": "Be5",
+                  "kind": "Analysis"
+                },
+                {
+                  "caption": "Promote with check to pull the king away.",
+                  "audio": "92bc2fef0b25",
+                  "move": "b1=Q+",
+                  "kind": "Analysis"
+                },
+                {
+                  "caption": "King takes on b1.",
+                  "audio": "a0a2a034af1d",
+                  "move": "Kxb1",
+                  "kind": "Analysis"
+                },
+                {
+                  "caption": "The second promotion also checks.",
+                  "audio": "06f6cf7e1919",
+                  "move": "h1=Q+",
+                  "kind": "Analysis"
+                },
+                {
+                  "caption": "The bishop could stop one pawn. The king could stop the other. A promotion with check broke that coordination.",
+                  "audio": "1d853cf1510e"
+                }
+              ]
+            },
+            {
+              "label": "Keep rooks",
+              "compare": {
+                "caption": "Offer the bishop instead. How active can White’s rook become?",
+                "audio": "fcc8338f194b"
+              },
+              "frames": [
+                {
+                  "caption": "Bishop to d4.",
+                  "audio": "80bb3880a8e1",
+                  "move": "Bd4"
+                },
+                {
+                  "caption": "Bishop takes on d4.",
+                  "audio": "dadc92264138",
+                  "move": "Bxd4"
+                },
+                {
+                  "caption": "Rook takes on d4.",
+                  "audio": "68fdf36a9615",
+                  "move": "Rxd4"
+                },
+                {
+                  "caption": "Rook to c1.",
+                  "audio": "4d5c3b1c3fe8",
+                  "move": "Rc1"
+                },
+                {
+                  "caption": "King to e7.",
+                  "audio": "57cca87345c8",
+                  "move": "Ke7"
+                },
+                {
+                  "caption": "Pawn takes on b6.",
+                  "audio": "8faea592f3ee",
+                  "move": "axb6"
+                },
+                {
+                  "caption": "Pawn takes on b6.",
+                  "audio": "8faea592f3ee",
+                  "move": "axb6"
+                },
+                {
+                  "caption": "Rook to h1.",
+                  "audio": "fd11acc08c50",
+                  "move": "Rh1"
+                },
+                {
+                  "caption": "Rook to d6.",
+                  "audio": "2ccad181e2f0",
+                  "move": "Rd6"
+                },
+                {
+                  "caption": "The rook reaches the h-pawn from the side and holds up the advance.",
+                  "audio": "7934a7c7b5a1",
+                  "arrows": [
+                    "h5h6"
+                  ],
+                  "move": "Rh5"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "orientation": "black"
+    }
+  ],
+  "baseFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "sections": [
+    {
+      "title": "The Winning Hierarchy",
+      "steps": [
+        {
+          "title": "The Winning Hierarchy",
+          "text": "You are a pawn up and you get to decide which pair of pieces stays on the board. Which ending would you choose?\n\nMake a prediction before you see the estimates. Then notice how much your answer depends on where the pawns stand.",
+          "slideAudio": [
+            "00f650109d79",
+            "37147c0a2461"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "An outside extra pawn",
+      "steps": [
+        {
+          "title": "An outside extra pawn",
+          "text": "For a typical extra pawn on the other wing, start with pawn endings, then knights, then queens. Next come same-colored bishops, bishop against knight, then knight against bishop. Rooks come near the bottom, just above opposite-colored bishops.\n\nThe first piece named belongs to the stronger side. With all pawns on one wing, the knight gains ground against a bishop and the bishop loses much of its range advantage.",
+          "slideAudio": [
+            "ded55f593c0b",
+            "97b6821e42d0"
+          ]
+        },
+        {
+          "title": "Which pair stays?",
+          "text": "You are a pawn up and you get to decide which pair of pieces stays on the board. Which ending would you choose?",
+          "quiz": {
+            "solution": "Bxd4",
+            "hint": "Give up the bishop for the knight.",
+            "praise": "The queen recapture lets Black force a second exchange. Try both defenses."
+          },
+          "fen": "8/7p/4pbpk/1q1p1p2/3N4/4P1P1/5P1P/3Q2K1 b - - 1 42"
+        }
+      ]
+    },
+    {
+      "title": "Four against three",
+      "steps": [
+        {
+          "title": "Four against three",
+          "text": "At the U.S. Chess School, eight young players considered four kingside pawns against three. Picture an extra e-pawn beside the f, g and h-pawns. Would you keep queens, rooks or same-colored bishops?",
+          "slideAudio": [
+            "ae615bedca82"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Compare your prediction",
+      "steps": [
+        {
+          "title": "Compare your prediction",
+          "text": "The estimates in this exercise were about fifty percent with queens, thirty with rooks and twenty with same-colored bishops. Several students had expected much more from the bishops and far less from the queens.\n\nThese are rough teaching estimates for that particular pawn distribution. Now look at an equal-material position where the bishop ending offers much better prospects than the rook ending.",
+          "slideAudio": [
+            "949c60c5bbf9",
+            "fc4945903406"
+          ]
+        },
+        {
+          "title": "Choose the bishop ending",
+          "text": "At the U.S. Chess School, eight young players considered four kingside pawns against three. Picture an extra e-pawn beside the f, g and h-pawns. Would you keep queens, rooks or same-colored bishops?",
+          "quiz": {
+            "solution": "bxa5",
+            "hint": "Take the pawn on a5.",
+            "praise": "The bishop could stop one pawn. The king could stop the other. A promotion with check broke that coordination.",
+            "variations": [
+              {
+                "moves": [
+                  "bxa5",
+                  "Bxa7",
+                  "Rb4",
+                  "Rxb4",
+                  "axb4",
+                  "Ke3",
+                  "Be7",
+                  "Kd4",
+                  "h5",
+                  "b6",
+                  "b3",
+                  "b7",
+                  "Bd6",
+                  "Kc3",
+                  "h4",
+                  "Bd4",
+                  "Bb8",
+                  "Be5",
+                  "Ba7",
+                  "Bd4",
+                  "b2",
+                  "Kc2",
+                  "Bb8",
+                  "Be5",
+                  "h3",
+                  "Bxb8",
+                  "h2",
+                  "Be5",
+                  "b1=Q+",
+                  "Kxb1",
+                  "h1=Q+"
+                ],
+                "feedback": "The bishop could stop one pawn. The king could stop the other. A promotion with check broke that coordination."
+              },
+              {
+                "moves": [
+                  "Bd4",
+                  "Bxd4",
+                  "Rxd4",
+                  "Rc1",
+                  "Ke7",
+                  "axb6",
+                  "axb6",
+                  "Rh1",
+                  "Rd6",
+                  "Rh5"
+                ],
+                "feedback": "The rook reaches the h-pawn from the side and holds up the advance."
+              }
+            ]
+          },
+          "fen": "8/p4k2/1p3b1p/PP3p2/2r2P2/4BK2/5P2/1R6 b - - 0 50"
+        }
+      ]
+    }
+  ]
+}

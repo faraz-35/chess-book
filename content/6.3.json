@@ -1,0 +1,927 @@
+{
+  "book": "What It Takes to Become a Chess Master",
+  "author": "Andrew Soltis",
+  "chapter": "Chapter 6 · Winnability",
+  "section": "6.3 — Golden Rule",
+  "visualTopics": [
+    {
+      "title": "Keep the passer alive",
+      "start": "Keep the passer alive",
+      "position": "Cebalo vs Smirin · Solin 1999",
+      "pages": "115–116",
+      "frames": [
+        {
+          "reading": "A pawn you can use",
+          "heading": "A pawn you can use",
+          "kind": "Theory"
+        },
+        {
+          "caption": "The queen blocks d6. Compare a threat to the blockader with an immediate sacrifice on h5.",
+          "audio": "aa8270f8247f",
+          "focus": [
+            "d6",
+            "d7",
+            "h5"
+          ],
+          "lines": [
+            {
+              "title": "Chase the queen",
+              "frames": [
+                {
+                  "caption": "Queen to c7.",
+                  "audio": "9cfcc2e81e52",
+                  "move": "Qc7"
+                },
+                {
+                  "caption": "Queen to e6.",
+                  "audio": "5f23b215dd80",
+                  "move": "Qe6"
+                },
+                {
+                  "caption": "Pawn to d7.",
+                  "audio": "381f23a6e087",
+                  "move": "d7"
+                },
+                {
+                  "caption": "Black removes the rook and threatens mate on g2.",
+                  "audio": "4ec96015384e",
+                  "arrows": [
+                    "d5g2!"
+                  ],
+                  "move": "Qxd5"
+                }
+              ]
+            },
+            {
+              "title": "Cash in immediately",
+              "frames": [
+                {
+                  "caption": "Rook takes on h5, check.",
+                  "audio": "cd9b4585f53f",
+                  "move": "Rxh5+"
+                },
+                {
+                  "caption": "Pawn takes on h5.",
+                  "audio": "ca42a363784d",
+                  "move": "gxh5"
+                },
+                {
+                  "caption": "Queen takes on h5, check.",
+                  "audio": "e9147e740009",
+                  "move": "Qxh5+"
+                },
+                {
+                  "caption": "King to g7.",
+                  "audio": "f0eade89c361",
+                  "move": "Kg7"
+                },
+                {
+                  "caption": "Queen takes on e2.",
+                  "audio": "b36c1e37e9a3",
+                  "move": "Qxe2"
+                },
+                {
+                  "caption": "Queen takes on d6, check.",
+                  "audio": "21b41bd0ffca",
+                  "move": "Qxd6+"
+                },
+                {
+                  "caption": "White has an extra pawn. The dangerous passer is gone, so creating and pushing a new one will take work.",
+                  "audio": "00bb6381fd49",
+                  "focus": [
+                    "h3"
+                  ],
+                  "move": "Kh1"
+                }
+              ]
+            },
+            {
+              "title": "Restrict the rook first",
+              "frames": [
+                {
+                  "caption": "The queen guards d2. A rook move to e5 will be harder to meet.",
+                  "audio": "f03a225e30c6",
+                  "arrows": [
+                    "d4d2",
+                    "d5e5"
+                  ],
+                  "move": "Qd4"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Find the rook lift that offers a trade while keeping the pawn.",
+          "audio": "bffb54530b8f",
+          "ask": "Re5",
+          "hint": "Put the rook on e5. Think where the queen would recapture.",
+          "guide": "d5e5",
+          "hintAudio": "6a34da5571a8"
+        },
+        {
+          "caption": "Try accepting the offer. The queen gets to e5 with a route to e7.",
+          "audio": "0d55ff850487",
+          "move": "Re5",
+          "lines": [
+            {
+              "title": "Trade rooks",
+              "frames": [
+                {
+                  "caption": "Rook takes on e5.",
+                  "audio": "7e5e63a0efef",
+                  "move": "Rxe5"
+                },
+                {
+                  "caption": "The queen can reach e7 and break the blockade.",
+                  "audio": "e5129fe95f18",
+                  "arrows": [
+                    "e5e7",
+                    "e7d7"
+                  ],
+                  "move": "Qxe5"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Black declines. Now the rook on d2 is exposed to a queen fork.",
+          "audio": "89ae881a2d95",
+          "move": "Rd2",
+          "lines": [
+            {
+              "title": "Too direct",
+              "frames": [
+                {
+                  "caption": "Rook to e7.",
+                  "audio": "da86592f16dc",
+                  "move": "Re7"
+                },
+                {
+                  "caption": "Queen takes on d6, check.",
+                  "audio": "21b41bd0ffca",
+                  "move": "Qxd6+"
+                },
+                {
+                  "caption": "Queen takes on d6.",
+                  "audio": "41d8d9febd35",
+                  "move": "Qxd6"
+                },
+                {
+                  "caption": "Rook takes on d6.",
+                  "audio": "bb5fbf6a169d",
+                  "move": "Rxd6"
+                },
+                {
+                  "caption": "Rook takes on f7, check.",
+                  "audio": "970f1cc606ca",
+                  "move": "Rxf7+"
+                },
+                {
+                  "caption": "The passer has disappeared into a drawish rook ending.",
+                  "audio": "280dbe95effd",
+                  "move": "Kh6"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Now the sacrifice works much better.",
+          "audio": "30342569c7f1",
+          "move": "Rxh5+",
+          "lines": [
+            {
+              "title": "Take the rook now",
+              "frames": [
+                {
+                  "caption": "Pawn takes on h5.",
+                  "audio": "ca42a363784d",
+                  "move": "gxh5"
+                },
+                {
+                  "caption": "Queen takes on h5, check.",
+                  "audio": "e9147e740009",
+                  "move": "Qxh5+"
+                },
+                {
+                  "caption": "King to g8.",
+                  "audio": "f63e06399ca1",
+                  "move": "Kg8"
+                },
+                {
+                  "caption": "Queen to g5, check.",
+                  "audio": "cb41a7034979",
+                  "move": "Qg5+"
+                },
+                {
+                  "caption": "King to f8.",
+                  "audio": "e260c3fdf676",
+                  "move": "Kf8"
+                },
+                {
+                  "caption": "White still has d6 and can maneuver the queen via d4 and c5 to c7.",
+                  "audio": "84f3159d7c25",
+                  "arrows": [
+                    "d2d4",
+                    "d4c5",
+                    "c5c7"
+                  ],
+                  "move": "Qxd2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "In the game Black declined the sacrifice.",
+          "audio": "9cb8bead7ac1",
+          "move": "Kg8"
+        },
+        {
+          "caption": "The rook returns to guard the passer.",
+          "audio": "38078c02186f",
+          "move": "Rd5"
+        },
+        {
+          "caption": "Rook to e2.",
+          "audio": "78c5c8c2fafc",
+          "move": "Re2"
+        },
+        {
+          "caption": "The queen takes the central route.",
+          "audio": "845435b0d84e",
+          "move": "Qd4"
+        },
+        {
+          "caption": "Rook to e6.",
+          "audio": "1737b45c6c42",
+          "move": "Re6"
+        },
+        {
+          "caption": "Switch to the other wing.",
+          "audio": "a66cfc739b9a",
+          "move": "Qb6"
+        },
+        {
+          "caption": "Rook to e2.",
+          "audio": "78c5c8c2fafc",
+          "move": "Re2"
+        },
+        {
+          "caption": "One queenside pawn falls.",
+          "audio": "ef1e656301d4",
+          "move": "Qxa6"
+        },
+        {
+          "caption": "Queen to e6.",
+          "audio": "5f23b215dd80",
+          "move": "Qe6"
+        },
+        {
+          "caption": "A second pawn goes.",
+          "audio": "8ee5e9ad6c2f",
+          "move": "Qxb5"
+        },
+        {
+          "caption": "Rook to f2.",
+          "audio": "1910e3e8824e",
+          "move": "Rf2"
+        },
+        {
+          "caption": "The passer reaches the seventh. Black resigned after the next move.",
+          "audio": "54e671f14d0e",
+          "move": "d7"
+        },
+        {
+          "caption": "Queen to e4.",
+          "audio": "d9efcdf40de5",
+          "move": "Qe4"
+        },
+        {
+          "caption": "The passed pawn dictated the defense even while the queen was collecting pawns far away.",
+          "audio": "a7d138d9c2c6",
+          "focus": [
+            "d7"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Give up a pawn for activity",
+      "start": "Give up a pawn for activity",
+      "position": "Kramnik vs Aronian · Turin Olympiad 2006",
+      "pages": "116–117",
+      "frames": [
+        {
+          "reading": "The defender gets a vote",
+          "heading": "The defender gets a vote",
+          "kind": "Theory"
+        },
+        {
+          "caption": "White attacks e7 and wants both rooks on the c-file. Chasing the bishop looks natural.",
+          "audio": "9be5185f1ef3",
+          "arrows": [
+            "g5e7",
+            "d1c1"
+          ],
+          "lines": [
+            {
+              "title": "Push the bishop away",
+              "frames": [
+                {
+                  "caption": "Pawn to f6.",
+                  "audio": "54717d7bace1",
+                  "move": "f6"
+                },
+                {
+                  "caption": "Bishop to e3.",
+                  "audio": "48d7b05692e0",
+                  "move": "Be3"
+                },
+                {
+                  "caption": "Rook to c7.",
+                  "audio": "724f19e91b50",
+                  "move": "Rc7"
+                },
+                {
+                  "caption": "The queen aims for e6 with check. White can add pressure with the f-pawn or h-pawn.",
+                  "audio": "8e65ec0efa64",
+                  "arrows": [
+                    "e4e6",
+                    "f3f4",
+                    "h2h4"
+                  ],
+                  "move": "Qe4"
+                }
+              ]
+            },
+            {
+              "title": "The other retreat",
+              "frames": [
+                {
+                  "caption": "Pawn to f6.",
+                  "audio": "54717d7bace1",
+                  "move": "f6"
+                },
+                {
+                  "caption": "Bishop to d2.",
+                  "audio": "8af21031116b",
+                  "move": "Bd2"
+                },
+                {
+                  "caption": "Rook to c8.",
+                  "audio": "7d997ed59f51",
+                  "move": "Rc8"
+                },
+                {
+                  "caption": "The rook lines up with the hole on e6.",
+                  "audio": "8fc77e17ed52",
+                  "arrows": [
+                    "e1e6"
+                  ],
+                  "move": "Re1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Contest the open file without weakening e6.",
+          "audio": "e3a8ee4e1557",
+          "ask": "Rc7",
+          "hint": "Slide the rook on d7 one file left.",
+          "guide": "d7c7",
+          "hintAudio": "9eda855b5588"
+        },
+        {
+          "caption": "The rook takes the file. Does the pawn matter more than that?",
+          "audio": "8e2958f7f289",
+          "move": "Rc7",
+          "lines": [
+            {
+              "title": "Double on the file",
+              "frames": [
+                {
+                  "caption": "Bishop takes on e7.",
+                  "audio": "528d2c14754a",
+                  "move": "Bxe7"
+                },
+                {
+                  "caption": "The extra pawn is doubled on the f-file. Black has both rooks working.",
+                  "audio": "b3ca54fad8c0",
+                  "arrows": [
+                    "c8c1"
+                  ],
+                  "move": "Rfc8"
+                }
+              ]
+            },
+            {
+              "title": "Go after the bishop",
+              "frames": [
+                {
+                  "caption": "Bishop takes on e7.",
+                  "audio": "528d2c14754a",
+                  "move": "Bxe7"
+                },
+                {
+                  "caption": "Rook to e8.",
+                  "audio": "6c5a03aea2b5",
+                  "move": "Re8"
+                },
+                {
+                  "caption": "Bishop takes on d6.",
+                  "audio": "f22a80c29f42",
+                  "move": "Bxd6"
+                },
+                {
+                  "caption": "Rook takes on c1.",
+                  "audio": "a0877db0cada",
+                  "move": "Rxc1"
+                },
+                {
+                  "caption": "Bishop takes on b8.",
+                  "audio": "563f421f5658",
+                  "move": "Bxb8"
+                },
+                {
+                  "caption": "Black takes both rooks with check.",
+                  "audio": "220a559d09fb",
+                  "move": "Rxd1+"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "White invades instead. The rook eyes a6.",
+          "audio": "4ee5ff431381",
+          "arrows": [
+            "c6a6"
+          ],
+          "move": "Rc6"
+        },
+        {
+          "caption": "Black takes.",
+          "audio": "468c4e33d6dd",
+          "move": "Rxc6"
+        },
+        {
+          "caption": "A new passer is born.",
+          "audio": "3a50f8f96715",
+          "move": "dxc6"
+        },
+        {
+          "caption": "The rook attacks it.",
+          "audio": "2bbd6c56d1d7",
+          "move": "Rc8"
+        },
+        {
+          "caption": "Look at c6. White can now take a pawn again, or invest in this one.",
+          "audio": "51b55651450e",
+          "focus": [
+            "c6",
+            "e7"
+          ]
+        }
+      ],
+      "orientation": "black"
+    },
+    {
+      "title": "Back the c-pawn",
+      "start": "Back the c-pawn",
+      "position": "Kramnik vs Aronian · Turin Olympiad 2006",
+      "pages": "117–118",
+      "frames": [
+        {
+          "reading": "Switch sides",
+          "heading": "Switch sides",
+          "kind": "Theory"
+        },
+        {
+          "caption": "First test the capture. Notice how much the verdict depends on the defender’s queen move.",
+          "audio": "455a79729056",
+          "arrows": [
+            "g5e7"
+          ],
+          "lines": [
+            {
+              "title": "A tactical reward",
+              "frames": [
+                {
+                  "caption": "Bishop takes on e7.",
+                  "audio": "528d2c14754a",
+                  "move": "Bxe7"
+                },
+                {
+                  "caption": "Rook takes on c6.",
+                  "audio": "3c09f5d1aa7f",
+                  "move": "Rxc6"
+                },
+                {
+                  "caption": "Queen to e4.",
+                  "audio": "d9efcdf40de5",
+                  "move": "Qe4"
+                },
+                {
+                  "caption": "Queen to c7.",
+                  "audio": "9cfcc2e81e52",
+                  "move": "Qc7"
+                },
+                {
+                  "caption": "Rook takes on d6.",
+                  "audio": "bb5fbf6a169d",
+                  "move": "Rxd6"
+                },
+                {
+                  "caption": "Rook takes on d6.",
+                  "audio": "bb5fbf6a169d",
+                  "move": "Rxd6"
+                },
+                {
+                  "caption": "Queen to a8, check.",
+                  "audio": "693ee72443d3",
+                  "move": "Qa8+"
+                },
+                {
+                  "caption": "Bishop to f8.",
+                  "audio": "8ddca00f913b",
+                  "move": "Bf8"
+                },
+                {
+                  "caption": "The bishop covers the mating square.",
+                  "audio": "ec57ffbd45c8",
+                  "arrows": [
+                    "e7f8"
+                  ],
+                  "move": "Qxf8#"
+                }
+              ]
+            },
+            {
+              "title": "A careful defense",
+              "frames": [
+                {
+                  "caption": "Bishop takes on e7.",
+                  "audio": "528d2c14754a",
+                  "move": "Bxe7"
+                },
+                {
+                  "caption": "Rook takes on c6.",
+                  "audio": "3c09f5d1aa7f",
+                  "move": "Rxc6"
+                },
+                {
+                  "caption": "Queen to e4.",
+                  "audio": "d9efcdf40de5",
+                  "move": "Qe4"
+                },
+                {
+                  "caption": "Queen to c8.",
+                  "audio": "0c0941677be5",
+                  "move": "Qc8"
+                },
+                {
+                  "caption": "Rook takes on d6.",
+                  "audio": "bb5fbf6a169d",
+                  "move": "Rxd6"
+                },
+                {
+                  "caption": "Rook takes on d6.",
+                  "audio": "bb5fbf6a169d",
+                  "move": "Rxd6"
+                },
+                {
+                  "caption": "An extra doubled pawn remains. Converting it is much less clear.",
+                  "audio": "734ca079a8a1",
+                  "move": "Bxd6"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Keep the passer. Put the rook where it can support every advance.",
+          "audio": "9fdc81839c96",
+          "ask": "Rc1",
+          "hint": "Line up behind c6.",
+          "guide": "d1c1",
+          "hintAudio": "8228c49a664a"
+        },
+        {
+          "caption": "The rook guards c6 all the way from home.",
+          "audio": "14a311a8063d",
+          "arrows": [
+            "c1c6"
+          ],
+          "move": "Rc1"
+        },
+        {
+          "caption": "Pawn to e6.",
+          "audio": "afe14f46e78d",
+          "move": "e6"
+        },
+        {
+          "caption": "Free the bishop for the long route to a5.",
+          "audio": "43f05007197d",
+          "move": "Bd2"
+        },
+        {
+          "caption": "The queen blockades the pawn.",
+          "audio": "25d0d7befa88",
+          "move": "Qc7"
+        },
+        {
+          "caption": "Create a second target on b5.",
+          "audio": "798b70f990f4",
+          "move": "a4"
+        },
+        {
+          "caption": "Pawn to d5.",
+          "audio": "73f403cc72f2",
+          "move": "d5"
+        },
+        {
+          "caption": "Pawn takes on b5.",
+          "audio": "e52a5b920b01",
+          "move": "axb5"
+        },
+        {
+          "caption": "Pawn takes on b5.",
+          "audio": "e52a5b920b01",
+          "move": "axb5"
+        },
+        {
+          "caption": "The queen uses the newly opened squares.",
+          "audio": "80d8ec84ccff",
+          "move": "Qb4"
+        },
+        {
+          "caption": "Rook to b8.",
+          "audio": "9581e9ac3a32",
+          "move": "Rb8"
+        },
+        {
+          "caption": "A trip around the blockade.",
+          "audio": "11eb1926425c",
+          "arrows": [
+            "a3a6"
+          ],
+          "move": "Qa3"
+        },
+        {
+          "caption": "Bishop to d4.",
+          "audio": "80bb3880a8e1",
+          "move": "Bd4"
+        },
+        {
+          "caption": "Queen to a6.",
+          "audio": "db13253b4fb0",
+          "move": "Qa6"
+        },
+        {
+          "caption": "Bishop to e5.",
+          "audio": "d2dc81ac2c76",
+          "move": "Be5"
+        },
+        {
+          "caption": "The bishop has to move again.",
+          "audio": "b21305deca1c",
+          "move": "f4"
+        },
+        {
+          "caption": "Bishop to d6.",
+          "audio": "c9d000d41daa",
+          "move": "Bd6"
+        },
+        {
+          "caption": "Now the bishop attacks the blockader.",
+          "audio": "b2bbab2ed319",
+          "move": "Ba5"
+        },
+        {
+          "caption": "Queen to c8.",
+          "audio": "0c0941677be5",
+          "move": "Qc8"
+        },
+        {
+          "caption": "The queen gets behind the defending pieces.",
+          "audio": "75676c31d7ff",
+          "move": "Qa7"
+        },
+        {
+          "caption": "Rook to a8.",
+          "audio": "9c508ab34f79",
+          "move": "Ra8"
+        },
+        {
+          "caption": "Queen to b6.",
+          "audio": "08f74def1cdb",
+          "move": "Qb6"
+        },
+        {
+          "caption": "Rook to b8.",
+          "audio": "9581e9ac3a32",
+          "move": "Rb8"
+        },
+        {
+          "caption": "The queen centralizes. Black must defend both wings.",
+          "audio": "a0b988bab59d",
+          "move": "Qd4",
+          "lines": [
+            {
+              "title": "Block with the bishop",
+              "frames": [
+                {
+                  "caption": "Bishop to c7.",
+                  "audio": "2624f8254dba",
+                  "move": "Bc7"
+                },
+                {
+                  "caption": "Bishop takes on c7.",
+                  "audio": "dd5b66459d7a",
+                  "move": "Bxc7"
+                },
+                {
+                  "caption": "Queen takes on c7.",
+                  "audio": "01c4158f44ba",
+                  "move": "Qxc7"
+                },
+                {
+                  "caption": "The rook attacks b5. The queen can join on b4.",
+                  "audio": "6cec2b4e91da",
+                  "arrows": [
+                    "c5b5",
+                    "d4b4"
+                  ],
+                  "move": "Rc5"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Black pushes the threatened pawn.",
+          "audio": "50e1cb0a9eff",
+          "move": "b4"
+        },
+        {
+          "caption": "Now advance. The rook on c1 makes this possible.",
+          "audio": "a41b2aa5a6f7",
+          "arrows": [
+            "c1c7"
+          ],
+          "move": "c7",
+          "lines": [
+            {
+              "title": "Attack from the side",
+              "frames": [
+                {
+                  "caption": "Rook to b7.",
+                  "audio": "926ff82719e9",
+                  "move": "Rb7"
+                },
+                {
+                  "caption": "Queen to f6.",
+                  "audio": "bed93d81a9e7",
+                  "move": "Qf6"
+                },
+                {
+                  "caption": "Bishop takes on c7.",
+                  "audio": "dd5b66459d7a",
+                  "move": "Bxc7"
+                },
+                {
+                  "caption": "The pin on the c-file lets the queen attack the bishop.",
+                  "audio": "bed72242d271",
+                  "arrows": [
+                    "c1c7",
+                    "e5c7"
+                  ],
+                  "move": "Qe5"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Rook to a8.",
+          "audio": "9c508ab34f79",
+          "move": "Ra8"
+        },
+        {
+          "caption": "The queen keeps watch over c7.",
+          "audio": "0abf36460849",
+          "move": "Qb6"
+        },
+        {
+          "caption": "Bishop to f8.",
+          "audio": "8ddca00f913b",
+          "move": "Bf8"
+        },
+        {
+          "caption": "The second target falls.",
+          "audio": "b4a0ee241250",
+          "move": "Bxb4"
+        },
+        {
+          "caption": "Bishop takes on b4.",
+          "audio": "a59caf7e3448",
+          "move": "Bxb4"
+        },
+        {
+          "caption": "Queen takes on b4.",
+          "audio": "c0f446c1071d",
+          "move": "Qxb4"
+        },
+        {
+          "caption": "Black resigned. The queen can go to b7 next.",
+          "audio": "c70c13b97b36",
+          "arrows": [
+            "b4b7"
+          ],
+          "move": "Qe8"
+        },
+        {
+          "caption": "White spent more than twenty moves improving pieces around a pawn that moved just one square.",
+          "audio": "60852f6b6b4c",
+          "focus": [
+            "c7"
+          ]
+        }
+      ]
+    }
+  ],
+  "baseFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "sections": [
+    {
+      "title": "A pawn you can use",
+      "steps": [
+        {
+          "title": "A pawn you can use",
+          "text": "Imagine choosing between a lasting grip on the position and an extra pawn sitting quietly at home.\n\nCompare that spare pawn with a passer one step from breaking a blockade. Which one gives you a clearer way to win?",
+          "slideAudio": [
+            "7fafb7fee64b",
+            "474d6fce04c3"
+          ]
+        },
+        {
+          "title": "Keep the passer alive",
+          "text": "Imagine choosing between a lasting grip on the position and an extra pawn sitting quietly at home.",
+          "quiz": {
+            "solution": "Re5",
+            "hint": "Put the rook on e5. Think where the queen would recapture.",
+            "praise": "Try accepting the offer. The queen gets to e5 with a route to e7."
+          },
+          "fen": "8/3q1p1k/p2P2p1/1pQR3p/1P6/P6P/4r1PK/8 w - - 3 35"
+        }
+      ]
+    },
+    {
+      "title": "The defender gets a vote",
+      "steps": [
+        {
+          "title": "The defender gets a vote",
+          "text": "If you protect material at the price of a permanent hole near your king, your opponent inherits a plan. Try offering a pawn that only adds to a doubled pair.",
+          "slideAudio": [
+            "798b94ae1f08"
+          ]
+        },
+        {
+          "title": "Give up a pawn for activity",
+          "text": "If you protect material at the price of a permanent hole near your king, your opponent inherits a plan. Try offering a pawn that only adds to a doubled pair.",
+          "quiz": {
+            "solution": "Rc7",
+            "hint": "Slide the rook on d7 one file left.",
+            "praise": "The rook takes the file. Does the pawn matter more than that?"
+          },
+          "fen": "1q3rk1/3rppbp/p2p2p1/1p1P2B1/7Q/1P3PP1/P4P1P/2RR2K1 b - - 0 19"
+        }
+      ]
+    },
+    {
+      "title": "Switch sides",
+      "steps": [
+        {
+          "title": "Switch sides",
+          "text": "Play White with the same priorities. An advanced pawn can restrict a rook, shield a square for your queen and become a threat to promote. Compare those jobs with the value of an extra doubled pawn.",
+          "slideAudio": [
+            "9d849d3aa2ba"
+          ]
+        },
+        {
+          "title": "Back the c-pawn",
+          "text": "Play White with the same priorities. An advanced pawn can restrict a rook, shield a square for your queen and become a threat to promote. Compare those jobs with the value of an extra doubled pawn.",
+          "quiz": {
+            "solution": "Rc1",
+            "hint": "Line up behind c6.",
+            "praise": "The rook guards c6 all the way from home."
+          },
+          "fen": "1qr3k1/4ppbp/p1Pp2p1/1p4B1/7Q/1P3PP1/P4P1P/3R2K1 w - - 1 22"
+        }
+      ]
+    }
+  ]
+}

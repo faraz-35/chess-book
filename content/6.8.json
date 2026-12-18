@@ -1,0 +1,890 @@
+{
+  "book": "What It Takes to Become a Chess Master",
+  "author": "Andrew Soltis",
+  "chapter": "Chapter 6 · Winnability",
+  "section": "6.8 — Quiz · 35–37",
+  "visualTopics": [
+    {
+      "title": "35 · Give back the extra pawn?",
+      "start": "35 · Give back the extra pawn?",
+      "position": "Gelfand vs Svidler · Moscow 2006",
+      "pages": "130",
+      "frames": [
+        {
+          "reading": "A pawn for a plan",
+          "heading": "A pawn for a plan",
+          "kind": "Theory"
+        },
+        {
+          "caption": "Look at the two possible invasion squares before you choose.",
+          "audio": "99a439a41ecd",
+          "focus": [
+            "b3",
+            "e4"
+          ],
+          "lines": [
+            {
+              "title": "Guard the pawn",
+              "frames": [
+                {
+                  "caption": "Queen to e2.",
+                  "audio": "fa31bc5dbd7c",
+                  "move": "Qe2"
+                },
+                {
+                  "caption": "The rook can reach b3 or Black can push e5.",
+                  "audio": "c1fd7b1c98ee",
+                  "arrows": [
+                    "b8b3",
+                    "e6e5"
+                  ],
+                  "move": "Qe4"
+                }
+              ]
+            },
+            {
+              "title": "Go deep",
+              "frames": [
+                {
+                  "caption": "Queen to d7.",
+                  "audio": "8ec30aef7327",
+                  "move": "Qd7"
+                },
+                {
+                  "caption": "Rook takes on b2.",
+                  "audio": "2784be95cd0b",
+                  "move": "Rxb2"
+                },
+                {
+                  "caption": "Taking the offered pawn allows the passer to run.",
+                  "audio": "ba2e42524214",
+                  "move": "c6"
+                }
+              ]
+            },
+            {
+              "title": "A stronger reply",
+              "frames": [
+                {
+                  "caption": "Queen to d7.",
+                  "audio": "8ec30aef7327",
+                  "move": "Qd7"
+                },
+                {
+                  "caption": "Queen to e4.",
+                  "audio": "d9efcdf40de5",
+                  "move": "Qe4"
+                },
+                {
+                  "caption": "King to f2.",
+                  "audio": "ec6bc149aa49",
+                  "move": "Kf2"
+                },
+                {
+                  "caption": "Black threatens a rook attack on d8 and a bishop check on h4.",
+                  "audio": "1893c051e6ec",
+                  "arrows": [
+                    "b8d8",
+                    "f6h4"
+                  ],
+                  "move": "Bf6"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Find the queen square that controls b3 and e4 together.",
+          "audio": "56f8102ea4ac",
+          "ask": "Qc4",
+          "hint": "Move the queen one diagonal step toward the center.",
+          "guide": "b5c4",
+          "hintAudio": "38b3a67d0871"
+        },
+        {
+          "caption": "Now b4 and c6 are both threats.",
+          "audio": "59d923fe6db1",
+          "arrows": [
+            "c4b3",
+            "c4e4"
+          ],
+          "move": "Qc4"
+        },
+        {
+          "caption": "Queen to a1, check.",
+          "audio": "66b1daf06244",
+          "move": "Qa1+"
+        },
+        {
+          "caption": "The king steps out of check.",
+          "audio": "8fe3c3f3ef9f",
+          "move": "Kf2"
+        },
+        {
+          "caption": "The rook takes b2.",
+          "audio": "f1a75af191c6",
+          "move": "Rxb2"
+        },
+        {
+          "caption": "The c-pawn is worth much more than the pawn on b2.",
+          "audio": "d3a32cd436ad",
+          "move": "c6"
+        },
+        {
+          "caption": "Rook takes on d2, check.",
+          "audio": "f65d56b73747",
+          "move": "Rxd2+"
+        },
+        {
+          "caption": "The bishop recaptures. White threatens c7.",
+          "audio": "94af9fbff3e7",
+          "move": "Bxd2"
+        },
+        {
+          "caption": "Queen to a7, check.",
+          "audio": "2b569437536e",
+          "move": "Qa7+"
+        },
+        {
+          "caption": "King to e2.",
+          "audio": "503c77e6be07",
+          "move": "Ke2"
+        },
+        {
+          "caption": "The queen blocks the pawn.",
+          "audio": "e701be7176df",
+          "move": "Qc7"
+        },
+        {
+          "caption": "Attack the blockader with the bishop.",
+          "audio": "35503d0a15ed",
+          "ask": "Ba5",
+          "hint": "Go to the edge of the board on a5.",
+          "guide": "d2a5",
+          "hintAudio": "5f49c577e017"
+        },
+        {
+          "caption": "White offers the bishop to pull the queen away.",
+          "audio": "b39bf0121e8e",
+          "move": "Ba5",
+          "lines": [
+            {
+              "title": "Take the bishop",
+              "frames": [
+                {
+                  "caption": "Queen takes on a5.",
+                  "audio": "20408925621a",
+                  "move": "Qxa5"
+                },
+                {
+                  "caption": "Pawn to c7.",
+                  "audio": "621ebd0d4e5d",
+                  "move": "c7"
+                },
+                {
+                  "caption": "Queen to h5, check.",
+                  "audio": "ece5f24ca904",
+                  "move": "Qh5+"
+                },
+                {
+                  "caption": "King to f2.",
+                  "audio": "ec6bc149aa49",
+                  "move": "Kf2"
+                },
+                {
+                  "caption": "Queen to h4, check.",
+                  "audio": "d42c07a15226",
+                  "move": "Qh4+"
+                },
+                {
+                  "caption": "The checks run out and the c-pawn will queen.",
+                  "audio": "43a88484ddab",
+                  "arrows": [
+                    "c7c8"
+                  ],
+                  "move": "Kf1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Queen to c8.",
+          "audio": "0c0941677be5",
+          "move": "Qc8"
+        },
+        {
+          "caption": "The pawn reaches the seventh.",
+          "audio": "3c2e61ab6c46",
+          "move": "c7"
+        },
+        {
+          "caption": "Bishop to f8.",
+          "audio": "8ddca00f913b",
+          "move": "Bf8"
+        },
+        {
+          "caption": "Now imagine the king on b6. It would support a queen invasion on b7.",
+          "audio": "98e38626246b",
+          "arrows": [
+            "e2d3",
+            "d3c4",
+            "c4b5",
+            "b5b6"
+          ],
+          "move": "Qc6"
+        },
+        {
+          "caption": "Pawn to f5.",
+          "audio": "d85dee51ec6d",
+          "move": "f5"
+        },
+        {
+          "caption": "The bishop reroutes.",
+          "audio": "248614e8bed9",
+          "move": "Bc3"
+        },
+        {
+          "caption": "King to f7.",
+          "audio": "94f02f1a3658",
+          "move": "Kf7"
+        },
+        {
+          "caption": "Bishop to e5.",
+          "audio": "d2dc81ac2c76",
+          "move": "Be5"
+        },
+        {
+          "caption": "Bishop to e7.",
+          "audio": "ca66aef45a72",
+          "move": "Be7"
+        },
+        {
+          "caption": "The king begins its journey.",
+          "audio": "472d6fa20f2e",
+          "move": "Kd3"
+        },
+        {
+          "caption": "Pawn to g5.",
+          "audio": "ffca0bb2f247",
+          "move": "g5"
+        },
+        {
+          "caption": "Pawn to g3.",
+          "audio": "91043856047b",
+          "move": "g3"
+        },
+        {
+          "caption": "Pawn takes on f4.",
+          "audio": "7c9e6b35782a",
+          "move": "gxf4"
+        },
+        {
+          "caption": "Black resigned before the king could arrive.",
+          "audio": "eb0dc33998ef",
+          "move": "gxf4"
+        },
+        {
+          "caption": "Being a pawn ahead gave White the freedom to give one back. The real prize was a passer and a clear route for the king.",
+          "audio": "bbb1dd3c03ac"
+        }
+      ]
+    },
+    {
+      "title": "36 · Count the king moves",
+      "start": "36 · Count the king moves",
+      "position": "Gurevich vs Adorjan · Akureyri 1988",
+      "pages": "130",
+      "frames": [
+        {
+          "reading": "Calculate the simplest ending first",
+          "heading": "Calculate the simplest ending first",
+          "kind": "Theory"
+        },
+        {
+          "caption": "Offer the rook where a pawn recapture creates a passer.",
+          "audio": "75a2e7790099",
+          "ask": "Rd5",
+          "hint": "Slide down the d-file to the fifth rank.",
+          "guide": "d7d5",
+          "hintAudio": "50c6fe6220a9"
+        },
+        {
+          "caption": "The rooks face each other. Count the pawn race after the forced exchange.",
+          "audio": "16b2f0112fdc",
+          "move": "Rd5"
+        },
+        {
+          "caption": "Rook takes on d5.",
+          "audio": "10040ae376d4",
+          "move": "Rxd5"
+        },
+        {
+          "caption": "A passed pawn appears on d5.",
+          "audio": "d96e5f86a4ed",
+          "move": "exd5"
+        },
+        {
+          "caption": "King to g6.",
+          "audio": "df4842d3eed5",
+          "move": "Kg6"
+        },
+        {
+          "caption": "Clear a path to a second passer.",
+          "audio": "e9f68fab8dc1",
+          "move": "bxa5"
+        },
+        {
+          "caption": "Pawn takes on a5.",
+          "audio": "dba58950d1ca",
+          "move": "bxa5"
+        },
+        {
+          "caption": "Bring the king toward the a-pawn.",
+          "audio": "486e7b7a0dbd",
+          "move": "Kd3"
+        },
+        {
+          "caption": "King to f6.",
+          "audio": "e6a9c77df51e",
+          "move": "Kf6"
+        },
+        {
+          "caption": "The king approaches both targets.",
+          "audio": "c36be7ff55a8",
+          "move": "Kc4",
+          "lines": [
+            {
+              "title": "Head straight for d5",
+              "frames": [
+                {
+                  "caption": "King to e5.",
+                  "audio": "2115cc72c184",
+                  "move": "Ke5"
+                },
+                {
+                  "caption": "The king supports d6 and Black is too late.",
+                  "audio": "d31de01e347d",
+                  "arrows": [
+                    "d5d6"
+                  ],
+                  "move": "Kc5"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "King to e7.",
+          "audio": "57cca87345c8",
+          "move": "Ke7"
+        },
+        {
+          "caption": "The king heads for a5.",
+          "audio": "c9a9d604798d",
+          "move": "Kb5"
+        },
+        {
+          "caption": "King to d6.",
+          "audio": "bebd67d2e789",
+          "move": "Kd6"
+        },
+        {
+          "caption": "One passer is ready to replace the other.",
+          "audio": "292ff5c12c96",
+          "move": "Kxa5"
+        },
+        {
+          "caption": "Pawn to f5.",
+          "audio": "d85dee51ec6d",
+          "move": "f5"
+        },
+        {
+          "caption": "King to b5.",
+          "audio": "6053ef2c140e",
+          "move": "Kb5"
+        },
+        {
+          "caption": "Black takes the first passer.",
+          "audio": "0377a0fc6da3",
+          "move": "Kxd5"
+        },
+        {
+          "caption": "Pawn to a4.",
+          "audio": "78a5392069c8",
+          "move": "a4"
+        },
+        {
+          "caption": "Pawn to g5.",
+          "audio": "ffca0bb2f247",
+          "move": "g5"
+        },
+        {
+          "caption": "White pushes again.",
+          "audio": "0d0725e8f864",
+          "move": "a5"
+        },
+        {
+          "caption": "Black races back. Can the a-pawn win by itself?",
+          "audio": "5a2116bf2106",
+          "move": "Kd6",
+          "lines": [
+            {
+              "title": "Insist on promotion",
+              "frames": [
+                {
+                  "caption": "King to b6.",
+                  "audio": "2179b688e71b",
+                  "move": "Kb6"
+                },
+                {
+                  "caption": "Black’s kingside pawns are fast enough to make this a dangerous race.",
+                  "audio": "1dd2bf1da4e6",
+                  "move": "f4"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Let the pawn draw the black king away. Turn back toward the center.",
+          "audio": "035eebadf023",
+          "ask": "Kc4",
+          "hint": "The diagonal route starts with c4.",
+          "guide": "b5c4",
+          "hintAudio": "cdc256eed61a"
+        },
+        {
+          "caption": "The pawn stays on a5. That is what draws the king away.",
+          "audio": "c92cf48ab5f9",
+          "move": "Kc4"
+        },
+        {
+          "caption": "King to c6.",
+          "audio": "9d81745c5460",
+          "move": "Kc6"
+        },
+        {
+          "caption": "King to d4.",
+          "audio": "05cda054113d",
+          "move": "Kd4"
+        },
+        {
+          "caption": "King to b5.",
+          "audio": "6053ef2c140e",
+          "move": "Kb5"
+        },
+        {
+          "caption": "White gets to the kingside first.",
+          "audio": "36d14cd4080b",
+          "move": "Ke5"
+        },
+        {
+          "caption": "Pawn to f4.",
+          "audio": "f8650bafc8bd",
+          "move": "f4"
+        },
+        {
+          "caption": "Pawn takes on f4.",
+          "audio": "7c9e6b35782a",
+          "move": "gxf4"
+        },
+        {
+          "caption": "Pawn takes on f4.",
+          "audio": "7c9e6b35782a",
+          "move": "gxf4"
+        },
+        {
+          "caption": "The king eats the last advanced pawn.",
+          "audio": "9fd51ac06561",
+          "move": "Kxf4"
+        },
+        {
+          "caption": "Black finally catches the decoy.",
+          "audio": "25e225d82066",
+          "move": "Kxa5"
+        },
+        {
+          "caption": "White has a tempo to spare.",
+          "audio": "9aacb666f57b",
+          "move": "Kg4"
+        },
+        {
+          "caption": "King to b5.",
+          "audio": "6053ef2c140e",
+          "move": "Kb5"
+        },
+        {
+          "caption": "King to h5.",
+          "audio": "660612e5eca1",
+          "move": "Kh5"
+        },
+        {
+          "caption": "King to c5.",
+          "audio": "57da41c7e8db",
+          "move": "Kc5"
+        },
+        {
+          "caption": "King takes on h6.",
+          "audio": "c98248781e29",
+          "move": "Kxh6"
+        },
+        {
+          "caption": "King to d6.",
+          "audio": "bebd67d2e789",
+          "move": "Kd6"
+        },
+        {
+          "caption": "The h-pawn will decide the game.",
+          "audio": "5e5efa339657",
+          "move": "Kg7"
+        },
+        {
+          "caption": "The exchange worked because the second passer drew the king away. Counting only the moves to promotion misses that route.",
+          "audio": "2718c0f23c43"
+        }
+      ]
+    },
+    {
+      "title": "37 · Before you collect",
+      "start": "37 · Before you collect",
+      "position": "Turov vs Felgaer · Linares 2001",
+      "pages": "131",
+      "frames": [
+        {
+          "reading": "Find the moment to commit",
+          "heading": "Find the moment to commit",
+          "kind": "Theory"
+        },
+        {
+          "caption": "White can collect on b7. Watch the black pawn on a6.",
+          "audio": "75992553cbed",
+          "focus": [
+            "b7",
+            "a6"
+          ]
+        },
+        {
+          "caption": "Take the pawn or push your own to b4? Compare both move orders.",
+          "audio": "ada92b89fac1",
+          "hint": "Advance the b-pawn two squares.",
+          "hintAudio": "263351ea7bc7",
+          "arrows": [
+            "b2b4",
+            "b6b7+"
+          ],
+          "guide": "b2b4 b6b7+",
+          "choices": [
+            {
+              "label": "Advance first",
+              "compare": {
+                "caption": "Leave b7 alone for one move. First control a5.",
+                "audio": "06a071f300e2"
+              },
+              "frames": [
+                {
+                  "caption": "Now the a-pawn cannot run safely.",
+                  "audio": "1219401ea3b8",
+                  "move": "b4"
+                },
+                {
+                  "caption": "Black removes the advanced passer.",
+                  "audio": "27b3146c3379",
+                  "move": "Rxe7"
+                },
+                {
+                  "caption": "Rook takes on e7.",
+                  "audio": "84f60cd9c4ae",
+                  "move": "Rxe7"
+                },
+                {
+                  "caption": "The e-pawn is gone. Where will the next one come from?",
+                  "audio": "6cad4c78eb5d",
+                  "move": "Nxe7"
+                },
+                {
+                  "caption": "Bring the second pawn alongside its neighbor.",
+                  "audio": "d183d6344beb",
+                  "ask": "a4",
+                  "hint": "Move the a-pawn two squares.",
+                  "guide": "a2a4",
+                  "hintAudio": "e604fd71f32d"
+                },
+                {
+                  "caption": "White wants a5 before taking b7. Both targets are fixed.",
+                  "audio": "48e7b79fd007",
+                  "arrows": [
+                    "a4a5",
+                    "b6b7"
+                  ],
+                  "move": "a4"
+                },
+                {
+                  "caption": "Black seeks active counterplay.",
+                  "audio": "2e25c12445a1",
+                  "move": "Rc8"
+                },
+                {
+                  "caption": "Now the bishop can collect.",
+                  "audio": "3a27d93006c6",
+                  "move": "Bxb7"
+                },
+                {
+                  "caption": "Rook to c1, check.",
+                  "audio": "33ec148cd1b5",
+                  "move": "Rc1+"
+                },
+                {
+                  "caption": "King to g2.",
+                  "audio": "b0def0093918",
+                  "move": "Kg2"
+                },
+                {
+                  "caption": "Knight to f5.",
+                  "audio": "f2405a4d2258",
+                  "move": "Nf5"
+                },
+                {
+                  "caption": "The king walks toward the queenside.",
+                  "audio": "289e1b1e18db",
+                  "move": "Kf3"
+                },
+                {
+                  "caption": "Rook to c3, check.",
+                  "audio": "5adba21469e4",
+                  "move": "Rc3+"
+                },
+                {
+                  "caption": "King to e4.",
+                  "audio": "09687b3843e0",
+                  "move": "Ke4"
+                },
+                {
+                  "caption": "Black offers a last distraction.",
+                  "audio": "9b3b1483df1f",
+                  "move": "a5"
+                },
+                {
+                  "caption": "A new passer appears.",
+                  "audio": "2f89d379a9c7",
+                  "move": "bxa5"
+                },
+                {
+                  "caption": "Rook to c4, check.",
+                  "audio": "650012225850",
+                  "move": "Rc4+"
+                },
+                {
+                  "caption": "King to d5.",
+                  "audio": "3aab0e21dd99",
+                  "move": "Kd5"
+                },
+                {
+                  "caption": "Rook takes on a4.",
+                  "audio": "01601ede45a7",
+                  "move": "Rxa4"
+                },
+                {
+                  "caption": "Now the pawn is two steps away.",
+                  "audio": "0216e1930f37",
+                  "move": "a6"
+                },
+                {
+                  "caption": "Rook to a2.",
+                  "audio": "b855fcc08985",
+                  "move": "Ra2"
+                },
+                {
+                  "caption": "The rook cuts in to help.",
+                  "audio": "3e9e8b838f7d",
+                  "move": "Rb4"
+                },
+                {
+                  "caption": "Rook to a5, check.",
+                  "audio": "abd94d84e9cf",
+                  "move": "Ra5+"
+                },
+                {
+                  "caption": "King to c6.",
+                  "audio": "9d81745c5460",
+                  "move": "Kc6"
+                },
+                {
+                  "caption": "Rook to a2.",
+                  "audio": "b855fcc08985",
+                  "move": "Ra2"
+                },
+                {
+                  "caption": "The king supports the passer.",
+                  "audio": "5e562386e1ac",
+                  "move": "Kb6"
+                },
+                {
+                  "caption": "Knight to d6.",
+                  "audio": "ef185bacf444",
+                  "move": "Nd6"
+                },
+                {
+                  "caption": "The pawn reaches the seventh. Black resigned.",
+                  "audio": "1e0d6b4b21ea",
+                  "move": "a7"
+                },
+                {
+                  "caption": "At the end of each game, ask which move made the rest easy. Here it was the quiet pawn advance before the first capture.",
+                  "audio": "8b5014efddf2",
+                  "focus": [
+                    "a7"
+                  ]
+                }
+              ]
+            },
+            {
+              "label": "Take now",
+              "compare": {
+                "caption": "Take straight away and watch Black’s a-pawn.",
+                "audio": "c9c65f81a9bb"
+              },
+              "frames": [
+                {
+                  "caption": "Rook takes on b7.",
+                  "audio": "6af671c5756d",
+                  "move": "Rxb7"
+                },
+                {
+                  "caption": "Rook takes on b7.",
+                  "audio": "6af671c5756d",
+                  "move": "Rxb7"
+                },
+                {
+                  "caption": "Bishop takes on b7.",
+                  "audio": "fe1af4408db3",
+                  "move": "Bxb7"
+                },
+                {
+                  "caption": "Black will remove e7. Making a new passer on the queenside has become much harder.",
+                  "audio": "e7e14bf84a74",
+                  "arrows": [
+                    "e8e7"
+                  ],
+                  "move": "a5"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "baseFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "sections": [
+    {
+      "title": "A pawn for a plan",
+      "steps": [
+        {
+          "title": "A pawn for a plan",
+          "text": "The rook on b8 attacks b2. Compare protecting it, ignoring it and controlling the squares the black pieces want. Which option lets the c-pawn run?",
+          "slideAudio": [
+            "c5f887e1afa2"
+          ]
+        },
+        {
+          "title": "35 · Give back the extra pawn?",
+          "text": "The rook on b8 attacks b2. Compare protecting it, ignoring it and controlling the squares the black pieces want. Which option lets the c-pawn run?",
+          "quiz": {
+            "solution": "Qc4",
+            "hint": "Move the queen one diagonal step toward the center.",
+            "praise": "Now b4 and c6 are both threats."
+          },
+          "fen": "qr4k1/5pbp/4p1p1/1QP5/5P2/4B3/1P1R2PP/6K1 w - - 1 31"
+        }
+      ]
+    },
+    {
+      "title": "Calculate the simplest ending first",
+      "steps": [
+        {
+          "title": "Calculate the simplest ending first",
+          "text": "Taking on f7 or a5 wins material immediately. Before choosing either, look for a forcing trade. Count how quickly each king reaches the far wing, including the turns spent capturing pawns.",
+          "slideAudio": [
+            "1d4cdcde86b7"
+          ]
+        },
+        {
+          "title": "36 · Count the king moves",
+          "text": "Taking on f7 or a5 wins material immediately. Before choosing either, look for a forcing trade. Count how quickly each king reaches the far wing, including the turns spent capturing pawns.",
+          "quiz": {
+            "solution": "Rd5",
+            "hint": "Slide down the d-file to the fifth rank.",
+            "praise": "The rooks face each other. Count the pawn race after the forced exchange."
+          },
+          "fen": "8/3R1ppk/1p5p/pr6/1P2P3/P5P1/4K2P/8 w - a6 0 37"
+        }
+      ]
+    },
+    {
+      "title": "Find the moment to commit",
+      "steps": [
+        {
+          "title": "Find the moment to commit",
+          "text": "The pawn on b7 is loose. If you capture it now, what happens to the other pawn on a6? Look for a way to fix both weaknesses before Black can escape.",
+          "slideAudio": [
+            "c8a4e2e98938"
+          ]
+        },
+        {
+          "title": "37 · Before you collect",
+          "text": "The pawn on b7 is loose. If you capture it now, what happens to the other pawn on a6? Look for a way to fix both weaknesses before Black can escape.",
+          "quiz": {
+            "solution": "b4",
+            "hint": "Advance the b-pawn two squares.",
+            "praise": "At the end of each game, ask which move made the rest easy. Here it was the quiet pawn advance before the first capture.",
+            "variations": [
+              {
+                "moves": [
+                  "b4",
+                  "Rxe7",
+                  "Rxe7",
+                  "Nxe7",
+                  "a4",
+                  "Rc8",
+                  "Bxb7",
+                  "Rc1+",
+                  "Kg2",
+                  "Nf5",
+                  "Kf3",
+                  "Rc3+",
+                  "Ke4",
+                  "a5",
+                  "bxa5",
+                  "Rc4+",
+                  "Kd5",
+                  "Rxa4",
+                  "a6",
+                  "Ra2",
+                  "Rb4",
+                  "Ra5+",
+                  "Kc6",
+                  "Ra2",
+                  "Kb6",
+                  "Nd6",
+                  "a7"
+                ],
+                "feedback": "At the end of each game, ask which move made the rest easy. Here it was the quiet pawn advance before the first capture."
+              },
+              {
+                "moves": [
+                  "Rxb7",
+                  "Rxb7",
+                  "Bxb7",
+                  "a5"
+                ],
+                "feedback": "Black will remove e7. Making a new passer on the queenside has become much harder."
+              }
+            ]
+          },
+          "fen": "1r2r3/1p2Ppkp/pR4p1/5n2/8/8/PP3PBP/4R1K1 w - - 3 28"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1223 @@
+{
+  "book": "What It Takes to Become a Chess Master",
+  "author": "Andrew Soltis",
+  "chapter": "Chapter 6 · Winnability",
+  "section": "6.4 — Positional, Not Material",
+  "visualTopics": [
+    {
+      "title": "Follow the light squares",
+      "start": "Follow the light squares",
+      "position": "Rubinstein vs Tarrasch · Carlsbad 1923",
+      "pages": "118–120",
+      "frames": [
+        {
+          "reading": "Which defender would you remove?",
+          "heading": "Which defender would you remove?",
+          "kind": "Theory"
+        },
+        {
+          "caption": "The queen heads for the back rank. The rook on a8 is available.",
+          "audio": "df70e7b0cf1a",
+          "move": "Qc6"
+        },
+        {
+          "caption": "Black takes the rook.",
+          "audio": "f887ec9879d6",
+          "move": "Rxa8"
+        },
+        {
+          "caption": "Recapture with check.",
+          "audio": "6135d9a53418",
+          "move": "Qxa8+"
+        },
+        {
+          "caption": "The knight blocks. Look for two threats at once.",
+          "audio": "838844dee420",
+          "move": "Nb8"
+        },
+        {
+          "caption": "Attack e5 while preparing to enter on f7.",
+          "audio": "b426758a29cc",
+          "ask": "Qd5",
+          "hint": "Centralize the queen on the fifth rank.",
+          "guide": "a8d5",
+          "hintAudio": "8ca21ef9cca6"
+        },
+        {
+          "caption": "From d5 the queen has both targets.",
+          "audio": "1a740296c1ae",
+          "arrows": [
+            "d5e5",
+            "d5f7"
+          ],
+          "move": "Qd5",
+          "lines": [
+            {
+              "title": "Abandon the knight",
+              "frames": [
+                {
+                  "caption": "Queen to f6.",
+                  "audio": "bed93d81a9e7",
+                  "move": "Qf6"
+                },
+                {
+                  "caption": "Queen to b5.",
+                  "audio": "d70c1be99820",
+                  "move": "Qb5"
+                },
+                {
+                  "caption": "Queen to e6, check.",
+                  "audio": "54703a7d3f1d",
+                  "move": "Qe6+"
+                },
+                {
+                  "caption": "Pawn to g4.",
+                  "audio": "0e7e8b3c7cfd",
+                  "move": "g4"
+                },
+                {
+                  "caption": "Knight to d7.",
+                  "audio": "7a582b151e15",
+                  "move": "Nd7"
+                },
+                {
+                  "caption": "The bishop attacks the queen, with the knight behind it.",
+                  "audio": "31840b0cf079",
+                  "arrows": [
+                    "f5e6",
+                    "e6d7"
+                  ],
+                  "move": "Bf5"
+                }
+              ]
+            },
+            {
+              "title": "The other queen retreat",
+              "frames": [
+                {
+                  "caption": "Queen to f6.",
+                  "audio": "bed93d81a9e7",
+                  "move": "Qf6"
+                },
+                {
+                  "caption": "Queen to b5.",
+                  "audio": "d70c1be99820",
+                  "move": "Qb5"
+                },
+                {
+                  "caption": "Queen to e6, check.",
+                  "audio": "54703a7d3f1d",
+                  "move": "Qe6+"
+                },
+                {
+                  "caption": "Pawn to g4.",
+                  "audio": "0e7e8b3c7cfd",
+                  "move": "g4"
+                },
+                {
+                  "caption": "Knight to a6.",
+                  "audio": "b1e47b76a1b0",
+                  "move": "Na6"
+                },
+                {
+                  "caption": "Bishop to f5.",
+                  "audio": "1dc5fb579136",
+                  "move": "Bf5"
+                },
+                {
+                  "caption": "Queen to d6.",
+                  "audio": "84c74430e1a2",
+                  "move": "Qd6"
+                },
+                {
+                  "caption": "The back rank is still exposed.",
+                  "audio": "8553eaaca2ba",
+                  "move": "Qe8+"
+                }
+              ]
+            },
+            {
+              "title": "The knight goes to the rim",
+              "frames": [
+                {
+                  "caption": "Queen to f6.",
+                  "audio": "bed93d81a9e7",
+                  "move": "Qf6"
+                },
+                {
+                  "caption": "Queen to b5.",
+                  "audio": "d70c1be99820",
+                  "move": "Qb5"
+                },
+                {
+                  "caption": "Queen to e6, check.",
+                  "audio": "54703a7d3f1d",
+                  "move": "Qe6+"
+                },
+                {
+                  "caption": "Pawn to g4.",
+                  "audio": "0e7e8b3c7cfd",
+                  "move": "g4"
+                },
+                {
+                  "caption": "Knight to a6.",
+                  "audio": "b1e47b76a1b0",
+                  "move": "Na6"
+                },
+                {
+                  "caption": "Bishop to f5.",
+                  "audio": "1dc5fb579136",
+                  "move": "Bf5"
+                },
+                {
+                  "caption": "Queen to f6.",
+                  "audio": "bed93d81a9e7",
+                  "move": "Qf6"
+                },
+                {
+                  "caption": "The queen reaches the back rank.",
+                  "audio": "da895c6f344f",
+                  "move": "Qe8+"
+                }
+              ]
+            },
+            {
+              "title": "Cover the back rank",
+              "frames": [
+                {
+                  "caption": "Queen to f6.",
+                  "audio": "bed93d81a9e7",
+                  "move": "Qf6"
+                },
+                {
+                  "caption": "Queen to b5.",
+                  "audio": "d70c1be99820",
+                  "move": "Qb5"
+                },
+                {
+                  "caption": "Queen to e6, check.",
+                  "audio": "54703a7d3f1d",
+                  "move": "Qe6+"
+                },
+                {
+                  "caption": "Pawn to g4.",
+                  "audio": "0e7e8b3c7cfd",
+                  "move": "g4"
+                },
+                {
+                  "caption": "Queen to c8.",
+                  "audio": "0c0941677be5",
+                  "move": "Qc8"
+                },
+                {
+                  "caption": "Queen takes on e5.",
+                  "audio": "d0f83629e706",
+                  "move": "Qxe5"
+                },
+                {
+                  "caption": "Knight to d7.",
+                  "audio": "7a582b151e15",
+                  "move": "Nd7"
+                },
+                {
+                  "caption": "The knight is pinned against the queen.",
+                  "audio": "a5194de87b00",
+                  "arrows": [
+                    "f5d7",
+                    "d7c8"
+                  ],
+                  "move": "Qf5"
+                }
+              ]
+            },
+            {
+              "title": "Develop instead",
+              "frames": [
+                {
+                  "caption": "Queen to f6.",
+                  "audio": "bed93d81a9e7",
+                  "move": "Qf6"
+                },
+                {
+                  "caption": "Queen to b5.",
+                  "audio": "d70c1be99820",
+                  "move": "Qb5"
+                },
+                {
+                  "caption": "Queen to e6, check.",
+                  "audio": "54703a7d3f1d",
+                  "move": "Qe6+"
+                },
+                {
+                  "caption": "Pawn to g4.",
+                  "audio": "0e7e8b3c7cfd",
+                  "move": "g4"
+                },
+                {
+                  "caption": "Queen to c8.",
+                  "audio": "0c0941677be5",
+                  "move": "Qc8"
+                },
+                {
+                  "caption": "Queen takes on e5.",
+                  "audio": "d0f83629e706",
+                  "move": "Qxe5"
+                },
+                {
+                  "caption": "Knight to c6.",
+                  "audio": "400c7bd5fb6d",
+                  "move": "Nc6"
+                },
+                {
+                  "caption": "White pins the knight from the other direction.",
+                  "audio": "301d0a4df6f8",
+                  "arrows": [
+                    "c5c6",
+                    "c6c8"
+                  ],
+                  "move": "Qc5"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "The queen stays close to the knight. Can White go to e6 immediately?",
+          "audio": "820eec1614b3",
+          "move": "Qc7",
+          "lines": [
+            {
+              "title": "An escape by exchange",
+              "frames": [
+                {
+                  "caption": "Queen to e6.",
+                  "audio": "5f23b215dd80",
+                  "move": "Qe6"
+                },
+                {
+                  "caption": "Black offers a queen trade, taking the danger out of the attack.",
+                  "audio": "c4819b5cb665",
+                  "move": "Qd7"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "First cover d7. The queen wants e6, g6 and mate on h7.",
+          "audio": "ed07f38b3e55",
+          "arrows": [
+            "f5d7",
+            "d5e6",
+            "e6g6"
+          ],
+          "move": "Bf5"
+        },
+        {
+          "caption": "Black reroutes the knight.",
+          "audio": "8f2e8cf26207",
+          "move": "Nc6",
+          "lines": [
+            {
+              "title": "The blockade holds",
+              "frames": [
+                {
+                  "caption": "Queen to e6.",
+                  "audio": "5f23b215dd80",
+                  "move": "Qe6"
+                },
+                {
+                  "caption": "Knight to e7.",
+                  "audio": "a55db714969a",
+                  "move": "Ne7"
+                },
+                {
+                  "caption": "Queen to f7.",
+                  "audio": "b7744f6a7cad",
+                  "move": "Qf7"
+                },
+                {
+                  "caption": "For the moment the back rank holds.",
+                  "audio": "d885a05a2f20",
+                  "move": "Qd8"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Switch targets. Once g4 cuts out a check on d7, the bishop can help attack c6.",
+          "audio": "90c72cbb8ee0",
+          "arrows": [
+            "c4c6",
+            "f5e4"
+          ],
+          "move": "Qc4",
+          "lines": [
+            {
+              "title": "Weaken the king",
+              "frames": [
+                {
+                  "caption": "Pawn to h5.",
+                  "audio": "6ec6facdedd0",
+                  "move": "h5"
+                },
+                {
+                  "caption": "Queen to e6.",
+                  "audio": "5f23b215dd80",
+                  "move": "Qe6"
+                },
+                {
+                  "caption": "Knight to e7.",
+                  "audio": "a55db714969a",
+                  "move": "Ne7"
+                },
+                {
+                  "caption": "White threatens checks on h5 and f8.",
+                  "audio": "29a65b16cddc",
+                  "arrows": [
+                    "f7h5",
+                    "f7f8"
+                  ],
+                  "move": "Qf7"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "The queen guards the knight.",
+          "audio": "cfa0c48d5607",
+          "move": "Qd6"
+        },
+        {
+          "caption": "Now enter on f7.",
+          "audio": "03ca73a6ced6",
+          "move": "Qf7",
+          "lines": [
+            {
+              "title": "Block with the queen",
+              "frames": [
+                {
+                  "caption": "Queen to f6.",
+                  "audio": "bed93d81a9e7",
+                  "move": "Qf6"
+                },
+                {
+                  "caption": "The queen enters with check.",
+                  "audio": "c126eca87bfe",
+                  "move": "Qe8+"
+                }
+              ]
+            },
+            {
+              "title": "Block with the knight",
+              "frames": [
+                {
+                  "caption": "Knight to e7.",
+                  "audio": "a55db714969a",
+                  "move": "Ne7"
+                },
+                {
+                  "caption": "The knight cannot stop the back-rank check.",
+                  "audio": "8f4e77b2709d",
+                  "move": "Qf8+"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "One last retreat.",
+          "audio": "9bbf75514faa",
+          "move": "Qd8"
+        },
+        {
+          "caption": "Black resigned. The queen and bishop converge on h7.",
+          "audio": "1ddbd2f33266",
+          "arrows": [
+            "g6h7",
+            "f5h7"
+          ],
+          "move": "Qg6"
+        },
+        {
+          "caption": "The queen changed targets several times. Every route worked because Black had lost the rook that could guard the back rank.",
+          "audio": "9e211bc926e7"
+        }
+      ]
+    },
+    {
+      "title": "Keep the heavy pieces",
+      "start": "Keep the heavy pieces",
+      "position": "Mikenas vs Sliwa · Riga 1959",
+      "pages": "120–121",
+      "frames": [
+        {
+          "reading": "A king outweighs a pawn",
+          "heading": "A king outweighs a pawn",
+          "kind": "Theory"
+        },
+        {
+          "caption": "Cover c4, keep the d-file and prepare to swing across.",
+          "audio": "2cf4e4e96656",
+          "ask": "Rd4",
+          "hint": "Lift the rook to the fourth rank.",
+          "guide": "d1d4",
+          "hintAudio": "e6eeec589830"
+        },
+        {
+          "caption": "One rook, three jobs.",
+          "audio": "5b877bd8bdbd",
+          "arrows": [
+            "d4c4",
+            "d4d8",
+            "d4g4"
+          ],
+          "move": "Rd4"
+        },
+        {
+          "caption": "Rook to c8.",
+          "audio": "7d997ed59f51",
+          "move": "Rc8"
+        },
+        {
+          "caption": "Give the king air. The same pawn can open lines.",
+          "audio": "1e5f372123ad",
+          "move": "h4"
+        },
+        {
+          "caption": "Queen to c7.",
+          "audio": "9cfcc2e81e52",
+          "move": "Qc7"
+        },
+        {
+          "caption": "The rook can come to g4. A pawn on g6 would give h5 something to attack.",
+          "audio": "c9e95cdf5baa",
+          "arrows": [
+            "d4g4",
+            "h4h5"
+          ],
+          "move": "Qg3",
+          "lines": [
+            {
+              "title": "Hold with the f-pawn",
+              "frames": [
+                {
+                  "caption": "Pawn to f5.",
+                  "audio": "d85dee51ec6d",
+                  "move": "f5"
+                },
+                {
+                  "caption": "White can build with f4 and h5. Watch the queen and rook routes.",
+                  "audio": "3d3d562efdc5",
+                  "arrows": [
+                    "g3g6",
+                    "d4d6"
+                  ],
+                  "move": "Kh2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Black stops h5 by occupying it.",
+          "audio": "b0aff871b24f",
+          "move": "h5"
+        },
+        {
+          "caption": "Aim at the new weakness.",
+          "audio": "0dd128723c6c",
+          "move": "Qg5",
+          "lines": [
+            {
+              "title": "Try to keep h5",
+              "frames": [
+                {
+                  "caption": "Pawn to g6.",
+                  "audio": "8cc44653c6c4",
+                  "move": "g6"
+                },
+                {
+                  "caption": "Pawn to g4.",
+                  "audio": "0e7e8b3c7cfd",
+                  "move": "g4"
+                },
+                {
+                  "caption": "Pawn takes on g4.",
+                  "audio": "f0680eac0d94",
+                  "move": "hxg4"
+                },
+                {
+                  "caption": "The file opens and h5 is coming.",
+                  "audio": "d5c7766b15b0",
+                  "arrows": [
+                    "h4h5"
+                  ],
+                  "move": "Rxg4"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Black seeks counterplay far away.",
+          "audio": "890410b67ee8",
+          "move": "Qc5"
+        },
+        {
+          "caption": "Rook to f4.",
+          "audio": "afc0d1b4b503",
+          "move": "Rf4"
+        },
+        {
+          "caption": "Queen to a3.",
+          "audio": "9342ebf924e2",
+          "move": "Qa3"
+        },
+        {
+          "caption": "The king steps off the first rank.",
+          "audio": "426ceb3a0541",
+          "move": "Kh2"
+        },
+        {
+          "caption": "Queen takes on a2.",
+          "audio": "46b7e11cb332",
+          "move": "Qxa2"
+        },
+        {
+          "caption": "White recovers the pawn.",
+          "audio": "79fa6ae469d4",
+          "move": "Qxh5"
+        },
+        {
+          "caption": "Rook to f8.",
+          "audio": "b25ecdd4139f",
+          "move": "Rf8"
+        },
+        {
+          "caption": "The queen turns back. It needs a new path to g7.",
+          "audio": "d952985909c0",
+          "move": "Qd1"
+        },
+        {
+          "caption": "Queen to a5.",
+          "audio": "ac4c440fec77",
+          "move": "Qa5"
+        },
+        {
+          "caption": "The queen can now reach g4.",
+          "audio": "a7c991ecc778",
+          "move": "Qe2"
+        },
+        {
+          "caption": "The rook comes back to the d-file.",
+          "audio": "4388a3de4c48",
+          "move": "Rd8"
+        },
+        {
+          "caption": "The pawn finally advances.",
+          "audio": "b9daf31aca28",
+          "move": "h5"
+        },
+        {
+          "caption": "Queen to d2.",
+          "audio": "9e29062cadc0",
+          "move": "Qd2"
+        },
+        {
+          "caption": "Line up the heavy pieces.",
+          "audio": "9a3d390802ce",
+          "move": "Qg4"
+        },
+        {
+          "caption": "Queen to e1.",
+          "audio": "a000ac1a0af7",
+          "move": "Qe1"
+        },
+        {
+          "caption": "Queen to g5.",
+          "audio": "a63f579ecc35",
+          "move": "Qg5"
+        },
+        {
+          "caption": "Rook to d1.",
+          "audio": "f902c3052c46",
+          "move": "Rd1"
+        },
+        {
+          "caption": "Double on the g-file.",
+          "audio": "5c4b5ca130a2",
+          "arrows": [
+            "g4g7",
+            "g5g7"
+          ],
+          "move": "Rg4"
+        },
+        {
+          "caption": "Queen to g1, check.",
+          "audio": "88b9e09e7f0a",
+          "move": "Qg1+"
+        },
+        {
+          "caption": "King to g3.",
+          "audio": "a89aefabfb7d",
+          "move": "Kg3"
+        },
+        {
+          "caption": "Pawn to g6.",
+          "audio": "8cc44653c6c4",
+          "move": "g6"
+        },
+        {
+          "caption": "The shelter breaks open.",
+          "audio": "b67e6f2e8457",
+          "move": "hxg6"
+        },
+        {
+          "caption": "Pawn to f5.",
+          "audio": "d85dee51ec6d",
+          "move": "f5"
+        },
+        {
+          "caption": "En passant. The passer is a new threat.",
+          "audio": "eb7337ed92f4",
+          "move": "exf6"
+        },
+        {
+          "caption": "Rook to d3, check.",
+          "audio": "0e9b173fb2fb",
+          "move": "Rd3+"
+        },
+        {
+          "caption": "Pawn to f3.",
+          "audio": "1b8df7ae50f0",
+          "move": "f3"
+        },
+        {
+          "caption": "Queen to e1, check.",
+          "audio": "ee3643270efe",
+          "move": "Qe1+"
+        },
+        {
+          "caption": "King to h2.",
+          "audio": "65263ab26702",
+          "move": "Kh2"
+        },
+        {
+          "caption": "Rook to d1.",
+          "audio": "f902c3052c46",
+          "move": "Rd1"
+        },
+        {
+          "caption": "Pawn to f7, check.",
+          "audio": "86a6c0ce1dd0",
+          "move": "f7+"
+        },
+        {
+          "caption": "King to g7.",
+          "audio": "f0eade89c361",
+          "move": "Kg7"
+        },
+        {
+          "caption": "A final check decides the game.",
+          "audio": "08c6c2e04b66",
+          "move": "Qh6+"
+        },
+        {
+          "caption": "The rook defended c4 long enough to reach g4. Trading either heavy piece would have taken the force out of this plan.",
+          "audio": "61758081f9c0"
+        }
+      ]
+    },
+    {
+      "title": "Which pawn buys the attack?",
+      "start": "Which pawn buys the attack?",
+      "position": "Botvinnik vs Lundin · Stockholm 1962",
+      "pages": "122–124",
+      "frames": [
+        {
+          "reading": "Material Imbalance",
+          "heading": "Material Imbalance",
+          "kind": "Theory"
+        },
+        {
+          "reading": "The exchange for pawns",
+          "heading": "The exchange for pawns",
+          "kind": "Theory"
+        },
+        {
+          "caption": "White takes on e4.",
+          "audio": "eaf481997954",
+          "move": "Bxe4"
+        },
+        {
+          "caption": "The bishop hits f1 and uncovers an attack on e4.",
+          "audio": "85e140edb399",
+          "arrows": [
+            "h3f1",
+            "e8e4"
+          ],
+          "move": "Bh3",
+          "lines": [
+            {
+              "title": "Protect everything",
+              "frames": [
+                {
+                  "caption": "Bishop to g2.",
+                  "audio": "2d23488a7e45",
+                  "move": "Bg2"
+                },
+                {
+                  "caption": "Queen takes on d1.",
+                  "audio": "989905682463",
+                  "move": "Qxd1"
+                },
+                {
+                  "caption": "Rook takes on d1.",
+                  "audio": "a6f4c341db59",
+                  "move": "Rxd1"
+                },
+                {
+                  "caption": "Bishop takes on g2.",
+                  "audio": "ec52d7b373ab",
+                  "move": "Bxg2"
+                },
+                {
+                  "caption": "Knight takes on g2.",
+                  "audio": "1b4117131ad6",
+                  "move": "Nxg2"
+                },
+                {
+                  "caption": "Rook takes on e2.",
+                  "audio": "329eda70b257",
+                  "move": "Rxe2"
+                },
+                {
+                  "caption": "White has activity but the material is level. Can you see a clear next target?",
+                  "audio": "e8d412bb8037",
+                  "move": "Rd7"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Allow the exchange sacrifice. Support e4 with your queen.",
+          "audio": "4203db60993d",
+          "ask": "Qc2",
+          "hint": "Move the queen one file left.",
+          "guide": "d1c2",
+          "hintAudio": "94f4cb0f8ecc"
+        },
+        {
+          "caption": "The queen protects the bishop and leaves the rook on offer.",
+          "audio": "e918ed10492b",
+          "move": "Qc2"
+        },
+        {
+          "caption": "Bishop takes on f1.",
+          "audio": "96daaf564566",
+          "move": "Bxf1"
+        },
+        {
+          "caption": "One pawn for the exchange so far. White can take a second.",
+          "audio": "721914668ceb",
+          "move": "Kxf1"
+        },
+        {
+          "caption": "The knight challenges both bishops.",
+          "audio": "2eb94efa4cf8",
+          "move": "Nd6"
+        },
+        {
+          "caption": "Bishop takes on d6.",
+          "audio": "f22a80c29f42",
+          "move": "Bxd6"
+        },
+        {
+          "caption": "Which pawn will give White the simpler plan?",
+          "audio": "b22f2c5f1168",
+          "focus": [
+            "b7",
+            "h7"
+          ],
+          "move": "Qxd6",
+          "lines": [
+            {
+              "title": "Collect on the queenside",
+              "frames": [
+                {
+                  "caption": "Bishop takes on b7.",
+                  "audio": "fe1af4408db3",
+                  "move": "Bxb7"
+                },
+                {
+                  "caption": "Rook to b8.",
+                  "audio": "9581e9ac3a32",
+                  "move": "Rab8"
+                },
+                {
+                  "caption": "White can play a4, but creating a passer will take time.",
+                  "audio": "b7e503a587b7",
+                  "arrows": [
+                    "a3a4"
+                  ],
+                  "move": "Bc6"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Remove a defender of the light squares beside the king.",
+          "audio": "1a9c51bd2ead",
+          "ask": "Bxh7",
+          "hint": "Choose the pawn on the edge of the board.",
+          "guide": "e4h7",
+          "hintAudio": "70405e43114d"
+        },
+        {
+          "caption": "The king loses its shelter. The bishop can return to g6.",
+          "audio": "fd528bb52312",
+          "move": "Bxh7"
+        },
+        {
+          "caption": "Rook to d8.",
+          "audio": "2c10fd80fd33",
+          "move": "Rad8"
+        },
+        {
+          "caption": "Bring the knight into the attack.",
+          "audio": "359054d5cebc",
+          "move": "Nf3",
+          "lines": [
+            {
+              "title": "Grab the distant pawn",
+              "frames": [
+                {
+                  "caption": "Queen takes on a3.",
+                  "audio": "08805bd96e63",
+                  "move": "Qxa3"
+                },
+                {
+                  "caption": "The queen can join on f5 with the king short of defenders.",
+                  "audio": "ffe4468f51e3",
+                  "arrows": [
+                    "c2f5"
+                  ],
+                  "move": "Bg6"
+                }
+              ]
+            },
+            {
+              "title": "Bring the queen first",
+              "frames": [
+                {
+                  "caption": "Queen takes on a3.",
+                  "audio": "08805bd96e63",
+                  "move": "Qxa3"
+                },
+                {
+                  "caption": "Next comes the queen to h5, preparing a bishop check on g6.",
+                  "audio": "4c63756098cc",
+                  "arrows": [
+                    "f5h5",
+                    "h7g6"
+                  ],
+                  "move": "Qf5"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Rook to f8.",
+          "audio": "b25ecdd4139f",
+          "move": "Rf8"
+        },
+        {
+          "caption": "The bishop occupies the hole.",
+          "audio": "9bdd61231293",
+          "move": "Bg6"
+        },
+        {
+          "caption": "The queen has to stop an invasion on f5.",
+          "audio": "b9d96fea0b96",
+          "move": "Qe6"
+        },
+        {
+          "caption": "No rush. Protect the king first.",
+          "audio": "5933a19db23e",
+          "move": "Kg2"
+        },
+        {
+          "caption": "Rook to d5.",
+          "audio": "47efca04d44e",
+          "move": "Rd5"
+        },
+        {
+          "caption": "Create a second threat in the center.",
+          "audio": "a791b46612a3",
+          "move": "e4"
+        },
+        {
+          "caption": "Rook to d6.",
+          "audio": "2ccad181e2f0",
+          "move": "Rd6"
+        },
+        {
+          "caption": "The rook can swing to h4.",
+          "audio": "225622329ea8",
+          "arrows": [
+            "b4h4"
+          ],
+          "move": "Rb4",
+          "lines": [
+            {
+              "title": "Illustration if Black waits",
+              "frames": [
+                {
+                  "caption": "Pawn to a6.",
+                  "audio": "798f820558b6",
+                  "move": "a6"
+                },
+                {
+                  "caption": "Pawn to e5.",
+                  "audio": "995bf47b8feb",
+                  "move": "e5"
+                },
+                {
+                  "caption": "Bishop takes on e5.",
+                  "audio": "f5ff341fe69a",
+                  "move": "Bxe5"
+                },
+                {
+                  "caption": "Rook to h4, check.",
+                  "audio": "fd3323ec8a6a",
+                  "move": "Rh4+"
+                },
+                {
+                  "caption": "King to g8.",
+                  "audio": "f63e06399ca1",
+                  "move": "Kg8"
+                },
+                {
+                  "caption": "Bishop to h7, check.",
+                  "audio": "27705ab2933a",
+                  "move": "Bh7+"
+                },
+                {
+                  "caption": "King to f7.",
+                  "audio": "94f02f1a3658",
+                  "move": "Kf7"
+                },
+                {
+                  "caption": "The knight forks king and queen.",
+                  "audio": "a69be3c202d9",
+                  "arrows": [
+                    "g5f7",
+                    "g5e6"
+                  ],
+                  "move": "Ng5+"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "The bishop retreats.",
+          "audio": "984cad890f3b",
+          "move": "Be7"
+        },
+        {
+          "caption": "The bishop drives the queen away.",
+          "audio": "66a1c8b3aade",
+          "move": "Bf5"
+        },
+        {
+          "caption": "Now a second winning plan has appeared.",
+          "audio": "96d747b3775c",
+          "move": "Qh6",
+          "lines": [
+            {
+              "title": "Change wings",
+              "frames": [
+                {
+                  "caption": "Queen takes on c7.",
+                  "audio": "01c4158f44ba",
+                  "move": "Qxc7"
+                },
+                {
+                  "caption": "Bishop to d8.",
+                  "audio": "48b4b7283989",
+                  "move": "Bd8"
+                },
+                {
+                  "caption": "This time White could create a queenside passer quickly.",
+                  "audio": "a232c2d8f3c3",
+                  "move": "Qxb7"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Botvinnik stays with the attack.",
+          "audio": "31da3ceb8a77",
+          "move": "Rc4"
+        },
+        {
+          "caption": "Bishop to d8.",
+          "audio": "48b4b7283989",
+          "move": "Bd8"
+        },
+        {
+          "caption": "Advance with the rook ready to switch wings.",
+          "audio": "af21d3e26d94",
+          "move": "e5"
+        },
+        {
+          "caption": "Rook to d5.",
+          "audio": "47efca04d44e",
+          "move": "Rd5"
+        },
+        {
+          "caption": "The knight heads for the king.",
+          "audio": "b9bd9dd23c80",
+          "move": "Nh4"
+        },
+        {
+          "caption": "Rook to d2.",
+          "audio": "9c2a915519b6",
+          "move": "Rd2"
+        },
+        {
+          "caption": "Queen to c3.",
+          "audio": "2a1c87916859",
+          "move": "Qc3"
+        },
+        {
+          "caption": "King to g8.",
+          "audio": "f63e06399ca1",
+          "move": "Kg8"
+        },
+        {
+          "caption": "The rook joins in.",
+          "audio": "533387d589e2",
+          "move": "Rf4"
+        },
+        {
+          "caption": "Rook to d5.",
+          "audio": "47efca04d44e",
+          "move": "Rd5"
+        },
+        {
+          "caption": "The queen threatens to take on d5 with check. A bishop check on h7 would also open the f-file. Black resigned.",
+          "audio": "0a79fe33875c",
+          "arrows": [
+            "f3d5"
+          ],
+          "move": "Qf3"
+        },
+        {
+          "caption": "For practice, find another game with a small material imbalance and no immediate mating attack. Mark the first move that leaves one side without useful counterplay.",
+          "audio": "fb8ab88c4632"
+        }
+      ]
+    }
+  ],
+  "baseFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "sections": [
+    {
+      "title": "Which defender would you remove?",
+      "steps": [
+        {
+          "title": "Which defender would you remove?",
+          "text": "Trading while you have an attack usually helps the defender. Here the last rook guards the back rank. Remove it and count how many ways the queen can get in on light squares.",
+          "slideAudio": [
+            "cfd41728e0a5"
+          ]
+        },
+        {
+          "title": "Follow the light squares",
+          "text": "Trading while you have an attack usually helps the defender. Here the last rook guards the back rank. Remove it and count how many ways the queen can get in on light squares.",
+          "quiz": {
+            "solution": "Qd5",
+            "hint": "Centralize the queen on the fifth rank.",
+            "praise": "From d5 the queen has both targets."
+          },
+          "moves": [
+            "Qc6",
+            "Rxa8",
+            "Qxa8+",
+            "Nb8"
+          ],
+          "fen": "R2r3k/3n2p1/1q5p/4p3/2Q1B3/4P1PK/7P/8 w - - 12 39"
+        }
+      ]
+    },
+    {
+      "title": "A king outweighs a pawn",
+      "steps": [
+        {
+          "title": "A king outweighs a pawn",
+          "text": "More space means more safe squares for your pieces. White has loose pawns on a2 and c4, but Black has weakened the king. Keep both heavy pieces so the attack can outweigh the pawn weaknesses.",
+          "slideAudio": [
+            "e6bc3d6e14e9"
+          ]
+        },
+        {
+          "title": "Keep the heavy pieces",
+          "text": "More space means more safe squares for your pieces. White has loose pawns on a2 and c4, but Black has weakened the king. Keep both heavy pieces so the attack can outweigh the pawn weaknesses.",
+          "quiz": {
+            "solution": "Rd4",
+            "hint": "Lift the rook to the fourth rank.",
+            "praise": "One rook, three jobs."
+          },
+          "fen": "r5k1/pq3pp1/1p2p2p/4P3/2P5/4Q3/P4PPP/3R2K1 w - - 0 21"
+        }
+      ]
+    },
+    {
+      "title": "Material Imbalance",
+      "steps": [
+        {
+          "title": "Material Imbalance",
+          "text": "You are about to swap your knight for the opponent's bishop and the trade looks even. Unlike pieces leave different holes behind, so the exchange is rarely neutral.\n\nFirst work out which side would gain useful squares after the swap. Then look at both kings and ask whether either one feels the loss.",
+          "slideAudio": [
+            "e167306dc302",
+            "fcb12400855e"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The exchange for pawns",
+      "steps": [
+        {
+          "title": "The exchange for pawns",
+          "text": "A rook usually has a small edge over a minor piece and one pawn. With two pawns the balance often tips the other way. Neither margin tells you whether the stronger side can make progress.",
+          "slideAudio": [
+            "eb79cbc81003"
+          ]
+        },
+        {
+          "title": "Which pawn buys the attack?",
+          "text": "You are about to swap your knight for the opponent's bishop and the trade looks even. Unlike pieces leave different holes behind, so the exchange is rarely neutral.",
+          "quiz": {
+            "solution": "Qc2",
+            "hint": "Move the queen one file left.",
+            "praise": "The queen protects the bishop and leaves the rook on offer."
+          },
+          "moves": [
+            "Bxe4",
+            "Bh3"
+          ],
+          "fen": "r2qr2k/ppp3pp/4bb2/1P6/1Bn1p3/P5P1/4PPBP/1R1QNRK1 w - - 2 19"
+        }
+      ]
+    }
+  ]
+}

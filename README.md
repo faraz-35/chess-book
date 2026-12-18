@@ -22,7 +22,7 @@ it in chess.js before it ships.
   choice plays first, then the board resets to show the other line.
 - Tap a square name in a caption to locate it. The timeline and arrow keys
   let you revisit individual positions. Muting switches to timed captions.
-- All 35 sections in chapters 1–5 open the same player.
+- All 43 sections in chapters 1–6 open the same player.
   The original step data still supplies positions, quizzes and memory questions.
   Sections without visual topics retain the basic reader fallback.
 
@@ -114,6 +114,21 @@ replays each line from the position after its parent frame. Leave a following
 frame for the return. Each topic's optional `pages` field supplies its print
 reference and the section range on the contents page.
 
+## Chapter 6 · Winnability
+
+The [chapter guide](docs/chapter-6.md) maps pages 106–131 to 24 lessons,
+including the six quizzes. Four comparisons let you try either move first.
+
+| Section | Pages | Decision |
+| --- | --- | --- |
+| 6.1 Winnability | 106–110 | When is the advantage enough to trade? |
+| 6.2 The Necessary ‘How’ | 110–115 | Can you reach the target? |
+| 6.3 Golden Rule | 115–118 | Is a passed pawn worth more than an extra pawn? |
+| 6.4 Positional, Not Material | 118–124 | Which pieces make the attack possible? |
+| 6.5 The Winning Hierarchy | 124–127 | Which ending should you choose? |
+| 6.6 When the Plan Outweighs the Ranking | 127–129 | Can the king win in an opposite-colored bishop ending? |
+| 6.7–6.8 Quiz | 129–131 | Apply the ideas in positions 32–37 |
+
 ## Generate
 
 Content is produced by a resumable pipeline (the same shape as Parhako's):
@@ -125,7 +140,7 @@ Content is produced by a resumable pipeline (the same shape as Parhako's):
 
 The model workflow drafts and validates a section, runs up to one repair,
 then rebuilds the manifest and commits the result. The authored sections
-in chapters 1–5 use the same generate command to build directly from their
+in chapters 1–6 use the same generate command to build directly from their
 syllabus specs. Their `visualTopics` reference starting steps by title.
 Set `"orientation": "black"` on a topic to show Black at the bottom.
 `reader/story.js` replays the same frames in the browser and validator.

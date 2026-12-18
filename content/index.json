@@ -468,6 +468,110 @@
         "31 · Read the last two moves"
       ],
       "pages": "103–105"
+    },
+    {
+      "id": "6.1",
+      "chapter": "Chapter 6 · Winnability",
+      "section": "6.1 — Winnability",
+      "file": "content/6.1.json",
+      "steps": 8,
+      "topics": [
+        "Outlast the checks",
+        "A second front",
+        "The tempting file",
+        "When to trade queens"
+      ],
+      "pages": "106–110"
+    },
+    {
+      "id": "6.2",
+      "chapter": "Chapter 6 · Winnability",
+      "section": "6.2 — The Necessary ‘How’",
+      "file": "content/6.2.json",
+      "steps": 8,
+      "topics": [
+        "Two rooks against a queen",
+        "See the long diagonal",
+        "Save the attacking knight",
+        "An open file with no entry"
+      ],
+      "pages": "110–115"
+    },
+    {
+      "id": "6.3",
+      "chapter": "Chapter 6 · Winnability",
+      "section": "6.3 — Golden Rule",
+      "file": "content/6.3.json",
+      "steps": 6,
+      "topics": [
+        "Keep the passer alive",
+        "Give up a pawn for activity",
+        "Back the c-pawn"
+      ],
+      "pages": "115–118"
+    },
+    {
+      "id": "6.4",
+      "chapter": "Chapter 6 · Winnability",
+      "section": "6.4 — Positional, Not Material",
+      "file": "content/6.4.json",
+      "steps": 7,
+      "topics": [
+        "Follow the light squares",
+        "Keep the heavy pieces",
+        "Which pawn buys the attack?"
+      ],
+      "pages": "118–124"
+    },
+    {
+      "id": "6.5",
+      "chapter": "Chapter 6 · Winnability",
+      "section": "6.5 — The Winning Hierarchy",
+      "file": "content/6.5.json",
+      "steps": 6,
+      "topics": [
+        "Which pair stays?",
+        "Choose the bishop ending"
+      ],
+      "pages": "124–127"
+    },
+    {
+      "id": "6.6",
+      "chapter": "Chapter 6 · Winnability",
+      "section": "6.6 — When the Plan Outweighs the Ranking",
+      "file": "content/6.6.json",
+      "steps": 5,
+      "topics": [
+        "Invite the queen trade",
+        "Which pawn should survive?"
+      ],
+      "pages": "127–129"
+    },
+    {
+      "id": "6.7",
+      "chapter": "Chapter 6 · Winnability",
+      "section": "6.7 — Quiz · 32–34",
+      "file": "content/6.7.json",
+      "steps": 6,
+      "topics": [
+        "32 · Can the passer move?",
+        "33 · What changed after a4?",
+        "34 · Which wing?"
+      ],
+      "pages": "129–130"
+    },
+    {
+      "id": "6.8",
+      "chapter": "Chapter 6 · Winnability",
+      "section": "6.8 — Quiz · 35–37",
+      "file": "content/6.8.json",
+      "steps": 6,
+      "topics": [
+        "35 · Give back the extra pawn?",
+        "36 · Count the king moves",
+        "37 · Before you collect"
+      ],
+      "pages": "130–131"
     }
   ]
 }

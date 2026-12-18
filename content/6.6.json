@@ -1,0 +1,462 @@
+{
+  "book": "What It Takes to Become a Chess Master",
+  "author": "Andrew Soltis",
+  "chapter": "Chapter 6 · Winnability",
+  "section": "6.6 — When the Plan Outweighs the Ranking",
+  "visualTopics": [
+    {
+      "title": "Invite the queen trade",
+      "start": "Invite the queen trade",
+      "position": "Kobalia vs Gershon · Kharkov 2002",
+      "pages": "127–128",
+      "frames": [
+        {
+          "reading": "An exception worth finding",
+          "heading": "An exception worth finding",
+          "kind": "Theory"
+        },
+        {
+          "caption": "The bishop already targets f7. Find the queen move on the third rank to attack b6.",
+          "audio": "cbf1a3aa6658",
+          "focus": [
+            "b6",
+            "f7"
+          ],
+          "ask": "Qe3",
+          "hint": "Move the queen along the third rank to e3.",
+          "guide": "g3e3",
+          "hintAudio": "9ff19a285ad6"
+        },
+        {
+          "caption": "The queen attacks b6. The bishop still aims at f7.",
+          "audio": "2da524197507",
+          "arrows": [
+            "e3b6",
+            "d5f7"
+          ],
+          "move": "Qe3",
+          "lines": [
+            {
+              "title": "Advance the target",
+              "frames": [
+                {
+                  "caption": "Pawn to b5.",
+                  "audio": "1bb09009445e",
+                  "move": "b5"
+                },
+                {
+                  "caption": "The queen attacks a5 and the bishop on f6 along the rank.",
+                  "audio": "c8cc53d05d61",
+                  "arrows": [
+                    "b6a5",
+                    "b6f6"
+                  ],
+                  "move": "Qb6"
+                }
+              ]
+            },
+            {
+              "title": "Guard from c7",
+              "frames": [
+                {
+                  "caption": "Queen to c7.",
+                  "audio": "9cfcc2e81e52",
+                  "move": "Qc7"
+                },
+                {
+                  "caption": "The queen can drop to f2, then the rook can attack on c3.",
+                  "audio": "18a8e7382bc3",
+                  "arrows": [
+                    "e3f2",
+                    "f3c3"
+                  ],
+                  "move": "Rf3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Black offers queens. Picture the pawns on a5 and c5 after the recapture.",
+          "audio": "05b77ef3d0f6",
+          "move": "Qc5"
+        },
+        {
+          "caption": "Accept the offer. Identify the piece that can win both targets.",
+          "audio": "c4daca46477d",
+          "ask": "Qxc5",
+          "hint": "Take on c5, then trace your king’s route.",
+          "guide": "e3c5",
+          "hintAudio": "752861964b28"
+        },
+        {
+          "caption": "Queen takes on c5.",
+          "audio": "73be8da93e9b",
+          "move": "Qxc5"
+        },
+        {
+          "caption": "The targets sit on dark squares. Bring in the king.",
+          "audio": "70780ce39bed",
+          "arrows": [
+            "b1a2",
+            "a2b3",
+            "b3a4"
+          ],
+          "move": "bxc5"
+        },
+        {
+          "caption": "The rook wants b3 and b5.",
+          "audio": "054d92f07b38",
+          "arrows": [
+            "f3b3",
+            "b3b5"
+          ],
+          "move": "Rf3"
+        },
+        {
+          "caption": "Black blocks that route.",
+          "audio": "07a0f4abeb00",
+          "move": "Rb8"
+        },
+        {
+          "caption": "The king can now support a rook trade.",
+          "audio": "51b1a7f4e433",
+          "move": "Ka2"
+        },
+        {
+          "caption": "Black’s king is still far away.",
+          "audio": "139bf07f9658",
+          "move": "Kf8"
+        },
+        {
+          "caption": "Challenge the rook.",
+          "audio": "6de566cd385c",
+          "move": "Rb3",
+          "lines": [
+            {
+              "title": "Decline the trade",
+              "frames": [
+                {
+                  "caption": "Rook to c8.",
+                  "audio": "7d997ed59f51",
+                  "move": "Rc8"
+                },
+                {
+                  "caption": "Rook to b7.",
+                  "audio": "926ff82719e9",
+                  "move": "Rb7"
+                },
+                {
+                  "caption": "Bishop to e7.",
+                  "audio": "ca66aef45a72",
+                  "move": "Be7"
+                },
+                {
+                  "caption": "The rook ties down the bishop while the king approaches a5.",
+                  "audio": "6ee9e6dba080",
+                  "arrows": [
+                    "b3a4"
+                  ],
+                  "move": "Kb3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Black accepts.",
+          "audio": "534a8e35ac01",
+          "move": "Rxb3"
+        },
+        {
+          "caption": "The king can march straight toward a5.",
+          "audio": "c5e4f9aa1181",
+          "move": "Kxb3"
+        },
+        {
+          "caption": "Opposite-colored bishops are usually a warning against exchanging. Here the exchanges gave the king an open road.",
+          "audio": "b5c1cff926f6",
+          "focus": [
+            "a5",
+            "c5"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Which pawn should survive?",
+      "start": "Which pawn should survive?",
+      "position": "Kobalia vs Gershon · Kharkov 2002",
+      "pages": "128–129",
+      "frames": [
+        {
+          "reading": "Work backward from promotion",
+          "heading": "Work backward from promotion",
+          "kind": "Theory"
+        },
+        {
+          "reading": "A way to study master games",
+          "heading": "A way to study master games",
+          "kind": "Theory"
+        },
+        {
+          "caption": "The bishop tries to get behind the pawns.",
+          "audio": "558ef3878fb8",
+          "move": "Bg5"
+        },
+        {
+          "caption": "King to a4.",
+          "audio": "2c31510406ef",
+          "move": "Ka4"
+        },
+        {
+          "caption": "Black aims for c1 and b2.",
+          "audio": "9adc41ba7c16",
+          "move": "Bd2"
+        },
+        {
+          "caption": "King to b5.",
+          "audio": "6053ef2c140e",
+          "move": "Kb5"
+        },
+        {
+          "caption": "Now the king can take on c5. Look one move further.",
+          "audio": "6ba8f5e97a28",
+          "move": "Ke7",
+          "lines": [
+            {
+              "title": "Take the nearer pawn",
+              "frames": [
+                {
+                  "caption": "King takes on c5.",
+                  "audio": "c6dd94785671",
+                  "move": "Kxc5"
+                },
+                {
+                  "caption": "Black will attack b2. It becomes harder to create a remote passer.",
+                  "audio": "ecfa2136025f",
+                  "arrows": [
+                    "c1b2"
+                  ],
+                  "move": "Bc1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Fix the a-pawn before taking anything.",
+          "audio": "227bb2c72db9",
+          "ask": "a4",
+          "hint": "Advance your own a-pawn one square.",
+          "guide": "a3a4",
+          "hintAudio": "fe2899633e8d"
+        },
+        {
+          "caption": "White can play c3 and then take on a5.",
+          "audio": "b82d606f23f8",
+          "move": "a4"
+        },
+        {
+          "caption": "Bishop to c1.",
+          "audio": "4163187f3a37",
+          "move": "Bc1"
+        },
+        {
+          "caption": "Now the king takes the pawn that blocked the future passer.",
+          "audio": "4c6ebb1a6909",
+          "move": "Kxa5"
+        },
+        {
+          "caption": "Black gets b2 in return.",
+          "audio": "b1592f5d8320",
+          "move": "Bxb2",
+          "lines": [
+            {
+              "title": "Let the bishop escape",
+              "frames": [
+                {
+                  "caption": "King to b5.",
+                  "audio": "6053ef2c140e",
+                  "move": "Kb5"
+                },
+                {
+                  "caption": "Pawn to c4.",
+                  "audio": "0863d75a6be5",
+                  "move": "c4"
+                },
+                {
+                  "caption": "Bishop takes on c4.",
+                  "audio": "974fd71ce777",
+                  "move": "Bxc4"
+                },
+                {
+                  "caption": "The bishop joins the long diagonal and can resist the a-pawn.",
+                  "audio": "8f307a0f5885",
+                  "arrows": [
+                    "d4a7"
+                  ],
+                  "move": "Bd4"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Deny the bishop the diagonal leading to a7.",
+          "audio": "8b06dcf6e4cc",
+          "ask": "c4",
+          "hint": "Block the c-pawn by advancing your own two squares.",
+          "guide": "c2c4",
+          "hintAudio": "c6456755dc21"
+        },
+        {
+          "caption": "The bishop can no longer come through d4 via a pawn clearance.",
+          "audio": "cbb7b517cbab",
+          "move": "c4"
+        },
+        {
+          "caption": "Pawn to f5.",
+          "audio": "d85dee51ec6d",
+          "move": "f5"
+        },
+        {
+          "caption": "King to b6.",
+          "audio": "2179b688e71b",
+          "move": "Kb6"
+        },
+        {
+          "caption": "Bishop to c3.",
+          "audio": "4c5dad74bdda",
+          "move": "Bc3"
+        },
+        {
+          "caption": "The passer forces a sacrifice.",
+          "audio": "c5fa22717731",
+          "move": "a5"
+        },
+        {
+          "caption": "Bishop takes on a5, check.",
+          "audio": "c67d6f2aa720",
+          "move": "Bxa5+"
+        },
+        {
+          "caption": "The king recaptures. Now watch the surviving bishop stop the counterplay.",
+          "audio": "998850ef4c5f",
+          "move": "Kxa5"
+        },
+        {
+          "caption": "Pawn to f4.",
+          "audio": "f8650bafc8bd",
+          "move": "f4"
+        },
+        {
+          "caption": "Return the bishop toward the kingside.",
+          "audio": "e13ba4a61469",
+          "move": "Bc6"
+        },
+        {
+          "caption": "Pawn to g5.",
+          "audio": "ffca0bb2f247",
+          "move": "g5"
+        },
+        {
+          "caption": "Bishop to a4.",
+          "audio": "c07a7576c068",
+          "move": "Ba4"
+        },
+        {
+          "caption": "Pawn to g4.",
+          "audio": "0e7e8b3c7cfd",
+          "move": "g4"
+        },
+        {
+          "caption": "The bishop catches the pawns from behind.",
+          "audio": "f031ee9c9bdc",
+          "move": "Bd1"
+        },
+        {
+          "caption": "Pawn to h5.",
+          "audio": "6ec6facdedd0",
+          "move": "h5"
+        },
+        {
+          "caption": "White won. The king will escort the new passer.",
+          "audio": "2d83e286076c",
+          "move": "Kb6"
+        },
+        {
+          "caption": "At the critical moment White already had a working plan. There was no need to calculate every possible way to win.",
+          "audio": "b3b208287b40"
+        }
+      ]
+    }
+  ],
+  "baseFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "sections": [
+    {
+      "title": "An exception worth finding",
+      "steps": [
+        {
+          "title": "An exception worth finding",
+          "text": "You reach an ending everyone calls a dead draw, and you settle for half a point. That label hides the one idea that might still work.\n\nTrace a route for your king toward the far side. Then ask what the defender must give up to stop a distant passer.",
+          "slideAudio": [
+            "92e6ff8d7aa3",
+            "88556b66b11f"
+          ]
+        },
+        {
+          "title": "Invite the queen trade",
+          "text": "You reach an ending everyone calls a dead draw, and you settle for half a point. That label hides the one idea that might still work.",
+          "quiz": {
+            "solution": "Qe3",
+            "hint": "Move the queen along the third rank to e3.",
+            "praise": "The queen attacks b6. The bishop still aims at f7."
+          },
+          "fen": "5rk1/4qpp1/1p3b1p/p2Bp3/4P3/P5Q1/1PP3PP/1K3R2 w - - 4 31"
+        }
+      ]
+    },
+    {
+      "title": "Work backward from promotion",
+      "steps": [
+        {
+          "title": "Work backward from promotion",
+          "text": "The king can win a pawn. Decide which passer you want afterward. Which one would force the defending bishop to give itself up?",
+          "slideAudio": [
+            "67908d586b89"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A way to study master games",
+      "steps": [
+        {
+          "title": "A way to study master games",
+          "text": "Replay a win and pause at each irreversible decision. Look for the moment when a queen trade, a commitment to a heavy-piece ending or a small material imbalance gave the winner a simple plan. Test your choice against the defender’s most active reply.",
+          "slideAudio": [
+            "74deb0372237"
+          ]
+        },
+        {
+          "title": "Which pawn should survive?",
+          "text": "The king can win a pawn. Decide which passer you want afterward. Which one would force the defending bishop to give itself up?",
+          "quiz": {
+            "solution": "a4",
+            "hint": "Advance your own a-pawn one square.",
+            "praise": "White can play c3 and then take on a5."
+          },
+          "moves": [
+            "Bg5",
+            "Ka4",
+            "Bd2",
+            "Kb5",
+            "Ke7"
+          ],
+          "fen": "5k2/5pp1/5b1p/p1pBp3/4P3/PK6/1PP3PP/8 b - - 0 36"
+        }
+      ]
+    }
+  ]
+}

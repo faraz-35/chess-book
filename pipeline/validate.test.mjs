@@ -18,6 +18,7 @@ const habits = readChapter(2, 9);
 const tactics = readChapter(3, 6);
 const more = readChapter(4, 4);
 const [pressure, candidates, loyalty, moreTest] = more;
+const winnability = readChapter(6, 8);
 const sense = readChapter(5, 7);
 const [urgency, counterplay, prevention, critical, trends, rooks, senseTest] = sense;
 const chaptersAfterOne = [...habits, ...tactics, ...more, ...sense];
@@ -57,9 +58,9 @@ test("the lesson presents each text slide once, using all paragraphs from the wr
 
 test("both choices run exactly once, starting with the student's move and resetting the board", () => {
   const topics = compileTopics(pilot, Chess);
-  const comparisons = [reviewOne, pilot, steering, ...chaptersAfterOne].flatMap(doc =>
+  const comparisons = [reviewOne, pilot, steering, ...chaptersAfterOne, ...winnability].flatMap(doc =>
     compileTopics(doc, Chess).filter(topic => topic.frames.at(-1).choices));
-  assert.equal(comparisons.length, 23);
+  assert.equal(comparisons.length, 27);
   for (const topic of comparisons) {
     const question = topic.frames.at(-1);
     for (const choice of question.choices) {
@@ -81,7 +82,7 @@ test("both choices run exactly once, starting with the student's move and resett
 });
 
 test("each original quiz is playable in the lesson from its actual position", () => {
-  for (const doc of [...chapterOne, ...chaptersAfterOne]) {
+  for (const doc of [...chapterOne, ...chaptersAfterOne, ...winnability]) {
     const frames = compileTopics(doc, Chess).flatMap(t => t.frames);
     const game = new Chess(doc.baseFen);
     for (const step of doc.sections.flatMap(s => s.steps)) {
@@ -372,6 +373,68 @@ test("Sense keeps the book order, page references and each returning variation",
     "Plus-moves", "Visualize the Rooks", "Quiz"];
   const counts = [[2, 1, 5], [6, 2, 2], [0, 4], [5, 6, 0, 7], [5, 1, 7], [1, 3], [4, 1, 2, 2, 3, 2]];
   checkBookOrder(sense, headings, counts);
+});
+
+test("Winnability covers pages 106–131 and quizzes 32–37 in order", () => {
+  const headings = ["Winnability", "The Necessary ‘How’", "Golden Rule", "Positional, Not Material",
+    "The Winning Hierarchy", "When the Plan Outweighs the Ranking", "Quiz · 32–34", "Quiz · 35–37"];
+  const counts = [[1, 2, 2, 2], [4, 6, 1, 0], [6, 4, 4], [10, 2, 6],
+    [2, 4], [3, 2], [0, 1, 2], [4, 2, 0]];
+  checkBookOrder(winnability, headings, counts);
+  const pages = new Set();
+  let previous = 106;
+  for (const [i, doc] of winnability.entries()) {
+    assert.deepEqual(validateSection(doc), []);
+    const topics = compileTopics(doc, Chess);
+    assert.equal(topics.length, counts[i].length);
+    for (const topic of topics) {
+      const [first, last = first] = topic.pages.split("–").map(Number);
+      assert.ok(first >= previous && first <= last, topic.title);
+      previous = first;
+      for (let page = first; page <= last; page++) pages.add(page);
+      assert.ok(topic.frames[0].paragraphs?.length);
+      const question = topic.frames.find(f => f.ask || f.choices);
+      assert.ok(question?.hintAudio && question.guide, topic.title);
+      assert.equal(topic.orientation ?? "white", new Chess(question.fen).turn() === "w" ? "white" : "black");
+    }
+  }
+  assert.deepEqual([...pages], Array.from({ length: 26 }, (_, i) => i + 106));
+  const quiz = winnability.slice(-2).flatMap(doc => doc.visualTopics);
+  assert.deepEqual(quiz.map(t => t.title.split(" · ")[0]), ["32", "33", "34", "35", "36", "37"]);
+});
+
+test("Winnability historical moves match the corresponding game until analysis begins", () => {
+  const syllabus = JSON.parse(readFileSync(new URL("../syllabus/book.json", import.meta.url), "utf8"));
+  const seeds = readFileSync(new URL("../data/source/games.pgn", import.meta.url), "utf8").split(/(?=^\[Event )/m);
+  for (const [i, doc] of winnability.entries()) {
+    const spec = syllabus.chapters[5].sections[i].spec;
+    const positions = new Map();
+    for (const event of spec.seedGames) {
+      const pgn = seeds.find(s => s.startsWith(`[Event "${event}"]`));
+      const game = new Chess();
+      assert.ok(game.load_pgn(pgn.trim()), event);
+      const moves = game.history();
+      game.reset();
+      for (const [ply, move] of moves.entries()) {
+        positions.set(game.fen(), moves.slice(ply));
+        game.move(move);
+      }
+    }
+    for (const topic of compileTopics(doc, Chess)) {
+      if (topic.position.includes("reconstructed")) {
+        assert.match(topic.position, /^Polovodin vs Tseitlin/);
+        continue;
+      }
+      const moves = positions.get(topic.fen);
+      assert.ok(moves, topic.title);
+      const path = [...topic.frames, ...(topic.frames.at(-1).choices?.[0].frames ?? [])];
+      let ply = 0;
+      for (const frame of path) {
+        if (frame.kind === "Analysis") break;
+        if (frame.move && !frame.variation) assert.equal(frame.move.san, moves[ply++], topic.title);
+      }
+    }
+  }
 });
 
 function checkBookOrder(docs, headings, counts) {
