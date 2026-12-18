@@ -22,7 +22,7 @@ it in chess.js before it ships.
   choice plays first, then the board resets to show the other line.
 - Tap a square name in a caption to locate it. The timeline and arrow keys
   let you revisit individual positions. Muting switches to timed captions.
-- All twelve sections in chapters 1–3 open the same player, including older bookmarks.
+- All sixteen sections in chapters 1–4 open the same player, including older bookmarks.
   The original step data still supplies positions, quizzes and memory questions.
   Sections without visual topics retain the basic reader fallback.
 
@@ -88,6 +88,26 @@ The protected passer in 3.3 is a composed position. In 3.4, the knight routes
 starting with 14.Ng5 and 18.Nf3 are analysis. Anand played 14.Qc1 and Piket
 played 18.Bh6. The lessons also explore possible play after Smyslov and Hübner resigned.
 
+## Chapter 4 · More
+
+These lessons adapt [Soltis, chapter 4](https://studylib.net/doc/26976820/what-it-takes-to-become-a-chess-master)
+and questions 20–25. The twelve additional game scores come from the
+[PGN Mentor player archives](https://www.pgnmentor.com/files.html).
+
+| Section | Decision to practise | Examples |
+| --- | --- | --- |
+| 4.1 Keep the Game Alive | Pose new problems without gambling. Spot a fortress before trading. | Two stages of a study based on Kmoch–Grünfeld, then Salov–Anand |
+| 4.2 Look Past the First Good Move | Improve a forcing sequence and compare the practical difficulty of two defenses. | Sasikiran–Kasimdzhanov and Björnsson–Tal |
+| 4.3 Give the Idea Another Chance | Test the counterattack, decide when to spend time and reassess after escaping danger. | A study inspired by Vorobyev–Belov, [Browne–Bisguier](https://www.chess.com/article/view/walter-brownes-best-games), Karjakin–Gelfand and Adams–Zhukova |
+| 4.4 The More Test | Play all six review positions, including the cases where the best immediate gain is worth postponing. | Carlsen–Nepomniachtchi, Smyslov–O’Kelly, Mádl–Chiburdanidze, Lputian–Ivanchuk, Ivanchuk–Blatný and Gurgenidze–Tal |
+
+Four lessons use study positions. The Vienna and Moscow studies illustrate
+ideas from the book without claiming to reproduce game scores. The comparison
+before Tal’s exchange sacrifice puts the bishop on b7 to allow a queen trade
+on d2. In the recorded game that bishop started the maneuver on d7. Both
+positions converge after the bishop goes to c6. Variations and continuations
+after resignation in historical lessons are marked as analysis.
+
 ## Generate
 
 Content is produced by a resumable pipeline (the same shape as Parhako's):
@@ -99,7 +119,7 @@ Content is produced by a resumable pipeline (the same shape as Parhako's):
 
 The model workflow drafts and validates a section, runs up to one repair,
 then rebuilds the manifest and commits the result. The authored sections
-in chapters 1–3 use the same generate command to build directly from their
+in chapters 1–4 use the same generate command to build directly from their
 syllabus specs. Their `visualTopics` reference starting steps by title.
 Set `"orientation": "black"` on a topic to show Black at the bottom.
 `reader/story.js` replays the same frames in the browser and validator.

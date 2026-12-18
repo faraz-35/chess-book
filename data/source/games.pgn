@@ -434,3 +434,182 @@ Bf6 37. f4 d3 38. Rxd3 Rxd3 39. Bxd3 Bd4 40. e5 g6 41. Rh1 Kg7 42. Qe4 b6 43. Bc
 1. Nf3 Nf6 2. c4 c5 3. g3 b6 4. Bg2 Bb7 5. O-O e6 6. Nc3 Be7 7. d4 cxd4 8. Qxd4 d6
 9. Bg5 a6 10. Bxf6 Bxf6 11. Qd3 O-O 12. Rfd1 Be7 13. Ng5 Bxg5 14. Bxb7 Ra7 15. Be4
 f5 16. Bg2 Rd7 17. f4 Bf6 18. e4 Bxc3 19. bxc3 a5 20. exf5 Rxf5 21. Bh3 1-0
+
+[Event "Hoogovens"]
+[Site "Wijk aan Zee"]
+[Date "1998.01.18"]
+[Round "3"]
+[White "Salov, Valery"]
+[Black "Anand, Viswanathan"]
+[Result "0-1"]
+
+1. d4 d5 2. Nf3 Nf6 3. c4 c6 4. Nc3 e6 5. Bg5 h6 6. Bxf6 Qxf6 7. e3 Nd7 8. Bd3 dxc4
+9. Bxc4 g6 10. O-O Bg7 11. Rc1 O-O 12. Bb3 Rd8 13. Qc2 Qe7 14. Rfd1 b6 15. a3 Bb7
+16. Ba2 a6 17. Nd2 c5 18. Nc4 cxd4 19. exd4 b5 20. Na5 Nb6 21. Nxb7 Qxb7 22. Ne2
+Rac8 23. Qd3 Qd7 24. Rxc8 Rxc8 25. Bb3 Nc4 26. Bxc4 Rxc4 27. f4 h5 28. Kf2 Bf6 29.
+g3 h4 30. Rd2 Qd5 31. Rd1 Kg7 32. b3 hxg3+ 33. hxg3 Rc8 34. Qf3 Qd6 35. b4 Rc4 36.
+Qd3 Qc7 37. d5 exd5 38. Qxd5 Bb2 39. Rd3 Rc2 40. Kf3 Qc8 41. Re3 Qh3 42. Qd1 Qh5+
+43. Kf2 Qh2+ 44. Kf3 Rc8 45. Qb1 Bc1 46. Nxc1 Qh1+ 47. Kf2 Rxc1 48. Qd3 Rg1 0-1
+
+[Event "FIDE World Cup Gp C"]
+[Site "Hyderabad IND"]
+[Date "2002.10.13"]
+[Round "4"]
+[White "Sasikiran,K"]
+[Black "Kasimdzhanov,R"]
+[Result "0-1"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 d6 5. Nf3 O-O 6. Be2 e5 7. Be3 h6 8. O-O Ng4 9.
+Bc1 Nc6 10. d5 Ne7 11. Ne1 f5 12. Bxg4 fxg4 13. Be3 g5 14. c5 Ng6 15. Rc1 Rf7 16.
+cxd6 cxd6 17. a4 Bf8 18. Nb5 Bd7 19. b3 Nf4 20. Nd3 Bxb5 21. axb5 Qd7 22. Nb2 Qxb5
+23. Nc4 h5 24. Ra1 a6 25. f3 gxf3 26. Rxf3 g4 27. Rf1 Be7 28. Ra5 Qd7 29. Nb6 Qc7
+30. Ra1 Raf8 31. Rc1 Bg5 32. Qd2 Qe7 33. Rfe1 Qf6 34. Rc8 Ne2+ 0-1
+
+[Event "Reykjavik"]
+[Site "Reykjavik"]
+[Date "1964.??.??"]
+[Round "8"]
+[White "Bjornsson, T."]
+[Black "Tal, Mihail"]
+[Result "0-1"]
+
+1. d4 Nf6 2. c4 g6 3. Nc3 Bg7 4. e4 O-O 5. Be3 d6 6. f3 b6 7. Qd2 c5 8. Nge2 Nc6 9.
+Rd1 Bd7 10. b3 e5 11. dxc5 dxc5 12. Bg5 Nd4 13. Nd5 Ne6 14. Nxf6+ Bxf6 15. Bh6 Bh4+
+16. Ng3 Bc6 17. Bxf8 Qxf8 18. Bd3 Bg5 19. Qf2 Qh6 20. Nf1 Rd8 21. g3 Nd4 22. h4 f5
+23. Rh2 Bc1 24. Nd2 Bxd2+ 25. Rxd2 fxe4 26. Bxe4 Bxe4 27. fxe4 Rf8 28. Qg2 Qe3+ 29.
+Kd1 Qc3 30. Rxd4 exd4 31. Qh3 Qa1+ 32. Kd2 Qxa2+ 33. Kc1 Rf1+ 34. Qxf1 Qa1+ 0-1
+
+[Event "USA-ch"]
+[Site "Chicago"]
+[Date "1974.??.??"]
+[Round "9"]
+[White "Browne, Walter S"]
+[Black "Bisguier, Arthur Bernard"]
+[Result "1-0"]
+
+1. e4 e5 2. Nf3 Nf6 3. Nxe5 d6 4. Nf3 Nxe4 5. d4 d5 6. Bd3 Be7 7. O-O Nc6 8. c4 Nb4
+9. cxd5 Nxd3 10. Qxd3 Qxd5 11. Re1 Bf5 12. Nc3 Nxc3 13. Qxc3 c6 14. Bh6 Rg8 15. Re5
+Qd7 16. Rae1 Be6 17. Ng5 O-O-O 18. Nxf7 Bxf7 19. Rxe7 Qxd4 20. Rxf7 Qxc3 21. bxc3
+gxh6 22. Rb1 Rg5 23. h4 Rb5 24. Rxb5 cxb5 25. Rxh7 Rd1+ 26. Kh2 Rd2 27. Rxh6 Rxa2
+28. h5 Rxf2 29. Rh8+ Kc7 30. h6 Kb6 31. Kh3 a5 32. g4 b4 33. cxb4 axb4 34. Re8 Rf1
+35. Kg2 Rf7 36. g5 Rf5 37. h7 Rxg5+ 38. Kf3 Rh5 39. h8=Q Rxh8 40. Rxh8 1-0
+
+[Event "World Cup"]
+[Site "Khanty-Mansiysk RUS"]
+[Date "2009.12.06"]
+[Round "6.1"]
+[White "Karjakin,Sergey"]
+[Black "Gelfand,B"]
+[Result "0-1"]
+
+1. e4 e5 2. Bc4 Nf6 3. d3 Nc6 4. Nf3 Be7 5. O-O O-O 6. Bb3 d5 7. exd5 Nxd5 8. h3 a5
+9. a4 Nd4 10. Nxd4 exd4 11. Re1 Ra6 12. Qh5 Nb4 13. Na3 Rg6 14. Bf4 b6 15. Qf3 Be6
+16. Bxe6 fxe6 17. Qe4 Bd6 18. Bxd6 cxd6 19. Qxd4 Qg5 20. g3 Qf5 21. g4 h5 22. Re4 d5
+23. Kh2 Qf3 24. Ree1 hxg4 25. Qe3 gxh3 26. Qxf3 Rxf3 27. Rg1 Rxf2+ 28. Kxh3 Rxg1 29.
+Rxg1 Nxc2 30. Nb5 Rf3+ 31. Kg4 Rxd3 32. Nd6 Ne3+ 33. Kf4 Nc4 0-1
+
+[Event "8th Gibtelecom Masters"]
+[Site "Caleta ENG"]
+[Date "2010.02.01"]
+[Round "7"]
+[White "Adams,Mi"]
+[Black "Zhukova,N"]
+[Result "1/2-1/2"]
+
+1. e4 Nf6 2. e5 Nd5 3. d4 d6 4. Nf3 g6 5. Bc4 Nb6 6. Bb3 Bg7 7. Qe2 O-O 8. h3 Nc6 9.
+O-O Na5 10. Nc3 Nxb3 11. axb3 Bf5 12. Ne4 Qd7 13. Ng3 a6 14. Re1 h6 15. Nh4 e6 16.
+Ne4 Bxe4 17. Qxe4 dxe5 18. dxe5 Qd5 19. Qe2 Qb5 20. Qe4 Qd5 21. Qg4 Qc6 22. c3 Nd7
+23. Nf3 Nc5 24. Qh4 Nd3 25. Bxh6 Nxe1 26. Rxe1 f6 27. exf6 Rxf6 28. Ne5 Qe8 29. Ng4
+Rf5 30. Bxg7 Kxg7 31. Qh6+ Kg8 32. Re5 Qf7 33. Qh4 g5 34. Qh6 Re8 35. Rxf5 Qxf5 36.
+Qh5 Kf8 37. Qh8+ Ke7 38. Qd4 Rd8 39. Qb4+ Ke8 40. Qxb7 Rd1+ 41. Kh2 Qf4+ 42. g3 Qd6
+43. c4 Rb1 44. Qe4 Qd1 45. Qxe6+ Kd8 46. Qf6+ Kc8 47. Qxa6+ Kb8 48. Qb5+ Ka7 49.
+Qa4+ Kb8 50. Qb5+ Ka7 51. Qc5+ Kb8 52. Qb5+ 1/2-1/2
+
+[Event "73rd Tata Steel GMA"]
+[Site "Wijk aan Zee NED"]
+[Date "2011.01.26"]
+[Round "10"]
+[White "Carlsen,M"]
+[Black "Nepomniachtchi,I"]
+[Result "0-1"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 a6 6. Be2 e5 7. Nb3 Be7 8. O-O O-O
+9. Kh1 Nc6 10. f4 b5 11. Be3 Bb7 12. a4 exf4 13. Rxf4 Ne5 14. Qd4 Nc6 15. Qd2 Ne5
+16. Qd4 Nc6 17. Qd2 Ne5 18. axb5 axb5 19. Re1 Ng6 20. Rff1 b4 21. Nd5 Nxe4 22. Nxe7+
+Qxe7 23. Qxb4 Nh4 24. Bf3 Nxf3 25. gxf3 Qd7 26. Bf4 Ra4 27. Qb6 Nf6 28. Qxd6 Qg4 29.
+Nd4 Rxd4 30. Qxd4 Bxf3+ 31. Rxf3 Qxf3+ 32. Kg1 Qg4+ 33. Kh1 Qc8 34. Qf2 Qb7+ 35. Kg1
+Ne4 36. Qd4 Re8 37. Re2 h6 38. h3 Re6 39. Kh2 f5 40. b4 Kh7 41. Re3 Rg6 42. Re2 Qb5
+43. Re1 Rc6 44. Rxe4 fxe4 45. Qxe4+ Rg6 46. Bg3 Qd7 47. h4 h5 48. c4 Qd2+ 49. Kh3
+Qc3 50. Qf4 Qxb4 51. Qf5 Qxc4 52. Qxh5+ Rh6 53. Qf3 Qe6+ 54. Kh2 Rf6 55. Qd3+ Rf5
+56. Qc2 Qd5 57. Bf2 Kh6 58. Be3+ Kg6 59. Bf2 Kf6 60. Bg3 Rf1 61. Bf2 Rd1 62. Qc3+
+Qe5+ 63. Qxe5+ Kxe5 64. h5 Kf6 65. Bh4+ Kf5 66. Be7 Rd7 0-1
+
+[Event "Groningen"]
+[Site "Groningen"]
+[Date "1946.??.??"]
+[Round "6"]
+[White "Smyslov, Vassily"]
+[Black "O'Kelly de Galway, Alberic"]
+[Result "1-0"]
+
+1. d4 Nf6 2. c4 e6 3. g3 d5 4. Bg2 dxc4 5. Qa4+ Nbd7 6. Qxc4 c5 7. Nf3 a6 8. Qc2
+cxd4 9. Nxd4 Qb6 10. Nb3 Bb4+ 11. Bd2 Nc5 12. O-O Nxb3 13. Qxb3 Bc5 14. Qxb6 Bxb6
+15. Na3 Nd5 16. e4 Ne7 17. Bc3 O-O 18. Nc4 Bc7 19. Rfd1 Nc6 20. e5 f6 21. f4 Rb8 22.
+Rac1 fxe5 23. Nxe5 Nxe5 24. Bxe5 Bxe5 25. fxe5 b5 26. Rc7 b4 27. Bh3 h6 28. Rf1
+Rxf1+ 29. Kxf1 Kf8 30. Kf2 a5 31. Ra7 Rb6 32. Bg2 Ba6 33. b3 a4 34. bxa4 Bc4 35. a5
+Rb5 36. Rc7 Bxa2 37. a6 Ra5 38. a7 b3 39. a8=Q+ Rxa8 40. Bxa8 b2 41. Be4 1-0
+
+[Event "ch-Europe Women"]
+[Site "Batumi GEO"]
+[Date "2000.06.04"]
+[Round "3.4"]
+[White "Madl,I"]
+[Black "Chiburdanidze,M"]
+[Result "0-1"]
+
+1. e4 c5 2. Nf3 d6 3. d4 cxd4 4. Nxd4 Nf6 5. Nc3 Nc6 6. Bc4 e6 7. Be3 a6 8. Bb3 Qc7
+9. f4 Be7 10. Qf3 Nxd4 11. Bxd4 b5 12. e5 dxe5 13. fxe5 Bb7 14. Qg3 Ne4 15. Qxg7
+O-O-O 16. Rf1 Rhg8 17. Qxf7 Rxg2 18. Qxe6+ Kb8 19. O-O-O Bg5+ 20. Kb1 Nd2+ 21. Rxd2
+Rxd2 22. Bb6 Qxc3 23. Bxd8 Qf3 24. Bc7+ Kxc7 25. Qf7+ Qxf7 26. Rxf7+ Rd7 0-1
+
+[Event "GM"]
+[Site "Montecatini Terme ITA"]
+[Date "2000.07.29"]
+[Round "2"]
+[White "Lputian,S"]
+[Black "Ivanchuk,V"]
+[Result "0-1"]
+
+1. Nf3 d5 2. g3 g6 3. c4 c6 4. Qa4 d4 5. b4 Nd7 6. Bb2 e5 7. e3 Bg7 8. Bg2 Nh6 9.
+O-O O-O 10. Na3 a5 11. exd4 e4 12. Ne1 Nb6 13. Qb3 axb4 14. Qxb4 Na4 15. Bc3 e3 16.
+fxe3 c5 17. dxc5 Nxc3 18. dxc3 Qd2 19. Nb5 Ng4 20. Nf3 Qxe3+ 21. Kh1 Nf2+ 22. Rxf2
+Qxf2 23. a4 Bd7 24. Nc7 Rxa4 0-1
+
+[Event "Wch U20"]
+[Site "Sharjah"]
+[Date "1985.??.??"]
+[Round "6"]
+[White "Ivanchuk, Vassily"]
+[Black "Blatny, Pavel"]
+[Result "0-1"]
+
+1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 4. Ba4 Nf6 5. O-O Be7 6. d4 exd4 7. Re1 b5 8. Bb3 d6
+9. Bd5 Bb7 10. Nxd4 Nxd5 11. Nxc6 Bxc6 12. exd5 Bb7 13. a4 O-O 14. axb5 axb5 15.
+Rxa8 Bxa8 16. Qe2 Bf6 17. Qxb5 c6 18. dxc6 Qc7 19. c3 Bxc6 20. Qb4 Be5 21. Na3 Qd7
+22. Nc2 Re8 23. h3 h5 24. Bf4 Qf5 25. Bxe5 Qxc2 26. Qxd6 Re6 27. Qb8+ Kh7 28. Re3
+Rg6 29. Rg3 h4 30. Rg4 Rxg4 31. hxg4 Qd1+ 32. Kh2 Qf1 33. f3 h3 34. Kxh3 Bxf3 35.
+Kg3 Qxg2+ 36. Kf4 Qxg4+ 37. Ke3 Qe4+ 38. Kf2 Qe2+ 39. Kg3 f6 40. Bd6 Be4 41. Qc7
+Qf3+ 42. Kh4 Bf5 0-1
+
+[Event "Gori"]
+[Site "Gori"]
+[Date "1968.??.??"]
+[Round "5"]
+[White "Gurgenidze, Bukhuti"]
+[Black "Tal, Mihail"]
+[Result "0-1"]
+
+1. e4 c5 2. Nf3 d6 3. Bb5+ Bd7 4. Bxd7+ Qxd7 5. O-O Nf6 6. e5 dxe5 7. Nxe5 Qc8 8. c4
+e6 9. Qa4+ Nbd7 10. d3 Bd6 11. Nxd7 Nxd7 12. Be3 O-O 13. Nd2 Qc7 14. h3 f5 15. Nf3
+Ne5 16. Nxe5 Bxe5 17. Qb5 f4 18. Bxc5 Rf5 19. f3 Bf6 20. d4 b6 21. Rae1 bxc5 22.
+Rxe6 Bxd4+ 23. Kh1 Rb8 0-1

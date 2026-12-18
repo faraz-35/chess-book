@@ -54,3 +54,12 @@
 2026-12-17T16:53:24.733Z  verified all 24 Chapter 3 decisions, the chapter handoff, branch reset and closing slide in the reader
 2026-12-17T16:53:24.736Z  checked all 339 Chapter 3 audio clips, four reproducible builds, 12 sections, seed games and 25 passing tests
 2026-12-17T16:58:09.200Z  configured Vercel to publish the static reader, lesson JSON and voice clips
+2026-12-18T05:11:16.157Z  added twelve recorded games and four study positions for More, including six review games
+2026-12-18T05:11:16.164Z  authored Chapter 4 with narrated theory, move choices, square questions and comparisons
+2026-12-18T05:11:16.775Z  built authored section 4.1 — 6 steps, 4 quizzes
+2026-12-18T05:11:17.187Z  built authored section 4.2 — 7 steps, 4 quizzes
+2026-12-18T05:11:17.582Z  built authored section 4.3 — 8 steps, 4 quizzes
+2026-12-18T05:12:06.459Z  built authored section 4.2 — 7 steps, 4 quizzes
+2026-12-18T05:12:06.890Z  built authored section 4.4 — 8 steps, 6 quizzes
+2026-12-18T09:42:21.937Z  verified all 24 Chapter 4 decisions in the browser, the six-game layout and the final takeaway
+2026-12-18T09:42:21.946Z  decoded 349 narration clips and checked four reproducible builds, 16 validated sections and 26 passing tests

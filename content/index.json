@@ -157,6 +157,60 @@
         "Same fork, different diagonal",
         "The threat that comes back"
       ]
+    },
+    {
+      "id": "4.1",
+      "chapter": "Chapter 4 · More",
+      "section": "4.1 — Keep the Game Alive",
+      "file": "content/4.1.json",
+      "steps": 6,
+      "topics": [
+        "Give White a decision",
+        "Leave the rook alone",
+        "A queen or a fortress?",
+        "The same square, later"
+      ]
+    },
+    {
+      "id": "4.2",
+      "chapter": "Chapter 4 · More",
+      "section": "4.2 — Look Past the First Good Move",
+      "file": "content/4.2.json",
+      "steps": 7,
+      "topics": [
+        "The check can wait",
+        "A second checking square",
+        "A harder ending to defend",
+        "The cost of taking"
+      ]
+    },
+    {
+      "id": "4.3",
+      "chapter": "Chapter 4 · More",
+      "section": "4.3 — Give the Idea Another Chance",
+      "file": "content/4.3.json",
+      "steps": 8,
+      "topics": [
+        "Which knight can help?",
+        "A bishop on offer",
+        "Would you still lift the rook?",
+        "Your turn to press"
+      ]
+    },
+    {
+      "id": "4.4",
+      "chapter": "Chapter 4 · More",
+      "section": "4.4 — The More Test",
+      "file": "content/4.4.json",
+      "steps": 8,
+      "topics": [
+        "Leave the repetition",
+        "The pawn can wait",
+        "What if she refuses?",
+        "Improve the move order",
+        "Two pawns down",
+        "Give the bishop a future"
+      ]
     }
   ]
 }

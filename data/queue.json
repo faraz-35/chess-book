@@ -107,6 +107,42 @@
       "note": "8 steps · 4 quizzes",
       "status": "done",
       "updated": "2026-12-17"
+    },
+    {
+      "id": "4.1",
+      "chapter": "More",
+      "title": "Keep the Game Alive",
+      "attempts": 0,
+      "note": "6 steps · 4 quizzes",
+      "status": "done",
+      "updated": "2026-12-18"
+    },
+    {
+      "id": "4.2",
+      "chapter": "More",
+      "title": "Look Past the First Good Move",
+      "attempts": 0,
+      "note": "7 steps · 4 quizzes",
+      "status": "done",
+      "updated": "2026-12-18"
+    },
+    {
+      "id": "4.3",
+      "chapter": "More",
+      "title": "Give the Idea Another Chance",
+      "attempts": 0,
+      "note": "8 steps · 4 quizzes",
+      "status": "done",
+      "updated": "2026-12-18"
+    },
+    {
+      "id": "4.4",
+      "chapter": "More",
+      "title": "The More Test",
+      "attempts": 0,
+      "note": "8 steps · 6 quizzes",
+      "status": "done",
+      "updated": "2026-12-18"
     }
   ]
 }
