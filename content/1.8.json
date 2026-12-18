@@ -1,0 +1,512 @@
+{
+  "book": "What It Takes to Become a Chess Master",
+  "author": "Andrew Soltis",
+  "chapter": "Chapter 1 · What Matters Most",
+  "section": "1.8 — Extra practice · Improve Your Worst Piece",
+  "visualTopics": [
+    {
+      "title": "The decisive diagonal",
+      "position": "Kramnik vs Adams · 2000",
+      "start": "The promotion diagonal",
+      "frames": [
+        {
+          "reading": "Which problem comes first?",
+          "heading": "Which problem comes first?",
+          "kind": "Theory"
+        },
+        {
+          "caption": "Kramnik has an extra pawn against Adams. Yet each of these runners is just three moves from promotion.",
+          "audio": "0f03e3b32bdf",
+          "focus": [
+            "a5",
+            "d5",
+            "b4"
+          ],
+          "arrows": [
+            "a5a8",
+            "d5d8",
+            "b4b1!"
+          ]
+        },
+        {
+          "caption": "Look at the long diagonal. A black queen check along this line could interrupt White’s race. The same line reaches a8.",
+          "audio": "049a68909322",
+          "focus": [
+            "g6",
+            "g2",
+            "a8"
+          ],
+          "arrows": [
+            "a8h1!"
+          ]
+        },
+        {
+          "caption": "Kramnik pushed the middle pawn. In the game Adams kept racing. Let’s explore why taking that pawn is risky.",
+          "audio": "cccbaa285c0c",
+          "focus": [
+            "a5",
+            "d6",
+            "b4",
+            "g6"
+          ],
+          "arrows": [
+            "g6d6!"
+          ],
+          "move": "d6"
+        },
+        {
+          "caption": "Suppose the queen takes. It has left the post where it watched e4.",
+          "audio": "6b4def2afd6e",
+          "focus": [
+            "d6",
+            "e4",
+            "g6"
+          ],
+          "arrows": [
+            "g6e4+"
+          ],
+          "move": "Qxd6",
+          "heading": "If Black takes",
+          "kind": "Analysis"
+        },
+        {
+          "caption": "White takes the diagonal with check. Black must answer before the pawn can run.",
+          "audio": "1f8f9fe962ac",
+          "focus": [
+            "e4",
+            "h7",
+            "b4",
+            "a8"
+          ],
+          "arrows": [
+            "e4h7!",
+            "e4a8"
+          ],
+          "move": "Qe4+"
+        },
+        {
+          "caption": "One possible block. Find a square on the long diagonal that supports promotion and attacks the black pawn on b4.",
+          "audio": "d444be1231af",
+          "focus": [
+            "f5",
+            "a8",
+            "b4",
+            "e4"
+          ],
+          "arrows": [
+            "e4a8"
+          ],
+          "move": "f5"
+        },
+        {
+          "caption": "From b7 the queen guards a8 and looks straight down at b4. One useful line beats a pawn count.",
+          "audio": "1590b6b3a8d5",
+          "focus": [
+            "a5",
+            "b7",
+            "a8",
+            "b4"
+          ],
+          "arrows": [
+            "b7a8",
+            "b7b4!"
+          ],
+          "move": "Qb7"
+        }
+      ]
+    },
+    {
+      "title": "The useful retreat",
+      "position": "Ruy Lopez · Study",
+      "start": "The route through the first rank",
+      "frames": [
+        {
+          "reading": "Give a piece a job",
+          "heading": "Give a piece a job",
+          "kind": "Theory"
+        },
+        {
+          "caption": "White closes the center and attacks the knight. A locked center can buy time for a longer route.",
+          "audio": "d53380f4fc08",
+          "focus": [
+            "d5",
+            "c6",
+            "e4",
+            "e5"
+          ],
+          "arrows": [
+            "d5c6!"
+          ],
+          "move": "d5"
+        },
+        {
+          "caption": "Black retreats. The knight on d2 now blocks the bishop. Even its way forward to c4 is guarded by a pawn.",
+          "audio": "1ef4199435f4",
+          "focus": [
+            "d2",
+            "c1",
+            "d8"
+          ],
+          "arrows": [
+            "c1d2",
+            "b5c4!"
+          ],
+          "move": "Nd8"
+        },
+        {
+          "caption": "Bring that knight toward g3 in two moves. Play the first step.",
+          "audio": "f55373fc6f41",
+          "focus": [
+            "d2",
+            "g3"
+          ],
+          "hintAudio": "1823f1b3ada3",
+          "ask": "Nf1",
+          "hint": "The rook has already left a square beside the king. Use it as a stepping stone.",
+          "guide": "d2f1 f1g3"
+        },
+        {
+          "caption": "Back to the first rank. Notice the second gain. The bishop can finally come out through d2.",
+          "audio": "b495aa0216dc",
+          "focus": [
+            "f1",
+            "c1",
+            "d2"
+          ],
+          "arrows": [
+            "c1e3",
+            "f1g3"
+          ],
+          "move": "Nf1"
+        },
+        {
+          "caption": "Black is also rerouting. That knight can now aim for c5 once the pawn moves.",
+          "audio": "55738a01c7d7",
+          "focus": [
+            "b7",
+            "c5",
+            "f1"
+          ],
+          "arrows": [
+            "b7c5+"
+          ],
+          "move": "Nb7"
+        },
+        {
+          "caption": "The knight defends e4 and eyes f5. Black can still use a pawn to control f5, so the knight has no permanent outpost there.",
+          "audio": "e47389529d4b",
+          "focus": [
+            "g3",
+            "f5",
+            "e4",
+            "g7"
+          ],
+          "arrows": [
+            "g3f5",
+            "g3e4",
+            "g7g6!",
+            "g6f5!"
+          ],
+          "move": "Ng3"
+        }
+      ]
+    },
+    {
+      "title": "A move with two jobs",
+      "position": "Queen’s pawn · Study",
+      "start": "Development with tempo",
+      "frames": [
+        {
+          "reading": "What will it cost?",
+          "heading": "What will it cost?",
+          "kind": "Theory"
+        },
+        {
+          "caption": "This time the center can open. The bishop on c1 stands in the way of the rook. How can it develop with tempo?",
+          "audio": "7278e5fc0d88",
+          "focus": [
+            "c1",
+            "a1",
+            "c4",
+            "d5"
+          ],
+          "arrows": [
+            "a1c1"
+          ]
+        },
+        {
+          "caption": "Attack the queen with the bishop. Make sure a pawn protects your landing square.",
+          "audio": "5c055269ca86",
+          "focus": [
+            "c1",
+            "c7",
+            "g3"
+          ],
+          "hintAudio": "fd157a4e77c4",
+          "ask": "Bf4",
+          "hint": "Trace the diagonal from the queen toward the pawn on g3.",
+          "guide": "c1f4 f4c7 g3f4"
+        },
+        {
+          "caption": "The bishop attacks the queen. The pawn on g3 protects it, and the rook has a clear path to c1.",
+          "audio": "423b4fbaba1f",
+          "focus": [
+            "a1",
+            "c1",
+            "f4",
+            "g3",
+            "c7"
+          ],
+          "arrows": [
+            "f4c7!",
+            "g3f4",
+            "a1c1"
+          ],
+          "move": "Bf4"
+        },
+        {
+          "caption": "In this line the queen goes back. White can use the time for a different job.",
+          "audio": "74cc529628ac",
+          "focus": [
+            "d8",
+            "e1",
+            "e2",
+            "d5"
+          ],
+          "arrows": [
+            "e2e4"
+          ],
+          "move": "Qd8"
+        },
+        {
+          "caption": "The rook on e1 backs the central push. Black’s bishop on c8 is still at home. White uses the lead in development while it lasts.",
+          "audio": "2329d6aa12ac",
+          "focus": [
+            "e1",
+            "e4",
+            "c8",
+            "d5"
+          ],
+          "arrows": [
+            "e1e4",
+            "e4d5!"
+          ],
+          "move": "e4"
+        }
+      ]
+    },
+    {
+      "title": "Tie down two pieces",
+      "position": "Anand · Linares 2005",
+      "start": "The price of space",
+      "frames": [
+        {
+          "reading": "When the worst piece can wait",
+          "heading": "When the worst piece can wait",
+          "kind": "History"
+        },
+        {
+          "caption": "Linares, 2005. White has three queenside pawns against two. Black has more on the kingside. Which majority can move with a threat now?",
+          "audio": "bf68961253cb",
+          "focus": [
+            "a5",
+            "b2",
+            "c3",
+            "a7",
+            "b7",
+            "e6",
+            "f5",
+            "g7",
+            "h7",
+            "g3",
+            "f2",
+            "g2",
+            "h2"
+          ]
+        },
+        {
+          "caption": "Anand’s pawn attacks the knight. It gives up control of e4, but takes e3 away from the bishop.",
+          "audio": "3659e41fbd3b",
+          "focus": [
+            "f4",
+            "e4",
+            "g3",
+            "c1",
+            "e3"
+          ],
+          "arrows": [
+            "f4g3!",
+            "f4e3!",
+            "c1e3"
+          ],
+          "move": "f4"
+        },
+        {
+          "caption": "The knight gets e4. Look behind it. The bishop still blocks the rook, and the pawn on f4 also covers g3.",
+          "audio": "9e6b3372e0a4",
+          "focus": [
+            "c1",
+            "a1",
+            "e4",
+            "f4"
+          ],
+          "arrows": [
+            "a1c1",
+            "f4e3!",
+            "f4g3!"
+          ],
+          "move": "Ne4"
+        },
+        {
+          "caption": "The queen attacks the knight. White has to spend time supporting it.",
+          "audio": "e4206cb1fb91",
+          "focus": [
+            "e5",
+            "e4",
+            "c1"
+          ],
+          "arrows": [
+            "e5e4!"
+          ],
+          "move": "Qe5"
+        },
+        {
+          "caption": "White defends with a bishop. The other bishop and the corner rook are still waiting.",
+          "audio": "d4554720d433",
+          "focus": [
+            "f3",
+            "e4",
+            "c1",
+            "a1"
+          ],
+          "arrows": [
+            "f3e4"
+          ],
+          "move": "Bf3"
+        },
+        {
+          "caption": "Now a pawn on the other wing attacks White’s queen. Anand used a pawn from his smaller group to gain time while White was tied down.",
+          "audio": "8dc19173efe9",
+          "focus": [
+            "b5",
+            "a4",
+            "c1",
+            "a1"
+          ],
+          "arrows": [
+            "b5a4!"
+          ],
+          "move": "b5"
+        }
+      ],
+      "orientation": "black"
+    }
+  ],
+  "baseFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "sections": [
+    {
+      "title": "Which problem comes first?",
+      "steps": [
+        {
+          "title": "Which problem comes first?",
+          "text": "Picture the board two or three moves from now. Which change would help you most? Ask the same question for your opponent.\n\nA lead in material, an open file and a safer king can all point to different moves. Pick the one or two features that could decide the game first.\n\nStart with a race. Count how many moves each pawn needs. Then look for a way to make the other side lose a turn.",
+          "slideAudio": [
+            "7edcfe17cc70",
+            "b475e854ceba",
+            "6c9afc0dd6fb"
+          ]
+        },
+        {
+          "title": "The promotion diagonal",
+          "text": "Compare the three passed pawns. Test the capture in analysis after the actual pawn push.",
+          "moves": [
+            "d6",
+            "Qxd6",
+            "Qe4+",
+            "f5",
+            "Qb7"
+          ],
+          "fen": "4Q3/5ppk/6qp/P2P4/1p5P/6P1/5PK1/8 w - - 0 45"
+        }
+      ]
+    },
+    {
+      "title": "Give a piece a job",
+      "steps": [
+        {
+          "title": "Give a piece a job",
+          "text": "When there is no urgent threat, look for a piece whose absence you would hardly notice. Count useful jobs. A quiet defender may be the only thing holding your position together.\n\nChoose a destination before you choose a move. Can the piece reach it safely? Will it have a target or an outpost there? What will it leave behind?\n\nA retreat can be the first step. Check what your opponent can do during the trip.",
+          "slideAudio": [
+            "d02b7f76a4f7",
+            "0b10ab8a8a90",
+            "e2c30159b067"
+          ]
+        },
+        {
+          "title": "The route through the first rank",
+          "text": "Use the closed center to bring the knight toward the kingside and clear a path for the bishop.",
+          "quiz": {
+            "solution": "Nf1",
+            "hint": "The rook has already left a square beside the king. Use it as a stepping stone.",
+            "praise": "Back to the first rank. Notice the second gain. The bishop can finally come out through d2."
+          },
+          "moves": [
+            "d5",
+            "Nd8"
+          ],
+          "fen": "r1b2rk1/2q1bppp/p1np1n2/1pp1p3/3PP3/2P2N1P/PPBN1PP1/R1BQR1K1 w - - 3 13"
+        }
+      ]
+    },
+    {
+      "title": "What will it cost?",
+      "steps": [
+        {
+          "title": "What will it cost?",
+          "text": "A good square is only half a plan. Count the moves it takes to get there. Give your opponent the same number of moves and imagine their strongest reply.\n\nAn isolated pawn has no friendly pawn on either neighboring file to protect it. In an ending it can be a burden. With pieces on the board it may give you space, open lines and a dangerous central push.\n\nUse the same test for development. If the center is about to open, can you improve a piece and force a reply at the same time?",
+          "slideAudio": [
+            "9241c4e2d0a7",
+            "71aa8dc1b4e3",
+            "9baaa34a29be"
+          ]
+        },
+        {
+          "title": "Development with tempo",
+          "text": "Use a protected square to develop with a threat and free the corner rook.",
+          "quiz": {
+            "solution": "Bf4",
+            "hint": "Trace the diagonal from the queen toward the pawn on g3.",
+            "praise": "The bishop attacks the queen. The pawn on g3 protects it, and the rook has a clear path to c1."
+          },
+          "fen": "r1b2rk1/ppqnbppp/2p1pn2/3p4/2PP4/2N2NP1/PP2PPBP/R1BQR1K1 w - - 4 9"
+        }
+      ]
+    },
+    {
+      "title": "When the worst piece can wait",
+      "steps": [
+        {
+          "title": "When the worst piece can wait",
+          "text": "Philidor drew attention to pawn structure. Morphy showed the force of rapid development in open positions. Steinitz taught players to value lasting advantages such as the bishop pair.\n\nThese ideas can conflict. Keeping both bishops may let an enemy knight settle on an outpost. Trading one bishop to deny that square can be worth more.\n\nSometimes you can afford one spectator if the rest of your army shuts out two opposing pieces. Look at the whole team.",
+          "slideAudio": [
+            "41c3fc6b2a2b",
+            "a0c328a70bdb",
+            "ba0fa7da372a"
+          ]
+        },
+        {
+          "title": "The price of space",
+          "text": "Watch a pawn restrict the knight, bishop and rook, then see play switch to the other wing.",
+          "moves": [
+            "f4",
+            "Ne4",
+            "Qe5",
+            "Bf3",
+            "b5"
+          ],
+          "fen": "3r1rk1/ppq1b1pp/4p1b1/P2n1p2/Q7/2P3N1/1P2BPPP/R1BR2K1 b - - 3 20"
+        }
+      ]
+    }
+  ]
+}

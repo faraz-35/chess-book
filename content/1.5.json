@@ -1,0 +1,1040 @@
+{
+  "book": "What It Takes to Become a Chess Master",
+  "author": "Andrew Soltis",
+  "chapter": "Chapter 1 · What Matters Most",
+  "section": "1.5 — Quiz · 1–6",
+  "visualTopics": [
+    {
+      "title": "1 · What should come off?",
+      "start": "1 · What should come off?",
+      "position": "Spraggett vs Morovic · Spain 1994",
+      "pages": "25",
+      "frames": [
+        {
+          "reading": "Quiz · 1–6",
+          "heading": "Quiz · 1–6",
+          "kind": "Practice"
+        },
+        {
+          "caption": "What does White have that Black lacks? Choose an exchange to make that advantage count.",
+          "audio": "78acea72351a",
+          "ask": "Rxe8+",
+          "hint": "Start with a check on the open file.",
+          "guide": "e1e8",
+          "hintAudio": "b5f454ab8f1a"
+        },
+        {
+          "caption": "The bishops can use both wings. Remove the rooks that might challenge them.",
+          "audio": "f4d8745d901b",
+          "move": "Rxe8+"
+        },
+        {
+          "caption": "Rook takes on e8.",
+          "audio": "af3f59fcd1d3",
+          "move": "Rxe8"
+        },
+        {
+          "caption": "White offers the last pair.",
+          "audio": "1d2dbe3f6f97",
+          "move": "Re1",
+          "lines": [
+            {
+              "title": "Trade immediately",
+              "frames": [
+                {
+                  "caption": "Rook takes on e1, check.",
+                  "audio": "c10c6d76c3b8",
+                  "move": "Rxe1+"
+                },
+                {
+                  "caption": "White can move the bishop to c3, tuck the king on h2 and use the second bishop on f3 to support g4.",
+                  "audio": "f8fee0bbe77f",
+                  "arrows": [
+                    "e1c3",
+                    "g1h2",
+                    "g2f3",
+                    "g3g4"
+                  ],
+                  "move": "Bxe1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Black secures g3 for a knight.",
+          "audio": "166f37550129",
+          "move": "h4"
+        },
+        {
+          "caption": "Rook takes on e8, check.",
+          "audio": "168674ea32e0",
+          "move": "Rxe8+"
+        },
+        {
+          "caption": "Knight takes on e8.",
+          "audio": "8881bc8db405",
+          "move": "Nxe8"
+        },
+        {
+          "caption": "White has space.",
+          "audio": "376e575ec283",
+          "move": "g4"
+        },
+        {
+          "caption": "The knight finds its post.",
+          "audio": "4e8a4eb27fd7",
+          "move": "Ng3"
+        },
+        {
+          "caption": "The pawns drive the knights apart.",
+          "audio": "dafa2b1f48a1",
+          "move": "f5"
+        },
+        {
+          "caption": "Knight to f6.",
+          "audio": "ef0efdc0c4c1",
+          "move": "Nf6"
+        },
+        {
+          "caption": "Bishop to g5.",
+          "audio": "b2f9b1bd7006",
+          "move": "Bg5"
+        },
+        {
+          "caption": "Black offers the h-pawn to activate a knight.",
+          "audio": "47d5604ebf5b",
+          "move": "Qe8",
+          "lines": [
+            {
+              "title": "Grab the pawn",
+              "frames": [
+                {
+                  "caption": "Bishop takes on h4.",
+                  "audio": "7c7bb2d90d12",
+                  "move": "Bxh4"
+                },
+                {
+                  "caption": "The knight can reach f4 with counterplay.",
+                  "audio": "c5400eb47a27",
+                  "arrows": [
+                    "e2f4"
+                  ],
+                  "move": "Ne2+"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "What would you trade now?",
+          "audio": "d6076916042f",
+          "ask": "Qe3",
+          "hint": "Offer the queens on a square covered by the bishop.",
+          "guide": "d3e3 g5e3",
+          "hintAudio": "a721ebcb4da6"
+        },
+        {
+          "caption": "The knights lose their strongest partner.",
+          "audio": "86778e038bd0",
+          "move": "Qe3"
+        },
+        {
+          "caption": "Queen takes on e3, check.",
+          "audio": "7bc437b107cf",
+          "move": "Qxe3+"
+        },
+        {
+          "caption": "The bishops can choose when to trade.",
+          "audio": "a214b03e0b02",
+          "move": "Bxe3"
+        },
+        {
+          "caption": "Pawn to a5.",
+          "audio": "07e541536c92",
+          "move": "a5"
+        },
+        {
+          "caption": "King to f2.",
+          "audio": "ec6bc149aa49",
+          "move": "Kf2"
+        },
+        {
+          "caption": "Should the bishop take?",
+          "audio": "1b51541f28b9",
+          "move": "g5",
+          "lines": [
+            {
+              "title": "Take on g5",
+              "frames": [
+                {
+                  "caption": "Bishop takes on g5.",
+                  "audio": "950fb161d757",
+                  "move": "Bxg5"
+                },
+                {
+                  "caption": "The knight forks king and bishop.",
+                  "audio": "30e076a3c8b5",
+                  "arrows": [
+                    "e4g5"
+                  ],
+                  "move": "Nfe4+"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "The king steps clear.",
+          "audio": "b4343182b5fa",
+          "move": "Ke1"
+        },
+        {
+          "caption": "Knight to e4.",
+          "audio": "e0ecc6652f5f",
+          "move": "Nfe4"
+        },
+        {
+          "caption": "White gives up the first bishop when it suits him.",
+          "audio": "98f954854a26",
+          "move": "Bxe4"
+        },
+        {
+          "caption": "Knight takes on e4.",
+          "audio": "bd384c5cb72e",
+          "move": "Nxe4"
+        },
+        {
+          "caption": "King to e2.",
+          "audio": "503c77e6be07",
+          "move": "Ke2"
+        },
+        {
+          "caption": "Pawn to f6.",
+          "audio": "54717d7bace1",
+          "move": "f6"
+        },
+        {
+          "caption": "Compare the two knight moves.",
+          "audio": "efd00413deb2",
+          "move": "Kd3",
+          "lines": [
+            {
+              "title": "Back to g3",
+              "frames": [
+                {
+                  "caption": "Knight to g3.",
+                  "audio": "38b33bb7b3f3",
+                  "move": "Ng3"
+                },
+                {
+                  "caption": "The bishop can reach b8 and attack d6.",
+                  "audio": "9686128ddfb8",
+                  "arrows": [
+                    "a7b8",
+                    "b8d6"
+                  ],
+                  "move": "Ba7"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "A check invites the final exchange.",
+          "audio": "1d53894e87f0",
+          "move": "Nc5+"
+        },
+        {
+          "caption": "One bishop was good. A winning pawn ending is better.",
+          "audio": "7d814b088a4e",
+          "move": "Bxc5"
+        },
+        {
+          "caption": "Pawn takes on c5.",
+          "audio": "ece55a35fc8e",
+          "move": "dxc5"
+        },
+        {
+          "caption": "The king has a route to the queenside.",
+          "audio": "32fa07176062",
+          "arrows": [
+            "c3b3",
+            "b3a4"
+          ],
+          "move": "Kc3"
+        }
+      ]
+    },
+    {
+      "title": "2 · Why go to c7?",
+      "start": "2 · Why go to c7?",
+      "position": "Carlsen vs Anand · Linares 2009",
+      "pages": "26",
+      "frames": [
+        {
+          "caption": "Which knight move attacks a rook and a bishop? Decide which piece you really want.",
+          "audio": "fb8387458c17",
+          "ask": "Nc7",
+          "hint": "Look at the bishop’s pawns on f5, d5 and f7.",
+          "guide": "b5c7 c7e6",
+          "hintAudio": "a3440e80745c"
+        },
+        {
+          "caption": "The rook can move. Watch the bishop.",
+          "audio": "71c5a44b1938",
+          "arrows": [
+            "e6f5",
+            "e6d5",
+            "e6f7"
+          ],
+          "move": "Nc7"
+        },
+        {
+          "caption": "Black saves the rook.",
+          "audio": "a5e7ff57a62f",
+          "move": "Rag8"
+        },
+        {
+          "caption": "The bishop looked bad because of those pawns. It was also holding all three.",
+          "audio": "017d5ee46ec0",
+          "move": "Nxe6"
+        },
+        {
+          "caption": "King takes on e6.",
+          "audio": "01394a60594d",
+          "move": "Kxe6"
+        },
+        {
+          "caption": "One more exchange clears the path.",
+          "audio": "287046068ae6",
+          "move": "Rxg8"
+        },
+        {
+          "caption": "Knight takes on g8.",
+          "audio": "5f06644eb733",
+          "move": "Nxg8"
+        },
+        {
+          "caption": "King to e2.",
+          "audio": "503c77e6be07",
+          "move": "Ke2"
+        },
+        {
+          "caption": "Knight to e7.",
+          "audio": "a55db714969a",
+          "move": "Ne7"
+        },
+        {
+          "caption": "The king can reach f4. Black has permanent targets to defend.",
+          "audio": "57a63b7a5047",
+          "arrows": [
+            "f3f4"
+          ],
+          "move": "Kf3"
+        }
+      ]
+    },
+    {
+      "title": "3 · Is the retreat worth a tempo?",
+      "start": "3 · Is the retreat worth a tempo?",
+      "position": "Alapin Sicilian · Reconstructed opening",
+      "pages": "26",
+      "frames": [
+        {
+          "caption": "Black just developed a knight. Would you trade on c6 or retreat to f3? Play either move to compare.",
+          "audio": "97abc33649cd",
+          "focus": [
+            "e5",
+            "c6"
+          ],
+          "hint": "Look at the pawn you would leave on d4 after exchanging.",
+          "hintAudio": "867bf4bdc355",
+          "guide": "e5f3 e5c6",
+          "choices": [
+            {
+              "label": "Retreat",
+              "frames": [
+                {
+                  "caption": "Keep the knight for a kingside attack.",
+                  "audio": "dc7dcec6c5ac",
+                  "move": "Nf3"
+                },
+                {
+                  "caption": "Black blockades the pawn.",
+                  "audio": "c3bf5f0a7234",
+                  "move": "Nd5"
+                },
+                {
+                  "caption": "The king steps aside.",
+                  "audio": "bc73d17fa86d",
+                  "move": "O-O"
+                },
+                {
+                  "caption": "Bishop to e7.",
+                  "audio": "ca66aef45a72",
+                  "move": "Be7"
+                },
+                {
+                  "caption": "White develops with pressure on d5.",
+                  "audio": "c65107bfe7ed",
+                  "move": "Nc3"
+                },
+                {
+                  "caption": "The king castles.",
+                  "audio": "ee5ea9f3691a",
+                  "move": "O-O"
+                },
+                {
+                  "caption": "The rook takes the open file. White has a small initiative.",
+                  "audio": "a4628f9e9450",
+                  "arrows": [
+                    "e1e6",
+                    "b3f7"
+                  ],
+                  "move": "Re1"
+                }
+              ],
+              "compare": {
+                "caption": "Try keeping both knights. What can the rook do after castling?",
+                "audio": "9013bceb6e3f",
+                "heading": "Save the knight",
+                "kind": "Compare"
+              }
+            },
+            {
+              "label": "Exchange",
+              "frames": [
+                {
+                  "caption": "The exchange splits Black’s pawns.",
+                  "audio": "d28ac76190c3",
+                  "move": "Nxc6"
+                },
+                {
+                  "caption": "Compare c6 and d4. Both are isolated. White has given up an attacker for no clear structural gain.",
+                  "audio": "7868b41e2f5a",
+                  "focus": [
+                    "c6",
+                    "d4"
+                  ],
+                  "move": "bxc6"
+                }
+              ],
+              "compare": {
+                "caption": "Now test the exchange. Compare the pawns that remain.",
+                "audio": "97456640eb4e",
+                "heading": "Test the exchange",
+                "kind": "Compare"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "4 · Where does the attack start?",
+      "start": "4 · Where does the attack start?",
+      "position": "Anand vs Shirov · Frankfurt 2000",
+      "pages": "26",
+      "frames": [
+        {
+          "caption": "White would love to attack the king. How would you first take away Black’s counterplay?",
+          "audio": "224b96d54643",
+          "ask": "b5",
+          "hint": "Keep the a-file closed by offering the b-pawn.",
+          "guide": "b4b5 c1a3",
+          "hintAudio": "d8ddaad071ce"
+        },
+        {
+          "caption": "The a-pawn can no longer capture on b4.",
+          "audio": "bbcc6477c49a",
+          "move": "b5"
+        },
+        {
+          "caption": "Queen takes on b5.",
+          "audio": "7eadba51c906",
+          "move": "Qxb5"
+        },
+        {
+          "caption": "The bishop controls the dark squares.",
+          "audio": "831d0a02c5ac",
+          "move": "Ba3"
+        },
+        {
+          "caption": "Pawn to b6.",
+          "audio": "b3b62ca10c7b",
+          "move": "b6"
+        },
+        {
+          "caption": "The queen reaches h6.",
+          "audio": "5bb41cd1eb1c",
+          "move": "Qh6"
+        },
+        {
+          "caption": "The king’s cover can be torn apart.",
+          "audio": "1be427b62ca6",
+          "move": "Bb7"
+        },
+        {
+          "caption": "Which rook can open the king’s shelter?",
+          "audio": "75195d7921d1",
+          "ask": "Rxg6+",
+          "hint": "Remove the pawn on g6.",
+          "guide": "g3g6",
+          "hintAudio": "5c2d2949336d"
+        },
+        {
+          "caption": "The rook breaks in with check.",
+          "audio": "5ff4dc70808a",
+          "move": "Rxg6+"
+        },
+        {
+          "caption": "Pawn takes on g6.",
+          "audio": "66bb1b78132a",
+          "move": "hxg6"
+        },
+        {
+          "caption": "Queen takes on g6, check.",
+          "audio": "a630ce982b60",
+          "move": "Qxg6+"
+        },
+        {
+          "caption": "King to h8.",
+          "audio": "bea2382beea1",
+          "move": "Kh8"
+        },
+        {
+          "caption": "The queen picks up a rook.",
+          "audio": "3d476c5c147b",
+          "move": "Qxf7"
+        },
+        {
+          "caption": "Rook to g8.",
+          "audio": "4fc096706597",
+          "move": "Rg8"
+        },
+        {
+          "caption": "Black resigned. Watch what happens if the knight takes.",
+          "audio": "2763c6da81ca",
+          "move": "Bf8"
+        },
+        {
+          "caption": "The knight is deflected.",
+          "audio": "ed6b33868e68",
+          "move": "Nxf8",
+          "kind": "Analysis"
+        },
+        {
+          "caption": "The knight guards g8. White threatens to take the rook with mate.",
+          "audio": "f1128d1754e8",
+          "arrows": [
+            "f7g8",
+            "f6g8"
+          ],
+          "move": "Nf6",
+          "kind": "Analysis"
+        }
+      ]
+    },
+    {
+      "title": "5 · Give up the best bishop?",
+      "start": "5 · Give up the best bishop?",
+      "position": "Fressinet vs Gelfand · Cannes 2002",
+      "pages": "27",
+      "frames": [
+        {
+          "caption": "Would you keep the bishop on d6? Play the move that changes the pawn structure in your favor.",
+          "audio": "8d6ed59122f5",
+          "ask": "Bxe5",
+          "hint": "Consider exchanging the bishop on d6.",
+          "guide": "d6e5",
+          "hintAudio": "cb0165b97ac8"
+        },
+        {
+          "caption": "The best bishop goes. Watch the pawn behind the knight.",
+          "audio": "ba470323cae1",
+          "move": "Bxe5"
+        },
+        {
+          "caption": "The pawn leaves d4.",
+          "audio": "4d51a43f8220",
+          "move": "dxe5"
+        },
+        {
+          "caption": "Black attacks the bishop on d3 and puts pressure on e5.",
+          "audio": "0781114d910d",
+          "move": "Nac5",
+          "lines": [
+            {
+              "title": "Capture on e4",
+              "frames": [
+                {
+                  "caption": "Bishop takes on e4.",
+                  "audio": "f3b60e1e25d1",
+                  "move": "Bxe4"
+                },
+                {
+                  "caption": "Black gains a protected entry on d3 and can go after e5.",
+                  "audio": "17313d094b10",
+                  "arrows": [
+                    "c5d3"
+                  ],
+                  "move": "dxe4"
+                }
+              ]
+            },
+            {
+              "title": "Defend with the queen",
+              "frames": [
+                {
+                  "caption": "Queen to e2.",
+                  "audio": "fa31bc5dbd7c",
+                  "move": "Qe2"
+                },
+                {
+                  "caption": "Knight takes on d2.",
+                  "audio": "25fd9559e281",
+                  "move": "Nxd2"
+                },
+                {
+                  "caption": "Queen takes on d2.",
+                  "audio": "9d5252e018fa",
+                  "move": "Qxd2"
+                },
+                {
+                  "caption": "The knight forks queen and rook.",
+                  "audio": "7dab2dddc09f",
+                  "arrows": [
+                    "b3d2",
+                    "b3a1"
+                  ],
+                  "move": "Nb3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "The bishop retreats.",
+          "audio": "984cad890f3b",
+          "move": "Bc2"
+        },
+        {
+          "caption": "Knight takes on d2.",
+          "audio": "25fd9559e281",
+          "move": "Nxd2"
+        },
+        {
+          "caption": "Queen takes on d2.",
+          "audio": "9d5252e018fa",
+          "move": "Qxd2"
+        },
+        {
+          "caption": "The passed pawn gains time against the knight.",
+          "audio": "3e7795201e08",
+          "move": "d4",
+          "lines": [
+            {
+              "title": "Try b5",
+              "frames": [
+                {
+                  "caption": "Knight to b5.",
+                  "audio": "d8af981d17cb",
+                  "move": "Nb5"
+                },
+                {
+                  "caption": "The passer drives the bishop back.",
+                  "audio": "b985a8b10637",
+                  "move": "d3"
+                },
+                {
+                  "caption": "Bishop to d1.",
+                  "audio": "8bc8e5da04d4",
+                  "move": "Bd1"
+                },
+                {
+                  "caption": "The knight joins with a decisive attack on the queen.",
+                  "audio": "9a7c518c7a9f",
+                  "arrows": [
+                    "e4d2"
+                  ],
+                  "move": "Ne4"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "Knight to a4.",
+          "audio": "cece708197c2",
+          "move": "Na4"
+        },
+        {
+          "caption": "Black attacks the queen.",
+          "audio": "755210028539",
+          "move": "Nb3"
+        },
+        {
+          "caption": "Bishop takes on b3.",
+          "audio": "a0e573e0c8b7",
+          "move": "Bxb3"
+        },
+        {
+          "caption": "The active bishop and passed pawn justify the original trade.",
+          "audio": "c875fd8c44cf",
+          "move": "Bxb3"
+        }
+      ],
+      "orientation": "black"
+    },
+    {
+      "title": "6 · What would you concede?",
+      "start": "6 · What would you concede?",
+      "position": "Belyavsky vs Mitkov · Panormo 2001",
+      "pages": "27",
+      "frames": [
+        {
+          "caption": "The bishop could go to f4 or e3. Can you restrict several black pieces first?",
+          "audio": "304f9c4aa2e2",
+          "ask": "c5",
+          "hint": "Take away Black’s pawn break on the c-file.",
+          "guide": "c4c5",
+          "hintAudio": "f37e7a543cbc"
+        },
+        {
+          "caption": "White gives up d5 to shut in the bishop and cramp the heavy pieces.",
+          "audio": "4677fd8df455",
+          "arrows": [
+            "b7c6",
+            "c6c5!"
+          ],
+          "move": "c5"
+        },
+        {
+          "caption": "Only one piece can use the outpost.",
+          "audio": "7b875a8195db",
+          "move": "Nd5"
+        },
+        {
+          "caption": "Prepare to expand.",
+          "audio": "3cb2f7506b68",
+          "move": "a3"
+        },
+        {
+          "caption": "Pawn to a5.",
+          "audio": "07e541536c92",
+          "move": "a5"
+        },
+        {
+          "caption": "The bishop guards c4 and b5.",
+          "audio": "45e912a0ee3a",
+          "move": "Bf1"
+        },
+        {
+          "caption": "Queen to c7.",
+          "audio": "9cfcc2e81e52",
+          "move": "Qc7"
+        },
+        {
+          "caption": "The other bishop backs up b4.",
+          "audio": "0d452409f247",
+          "move": "Bd2"
+        },
+        {
+          "caption": "Rook to d8.",
+          "audio": "2c10fd80fd33",
+          "move": "Rfd8"
+        },
+        {
+          "caption": "The break.",
+          "audio": "8f0c5d741717",
+          "move": "b4"
+        },
+        {
+          "caption": "Pawn takes on b4.",
+          "audio": "d67f1b2c49e4",
+          "move": "axb4"
+        },
+        {
+          "caption": "Does Black want to trade?",
+          "audio": "2ac990bbfad4",
+          "move": "Bxb4",
+          "lines": [
+            {
+              "title": "Give up the outpost",
+              "frames": [
+                {
+                  "caption": "The knight abandons Black’s most useful square.",
+                  "audio": "1360c1a342ae",
+                  "focus": [
+                    "d5"
+                  ],
+                  "move": "Nxb4"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "caption": "The rook retreats instead.",
+          "audio": "72c4909d6aec",
+          "move": "Ra8"
+        },
+        {
+          "caption": "Pawn takes on b6.",
+          "audio": "8faea592f3ee",
+          "move": "cxb6"
+        },
+        {
+          "caption": "Queen takes on b6.",
+          "audio": "25ec4c4f41cc",
+          "move": "Qxb6"
+        },
+        {
+          "caption": "Bishop takes on e7.",
+          "audio": "528d2c14754a",
+          "move": "Bxe7"
+        },
+        {
+          "caption": "Knight takes on e7.",
+          "audio": "41142fa6fb4d",
+          "move": "Nxe7"
+        },
+        {
+          "caption": "The knight takes a commanding post.",
+          "audio": "808bfd5b75b4",
+          "move": "Nc5"
+        },
+        {
+          "caption": "Now the priority changes.",
+          "audio": "1a7c065e1d6f",
+          "move": "Bc8"
+        },
+        {
+          "caption": "Which pawn has become the most important piece on the board? Advance it.",
+          "audio": "84b50e92f4c1",
+          "ask": "a4",
+          "hint": "Find the passed pawn on the edge.",
+          "guide": "a3a4",
+          "hintAudio": "a2e89a7cbe72"
+        },
+        {
+          "caption": "The passer starts its run.",
+          "audio": "ae4349142d52",
+          "move": "a4"
+        },
+        {
+          "caption": "Rook to a5.",
+          "audio": "6b8f7a9de43a",
+          "move": "Ra5"
+        },
+        {
+          "caption": "The knight drives the rook away.",
+          "audio": "3da5de6feda4",
+          "move": "Nb3"
+        },
+        {
+          "caption": "Rook to d5.",
+          "audio": "47efca04d44e",
+          "move": "Rad5"
+        },
+        {
+          "caption": "Pawn to a5.",
+          "audio": "07e541536c92",
+          "move": "a5"
+        },
+        {
+          "caption": "Queen to a7.",
+          "audio": "261511d40c44",
+          "move": "Qa7"
+        },
+        {
+          "caption": "Two more steps to promotion.",
+          "audio": "f4b3f6aaaad2",
+          "move": "a6"
+        },
+        {
+          "caption": "Bishop to d7.",
+          "audio": "c7c798591bca",
+          "move": "Bd7"
+        },
+        {
+          "caption": "Bishop to c4.",
+          "audio": "f01616f94f84",
+          "move": "Bc4"
+        },
+        {
+          "caption": "Rook to d6.",
+          "audio": "2ccad181e2f0",
+          "move": "Rd6"
+        },
+        {
+          "caption": "The knight returns.",
+          "audio": "67985b72fc77",
+          "move": "Nc5"
+        },
+        {
+          "caption": "Bishop to c8.",
+          "audio": "c83140aff653",
+          "move": "Bc8"
+        },
+        {
+          "caption": "The queen makes room.",
+          "audio": "fadc95d4edd1",
+          "move": "Qb2"
+        },
+        {
+          "caption": "Knight to d5.",
+          "audio": "90e21fc87b2a",
+          "move": "Nd5"
+        },
+        {
+          "caption": "The rook supports an entry on b8. White went on to win.",
+          "audio": "aefb41ef27c6",
+          "arrows": [
+            "b1b8"
+          ],
+          "move": "Rdb1"
+        },
+        {
+          "reading": "Check the reason",
+          "heading": "Check the reason",
+          "kind": "Takeaway"
+        }
+      ]
+    }
+  ],
+  "baseFen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+  "sections": [
+    {
+      "title": "Quiz · 1–6",
+      "steps": [
+        {
+          "title": "Quiz · 1–6",
+          "text": "Give yourself five minutes or more per position. Name the one feature worth playing for, picture the position you want and only then make your move. The game and the alternatives will test your reasoning.",
+          "slideAudio": [
+            "44c47c6833b7"
+          ]
+        },
+        {
+          "title": "1 · What should come off?",
+          "text": "Convert a minor-piece advantage by choosing what to exchange.",
+          "quiz": {
+            "solution": "Rxe8+",
+            "hint": "Start with a check on the open file.",
+            "praise": "The bishops can use both wings. Remove the rooks that might challenge them."
+          },
+          "fen": "r3r1k1/pppq1pp1/3p1n2/3P1n1p/2P2P2/3Q2PP/PP1B2B1/4RRK1 w - - 0 22"
+        }
+      ]
+    },
+    {
+      "title": "2 · Why go to c7?",
+      "steps": [
+        {
+          "title": "2 · Why go to c7?",
+          "text": "Identify the defensive job of an apparently poor bishop.",
+          "quiz": {
+            "solution": "Nc7",
+            "hint": "Look at the bishop’s pawns on f5, d5 and f7.",
+            "praise": "The rook can move. Watch the bishop."
+          },
+          "fen": "r6r/pp2kpRp/4bn2/1N1p1p2/3P4/3BP2P/PP1K1P2/R7 w - - 3 18"
+        }
+      ]
+    },
+    {
+      "title": "3 · Is the retreat worth a tempo?",
+      "steps": [
+        {
+          "title": "3 · Is the retreat worth a tempo?",
+          "text": "Balance structural damage against the attacking value of a knight.",
+          "quiz": {
+            "solution": "Nf3",
+            "hint": "Look at the pawn you would leave on d4 after exchanging.",
+            "praise": "The rook takes the open file. White has a small initiative.",
+            "variations": [
+              {
+                "moves": [
+                  "Nf3",
+                  "Nd5",
+                  "O-O",
+                  "Be7",
+                  "Nc3",
+                  "O-O",
+                  "Re1"
+                ],
+                "feedback": "The rook takes the open file. White has a small initiative."
+              },
+              {
+                "moves": [
+                  "Nxc6",
+                  "bxc6"
+                ],
+                "feedback": "Compare c6 and d4. Both are isolated. White has given up an attacker for no clear structural gain."
+              }
+            ]
+          },
+          "fen": "r1bqkb1r/pp3ppp/1nn1p3/4N3/3P4/1B6/PP3PPP/RNBQK2R w KQkq - 1 10"
+        }
+      ]
+    },
+    {
+      "title": "4 · Where does the attack start?",
+      "steps": [
+        {
+          "title": "4 · Where does the attack start?",
+          "text": "Stop counterplay on one wing before opening the other.",
+          "quiz": {
+            "solution": "b5",
+            "hint": "Keep the a-file closed by offering the b-pawn.",
+            "praise": "The a-pawn can no longer capture on b4."
+          },
+          "fen": "r1b3k1/1p1n1r1p/1q2p1p1/p3PpQN/1PpP1P1P/2P3R1/6P1/R1B1K3 w Q - 0 22"
+        }
+      ]
+    },
+    {
+      "title": "5 · Give up the best bishop?",
+      "steps": [
+        {
+          "title": "5 · Give up the best bishop?",
+          "text": "Weigh a strong bishop against a lasting change in the pawn structure.",
+          "quiz": {
+            "solution": "Bxe5",
+            "hint": "Consider exchanging the bishop on d6.",
+            "praise": "The best bishop goes. Watch the pawn behind the knight."
+          },
+          "fen": "2rq1rk1/pp5p/n2bb3/3pNpp1/3Pn3/P1NB4/1P1B1PPP/R2QR1K1 b - - 3 18"
+        }
+      ]
+    },
+    {
+      "title": "Check the reason",
+      "steps": [
+        {
+          "title": "Check the reason",
+          "text": "Revisit the decisions you found hardest. Could you explain why the bishop on e6 was worth taking, why the knight on e5 was worth keeping and why d5 was worth giving away? Try the same test on one of your own losses.",
+          "slideAudio": [
+            "97fbd7864581"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "6 · What would you concede?",
+      "steps": [
+        {
+          "title": "6 · What would you concede?",
+          "text": "Trade a square for space, then switch to supporting a passed pawn.",
+          "quiz": {
+            "solution": "c5",
+            "hint": "Take away Black’s pawn break on the c-file.",
+            "praise": "White gives up d5 to shut in the bishop and cramp the heavy pieces."
+          },
+          "fen": "2rq1rk1/pb2bpp1/1pp1pn1p/8/2PPN3/1P4P1/P1Q2PBP/R1BR2K1 w - - 1 18"
+        }
+      ]
+    }
+  ]
+}

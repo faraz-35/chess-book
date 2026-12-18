@@ -9,10 +9,10 @@ import { validateSection } from "./validate.mjs";
 import { Chess } from "chess.js";
 import { compileTopics, compareLines } from "../reader/story.js";
 
-const pilot = JSON.parse(readFileSync(new URL("../content/1.2.json", import.meta.url), "utf8"));
-const masters = JSON.parse(readFileSync(new URL("../content/1.1.json", import.meta.url), "utf8"));
-const improve = JSON.parse(readFileSync(new URL("../content/1.3.json", import.meta.url), "utf8"));
-const steering = JSON.parse(readFileSync(new URL("../content/1.4.json", import.meta.url), "utf8"));
+const chapterOne = Array.from({ length: 9 }, (_, i) =>
+  JSON.parse(readFileSync(new URL(`../content/1.${i + 1}.json`, import.meta.url), "utf8")));
+const [matters, rules, priorities, applying, reviewOne, masters, pilot, improve, steering] = chapterOne;
+const core = chapterOne.slice(0, 5);
 const habits = [1, 2, 3, 4].map(n =>
   JSON.parse(readFileSync(new URL(`../content/2.${n}.json`, import.meta.url), "utf8")));
 const [targets, pieces, calculation, practice] = habits;
@@ -27,10 +27,11 @@ const sense = [1, 2, 3, 4, 5, 6, 7].map(n =>
 const [urgency, counterplay, prevention, critical, trends, rooks, senseTest] = sense;
 const chaptersAfterOne = [...habits, ...tactics, ...more, ...sense];
 const senseCounts = [3, 3, 2, 4, 3, 2, 6];
-const topicCount = doc => senseCounts[sense.indexOf(doc)] ?? (doc === moreTest ? 6 : 4);
+const topicCount = doc => [2, 3, 2, 4, 6][core.indexOf(doc)] ?? senseCounts[sense.indexOf(doc)] ?? (doc === moreTest ? 6 : 4);
 
 test("the lesson presents each text slide once, using all paragraphs from the written step", () => {
   for (const [doc, count] of [
+    [matters, 3], [rules, 3], [priorities, 4], [applying, 4], [reviewOne, 2],
     [masters, 6], [pilot, 2], [improve, 4], [steering, 3],
     [targets, 3], [pieces, 4], [calculation, 4], [practice, 4],
     [threats, 3], [further, 3], [progress, 3], [tacticsTest, 4],
@@ -52,9 +53,9 @@ test("the lesson presents each text slide once, using all paragraphs from the wr
 
 test("both choices run exactly once, starting with the student's move and resetting the board", () => {
   const topics = compileTopics(pilot, Chess);
-  const comparisons = [pilot, steering, ...chaptersAfterOne].flatMap(doc =>
+  const comparisons = [reviewOne, pilot, steering, ...chaptersAfterOne].flatMap(doc =>
     compileTopics(doc, Chess).filter(topic => topic.frames.at(-1).choices));
-  assert.equal(comparisons.length, 22);
+  assert.equal(comparisons.length, 23);
   for (const topic of comparisons) {
     const question = topic.frames.at(-1);
     for (const choice of question.choices) {
@@ -76,7 +77,7 @@ test("both choices run exactly once, starting with the student's move and resett
 });
 
 test("each original quiz is playable in the lesson from its actual position", () => {
-  for (const doc of [masters, pilot, improve, steering, ...chaptersAfterOne]) {
+  for (const doc of [...chapterOne, ...chaptersAfterOne]) {
     const frames = compileTopics(doc, Chess).flatMap(t => t.frames);
     const game = new Chess(doc.baseFen);
     for (const step of doc.sections.flatMap(s => s.steps)) {
@@ -91,8 +92,11 @@ test("each original quiz is playable in the lesson from its actual position", ()
   }
 });
 
-test("move exercises face the player to move, including both six-position reviews", () => {
-  for (const [doc, count] of [[improve, 2], [steering, 3], ...chaptersAfterOne.map(doc => [doc, topicCount(doc)])]) {
+test("move exercises face the player to move, including the six-position reviews", () => {
+  for (const [doc, count] of [
+    [matters, 2], [rules, 3], [priorities, 3], [applying, 8], [reviewOne, 9],
+    [improve, 2], [steering, 3], ...chaptersAfterOne.map(doc => [doc, topicCount(doc)]),
+  ]) {
     const topics = compileTopics(doc, Chess);
     assert.equal(topics.length, topicCount(doc));
     const questions = topics.flatMap(topic => topic.frames.filter(f => f.ask || f.choices).map(f => {
@@ -105,6 +109,7 @@ test("move exercises face the player to move, including both six-position review
 
 test("square selections have hints and leave the displayed position unchanged", () => {
   for (const [doc, expected] of [
+    [matters, ["a8"]], [rules, ["f2"]], [priorities, ["a6"]], [applying, ["b5"]],
     [targets, ["b7", "h3"]], [pieces, ["e6", "e4"]], [calculation, ["f7", "g6"]],
     [practice, ["b7", "e4", "c3", "c2", "f4"]],
     [threats, ["d5"]], [further, ["g8"]], [progress, ["f7", "a6"]],
@@ -127,6 +132,7 @@ test("square selections have hints and leave the displayed position unchanged", 
 
 test("historical examples follow the seed games up to the start of any analysis", () => {
   const seeds = readFileSync(new URL("../data/source/games.pgn", import.meta.url), "utf8");
+  const [intro, principles, rank, practiceOne, quizOne] = core.map(doc => compileTopics(doc, Chess));
   const strategy = compileTopics(improve, Chess);
   const review = compileTopics(steering, Chess);
   const [find, work, think, quiz] = habits.map(doc => compileTopics(doc, Chess));
@@ -134,6 +140,14 @@ test("historical examples follow the seed games up to the start of any analysis"
   const [press, compare, persist, reviewMore] = more.map(doc => compileTopics(doc, Chess));
   const [rush, race, slow, turn, forecast, lift, reviewSense] = sense.map(doc => compileTopics(doc, Chess));
   for (const [topic, event, ply, white, black] of [
+    [intro[0], "Hoogovens", 88, "Vladimir Kramnik"], [intro[1], "World Cup", 0, "Timman"],
+    [principles[0], "PCA-World Championship", 33, "Anand"], [principles[1], "Russian Championship", 21, "Sorokin"],
+    [principles[2], "It", 40, "Adams"], [rank[0], "Rilton Cup", 40, "Yakovich"], [rank[1], "Eu Team Ch", 35, "Lanka"],
+    [practiceOne[0], "Georgian Championship", 0, "Sanikidze"], [practiceOne[1], "Linares", 0, "Rustam"],
+    [practiceOne[2], "Novgorod", 0, "Nigel"], [practiceOne[3], "WchT U26", 23, "Huebner"],
+    [quizOne[0], "Spanish Championship", 42, "Spraggett"], [quizOne[1], "XXVI SuperGM", 34, "Carlsen"],
+    [quizOne[3], "Fujitsu-Siemens Giants", 42, "Anand"], [quizOne[4], "NAO Masters", 35, "Fressinet"],
+    [quizOne[5], "ECC", 34, "Beliavsky"],
     [strategy[0], "Hoogovens", 88], [strategy[3], "Linares", 39],
     [review[0], "Caro-Kann catastrophe", 16], [review[2], "Novgorod", 35], [review[3], "Novgorod", 49],
     [find[0], "Opera Game", 12], [find[1], "39th Olympiad Men", 51, "Kamsky"],
@@ -207,7 +221,7 @@ test("the shuffled memory illustration never changes the game", () => {
 });
 
 test("memory answers must match the hidden position", () => {
-  const doc = JSON.parse(readFileSync(new URL("../content/1.1.json", import.meta.url), "utf8"));
+  const doc = structuredClone(masters);
   const step = doc.sections.flatMap(s => s.steps).find(step => step.flash);
   step.flash.questions[0].answer = 0;
   assert.ok(validateSection(doc).some(error => error.message.includes("Memory answer")));
@@ -272,12 +286,29 @@ test("PGN validation reads moves after a blank line and checks later games", (t)
   assert.match(error.message, /Qh8#.*illegal/);
 });
 
+test("Chapter 1 keeps the printed headings, all six decisions and the opening replays", () => {
+  checkBookOrder(core, ["What Matters Most", "Do’s and Don’ts", "Priorities", "Prioritizing Practice", "Quiz · 1–6"],
+    [[9, 6], [3, 2, 3], [6, 3], [1, 9, 6, 2], [4, 0, 0, 0, 3, 1]]);
+  const topics = core.flatMap(doc => compileTopics(doc, Chess));
+  const openings = topics.map(t => t.frames.filter(f => f.kind === "Opening").length);
+  assert.deepEqual(openings.filter(Boolean), [19, 29, 35, 31]);
+  const quiz = compileTopics(reviewOne, Chess);
+  assert.deepEqual(quiz.map(t => t.frames.find(f => f.ask || f.choices)).map(f =>
+    f.ask ?? f.choices.map(choice => choice.move.san)), ["Rxe8+", "Nc7", ["Nf3", "Nxc6"], "b5", "Bxe5", "c5"]);
+  assert.match(quiz[2].position, /Reconstructed/);
+});
+
 test("Sense keeps the book order, page references and each returning variation", () => {
   const headings = ["Sense", "Counterplay", "Prophylaxis = Time Saved", "Critical Positions",
     "Plus-moves", "Visualize the Rooks", "Quiz"];
   const counts = [[2, 1, 5], [6, 2, 2], [0, 4], [5, 6, 0, 7], [5, 1, 7], [1, 3], [4, 1, 2, 2, 3, 2]];
-  for (const [i, doc] of sense.entries()) {
-    assert.equal(doc.section, `5.${i + 1} — ${headings[i]}`);
+  checkBookOrder(sense, headings, counts);
+});
+
+function checkBookOrder(docs, headings, counts) {
+  for (const [i, doc] of docs.entries()) {
+    const chapter = doc.chapter.match(/Chapter (\d+)/)[1];
+    assert.equal(doc.section, `${chapter}.${i + 1} — ${headings[i]}`);
     for (const [j, topic] of compileTopics(doc, Chess).entries()) {
       assert.match(topic.pages, /^\d+(–\d+)?$/);
       const choices = topic.frames.at(-1).choices;
@@ -303,7 +334,7 @@ test("Sense keeps the book order, page references and each returning variation",
       }
     }
   }
-});
+}
 
 test("a bad move or recording inside a variation fails validation", () => {
   for (const change of [{ move: "Ke8" }, { audio: "0123456789ab" }]) {

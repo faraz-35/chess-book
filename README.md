@@ -22,11 +22,29 @@ it in chess.js before it ships.
   choice plays first, then the board resets to show the other line.
 - Tap a square name in a caption to locate it. The timeline and arrow keys
   let you revisit individual positions. Muting switches to timed captions.
-- All twenty-three sections in chapters 1–5 open the same player, including older bookmarks.
+- All 28 sections in chapters 1–5 open the same player.
   The original step data still supplies positions, quizzes and memory questions.
   Sections without visual topics retain the basic reader fallback.
 
-## Background for section 1.1
+## Chapter 1 · What Matters Most
+
+The [coverage and variation guide](docs/chapter-1.md) maps the 17 lessons
+to the book and its answer key. The chapter starts with Kramnik–Adams.
+Use **Jump to position** during any of the four opening replays to go
+straight to the middlegame.
+
+| Section | Pages | Focus |
+| --- | --- | --- |
+| 1.1 What Matters Most | 7–11 | A promotion race and development with tempo |
+| 1.2 Do’s and Don’ts | 11–15 | Conflicting rules, a change of aim and king safety |
+| 1.3 Priorities | 15–18 | When to restrict an opponent instead of improving your own piece |
+| 1.4 Prioritizing Practice | 18–25 | Three Sicilians and a review of Soltis’s own loss |
+| 1.5 Quiz · 1–6 | 25–27 | All six decisions with the answer lines from pages 191–192 |
+
+Previous bookmarks for 1.1–1.4 now point to the new chapter. For the
+original drills use 1.6–1.9 respectively, with the same topic numbers.
+
+### Extra practice in section 1.6
 
 The memory exercise adapts the short recall task described by
 [Chase and Simon](https://gwern.net/doc/psychology/chess/1973-chase.pdf).
@@ -36,7 +54,7 @@ pieces and is separate from the historical game. The introduction draws on
 The [Opera Game](https://www.chess.com/terms/opera-game-chess) positions come
 from the recorded game in `data/source/games.pgn`.
 
-## Strategy and review in sections 1.3 and 1.4
+### Extra practice in sections 1.8 and 1.9
 
 The promotion race starts from [Kramnik–Adams, Wijk aan Zee 2000](https://historicchessgames.com/games/tata-steel-hoogovens-wijk-aan-zee-2000-kramnik-adams-2/).
 After White's push the lesson explores a hypothetical queen capture.
@@ -44,7 +62,7 @@ Two studies cover rerouting and development. The section ends with
 [Kasimdzhanov–Anand, Linares 2005](https://historicchessgames.com/games/linares-2005-kasimdzhanov-anand-33/),
 where a pawn push limits several pieces.
 
-The chapter test uses Réti–Tartakower, a Sicilian study and
+The extra test uses Réti–Tartakower, a Sicilian study and
 [Short–Topalov, Novgorod 1997](https://historicchessgames.com/games/novgorod-1997-short-topalov-20/).
 In the last decision either recapture starts the comparison. Topalov played
 the pawn capture. The queen capture is analysis. The final lesson returns to
